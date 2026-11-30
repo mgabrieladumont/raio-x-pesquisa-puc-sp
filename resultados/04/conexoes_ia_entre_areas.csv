@@ -1,0 +1,29 @@
+﻿area_1,area_2,trabalhos_distintos
+Computer Science,Social Sciences,28
+Computer Science,Medicine,17
+Medicine,Social Sciences,10
+Arts and Humanities,Computer Science,9
+Computer Science,Decision Sciences,7
+Arts and Humanities,Social Sciences,7
+Health Professions,Medicine,5
+"Economics, Econometrics and Finance",Social Sciences,5
+Mathematics,Social Sciences,4
+Computer Science,Engineering,2
+Computer Science,Health Professions,2
+Decision Sciences,Social Sciences,2
+Decision Sciences,Engineering,2
+Engineering,Social Sciences,1
+Decision Sciences,Mathematics,1
+Arts and Humanities,Engineering,1
+"Business, Management and Accounting",Social Sciences,1
+Computer Science,"Economics, Econometrics and Finance",1
+"Economics, Econometrics and Finance",Health Professions,1
+"Business, Management and Accounting",Computer Science,1
+Medicine,Psychology,1
+Computer Science,Psychology,1
+Arts and Humanities,Psychology,1
+Psychology,Social Sciences,1
+Chemistry,Physics and Astronomy,1
+Health Professions,Social Sciences,1
+"Business, Management and Accounting",Decision Sciences,1
+"Business, Management and Accounting",Engineering,1

@@ -1,0 +1,17 @@
+﻿Métrica,Valor
+Nós,5889.0
+Arestas,6518.0
+Densidade,0.00037595424778695725
+Componentes,2984.0
+Autores isolados,2343.0
+Maior componente (nós),846.0
+Autores conectados,3546.0
+Arestas do maior componente,2184.0
+Fração de autores no maior componente,0.1436576668364748
+Distância média no maior componente,7.5121854323163655
+Diâmetro no maior componente,19.0
+Clustering médio no maior componente,0.6390134128626656
+Quantidade de comunidades de autores conectados,657.0
+"Modularidade Louvain (resolução 1, semente 42)",0.9215482606024745
+Comunidades temáticas,164.0
+Modularidade temática (Jaccard ponderado por score),0.8555506375264176

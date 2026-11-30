@@ -1,0 +1,7 @@
+,acuracia,acuracia,F1_macro,F1_macro,recall_macro,recall_macro
+,mean,std,mean,std,mean,std
+modelo,,,,,,
+Classe majoritária,0.7599,0.0031,0.2159,0.0005,0.25,0.0
+GCN temporal,0.81,0.0306,0.3488,0.0403,0.3478,0.0395
+Maioria dos vizinhos de treino,0.8638,0.0271,0.5639,0.0958,0.5038,0.0701
+Regressão logística,0.5269,0.219,0.316,0.0931,0.3966,0.0398

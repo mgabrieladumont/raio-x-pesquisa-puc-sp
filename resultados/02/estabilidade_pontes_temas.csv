@@ -1,0 +1,2 @@
+﻿k,semente_1,semente_2,tamanho_top,intersecao,jaccard_top,metodo_final
+300,42,123,20,15,0.6,"exato; amostragem instável (Jaccard top < 0,8)"

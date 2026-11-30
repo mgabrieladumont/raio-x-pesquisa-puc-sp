@@ -1,0 +1,25 @@
+﻿semente,modelo,acuracia,F1_macro,recall_macro,protocolo
+42,Classe majoritária,0.7580645161290323,0.21559633027522937,0.25,COM separação temporal
+42,Maioria dos vizinhos de treino,0.8602150537634409,0.5778357955510274,0.512489990848776,COM separação temporal
+42,Regressão logística,0.3924731182795699,0.25656496541717844,0.35641872569206134,COM separação temporal
+42,GCN temporal,0.7849462365591398,0.3093361732339368,0.30919698009608787,COM separação temporal
+123,Classe majoritária,0.7580645161290323,0.21559633027522937,0.25,COM separação temporal
+123,Maioria dos vizinhos de treino,0.8387096774193549,0.4618861271179152,0.429735758407687,COM separação temporal
+123,Regressão logística,0.40860215053763443,0.2681390001483459,0.39750629146648364,COM separação temporal
+123,GCN temporal,0.8010752688172043,0.3472222222222222,0.345973461450469,COM separação temporal
+2026,Classe majoritária,0.7634408602150538,0.21646341463414634,0.25,COM separação temporal
+2026,Maioria dos vizinhos de treino,0.8924731182795699,0.6520514369351579,0.5690727699530516,COM separação temporal
+2026,Regressão logística,0.7795698924731183,0.4233426022477117,0.43594483568075115,COM separação temporal
+2026,GCN temporal,0.8440860215053764,0.3898855552118775,0.3881455399061033,COM separação temporal
+42,Classe majoritária,0.7580645161290323,0.21559633027522937,0.25,SEM separação temporal (diagnóstico inválido para previsão)
+42,Maioria dos vizinhos de treino,0.8870967741935484,0.75151171579743,0.7062814573324182,SEM separação temporal (diagnóstico inválido para previsão)
+42,Regressão logística,0.5,0.3202890610214936,0.33078099977121944,SEM separação temporal (diagnóstico inválido para previsão)
+42,GCN temporal,0.8010752688172043,0.3986982031536487,0.375450411805079,SEM separação temporal (diagnóstico inválido para previsão)
+123,Classe majoritária,0.7580645161290323,0.21559633027522937,0.25,SEM separação temporal (diagnóstico inválido para previsão)
+123,Maioria dos vizinhos de treino,0.8870967741935484,0.6863225854605165,0.6117664722031572,SEM separação temporal (diagnóstico inválido para previsão)
+123,Regressão logística,0.44623655913978494,0.2736119068839657,0.32365305422100205,SEM separação temporal (diagnóstico inválido para previsão)
+123,GCN temporal,0.8225806451612904,0.37829488124255994,0.38452299245024024,SEM separação temporal (diagnóstico inválido para previsão)
+2026,Classe majoritária,0.7634408602150538,0.21646341463414634,0.25,SEM separação temporal (diagnóstico inválido para previsão)
+2026,Maioria dos vizinhos de treino,0.9247311827956989,0.75386400322841,0.6753227699530517,SEM separação temporal (diagnóstico inválido para previsão)
+2026,Regressão logística,0.8010752688172043,0.5323855929178268,0.5522887323943662,SEM separação temporal (diagnóstico inválido para previsão)
+2026,GCN temporal,0.8548387096774194,0.40143093661305584,0.40481220657276995,SEM separação temporal (diagnóstico inválido para previsão)

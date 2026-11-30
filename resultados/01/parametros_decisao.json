@@ -1,0 +1,16 @@
+[
+  {
+    "MAX_AUTORES_POR_TRABALHO":50,
+    "TIPOS_EXCLUIDOS":[
+      "editorial",
+      "erratum"
+    ],
+    "TRABALHOS_EXCLUIDOS":[
+
+    ],
+    "SCORE_MIN_TEMA":null,
+    "USAR_IDS_ORIGINAIS_AUTOR":true,
+    "PUC_EH_POR_AUTORIA":true,
+    "DADOS_AUSENTES":"preservar como ausentes; não imputar"
+  }
+]

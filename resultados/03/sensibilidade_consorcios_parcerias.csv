@@ -1,0 +1,5 @@
+﻿rede,corte_50,nos,arestas,densidade,componentes,isolados,maior_componente
+instituicoes,False,1637,27815,0.020771941039500665,122,98,1482
+paises,False,86,925,0.253077975376197,1,0,86
+instituicoes,True,1483,13910,0.012658078101524884,125,101,1325
+paises,True,85,853,0.2389355742296919,1,0,85

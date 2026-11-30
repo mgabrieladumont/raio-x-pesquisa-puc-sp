@@ -1,0 +1,2 @@
+﻿k,semente_1,semente_2,tamanho_top,intersecao,jaccard_top,metodo_final
+300,42,123,20,20,1.0,amostral k=300; estabilidade do conjunto do top registrada

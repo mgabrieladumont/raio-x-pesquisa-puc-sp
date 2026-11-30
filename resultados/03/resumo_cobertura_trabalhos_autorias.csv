@@ -1,0 +1,4 @@
+situacao_autoria,trabalhos,percentual_do_recorte
+Com ao menos um autor marcado como PUC,8391,96.54815326199517
+"Com autoria, mas sem autor marcado como PUC",108,1.2426648256817396
+Sem registro correspondente em autorias.csv,192,2.2091819123230927

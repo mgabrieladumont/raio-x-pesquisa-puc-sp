@@ -1,0 +1,847 @@
+autor,nome,comunidade_louvain,cluster_kmeans_original,cluster_kmeans_alinhado,concorda_apos_alinhamento
+A5068926675,Renata Viana Pereira,0,10,0,True
+A5039701816,Rafael Naufel de Sá Rebelo,1,1,3,False
+A5082525671,Elizabeth Borelli,4,4,4,True
+A5029095789,Adriana Pesce Salles Arcuri,21,1,3,False
+A5050228804,Naiana Vieira Bazan,17,20,17,True
+A5092248897,João Batista Sampaio Netto,6,14,6,True
+A5115089252,Pedro Mariano Coelho Neto,15,6,15,True
+A5060678245,Marina Daniela Ribeiro Tiso,18,19,18,True
+A5120269712,Lara Melo de Souza,12,3,12,True
+A5001993551,Lílian Halcsik Sollitari,12,3,12,True
+A5051103950,Luiz Felipe Ferreira Spalluto,15,6,15,True
+A5059063013,Daniela Gasperin,20,12,13,False
+A5017742552,Fernanda Paiva De Carvalho,8,5,8,True
+A5043777687,Fernanda Junqueira Cesar Pirola,3,17,9,False
+A5052414329,Amanda Beatriz de Oliveira Garcia,1,16,1,True
+A5021107235,Daniela Aparecida Vendramini-Zanella,18,8,11,False
+A5017726870,Mário Luís Ribeiro Cesaretti,3,1,3,True
+A5090034225,Vitória Catarina Dib,20,12,13,False
+A5056282335,Cristina Schmitt Cavalheiro,15,6,15,True
+A5006076734,Ana Sarah Rafka Haidar,6,14,6,True
+A5003810209,Vera Lucia Nascimento Blaia d’Avila,3,16,1,False
+A5046997238,Paula Del Priore,5,4,4,False
+A5119713903,Gabriel Alcarás De Góes,11,14,6,False
+A5030841556,Fabiana Ferreira Pascoaloto,4,4,4,True
+A5083235995,Camila Tais Sperandio,0,10,0,True
+A5061384897,Silvana Alves Freitas,13,12,13,True
+A5104202506,Leonardo Louzada Ribeiro,3,1,3,True
+A5037826653,Luiz Lippi Rachkorsky,12,3,12,True
+A5080120455,Sergio Hage Fialho,20,12,13,False
+A5014405950,Anderson Röhe Fontão Batista,10,1,3,False
+A5118748663,Fernanda Brandão Montes,12,3,12,True
+A5101579512,Afonso Carlos Sbardelini Alves,15,6,15,True
+A5024246047,Elisabeth de Melo RICO,17,20,17,True
+A5053768368,André Nachiluk,9,17,9,True
+A5010911858,Marcos Aurélio Marques,7,21,7,True
+A5041308390,B Schmitz,1,16,1,True
+A5106761538,Paulo Andrade,11,14,6,False
+A5019996460,Jessica L. Rauh,14,14,6,False
+A5054355228,Bruno Luis Volpato,4,4,4,True
+A5039600978,Bruna Dias Lucena,4,4,4,True
+A5113161301,Juliana Bara,1,1,3,False
+A5024008777,Norval Baitello,10,9,5,False
+A5122600879,Fabio de Paula Assis Junior,7,21,7,True
+A5076196821,Isabella Barella Migliorini,20,12,13,False
+A5075296262,José Mauro da Silva Rodrigues,6,14,6,True
+A5114069919,Romulo Rieder,1,16,1,True
+A5011187645,Euzébio de Oliveira,10,1,3,False
+A5089071377,Gabriela Ilias Bechara,3,16,1,False
+A5146734258,Isabella Charabe de Godoi,1,16,1,True
+A5043211527,Juliana Bara,6,14,6,True
+A5103550635,Maria Carolina Mirabella Belloque,21,1,3,False
+A5081294790,Marcia Almeida Batista,1,16,1,True
+A5082857768,Carla Viana Dendasck,10,9,5,False
+A5035502592,Jorge Eduardo Noro,17,15,14,False
+A5011875185,Anna Flavia de Crescenzo Brotto,15,6,15,True
+A5001115572,Dilma Antunes Silva,10,18,10,True
+A5042816346,Maria Valéria Pavan,1,16,1,True
+A5114431741,Bruno de Moura Pires,21,1,3,False
+A5087678229,Daniele Carvalho Moreira,0,10,0,True
+A5007350398,Thalita Rocha,9,17,9,True
+A5075400003,Tuane de Oliveira Lima,10,18,10,True
+A5092869701,Theresangela Giongo Flores Araes,4,1,3,False
+A5072223799,Laura Espinosa Marum,15,6,15,True
+A5041606730,Clarissa Garcia Custódio,1,16,1,True
+A5011927579,Rodrigo Schver Giusti,21,1,3,False
+A5039660150,⁠Brunno Cezar Framil Sanches,14,14,6,False
+A5062517903,Amanda de Souza Salvador,2,16,1,False
+A5037660256,Napoleão Verardi Galegale,4,4,4,True
+A5016077979,Rodolfo Pinto Machado de Araújo,12,3,12,True
+A5015073450,Beatriz De Azevedo Blandy,13,21,7,False
+A5008534586,Rafael Buck Giorgi,12,3,12,True
+A5104224729,Juliana Cristina de Souza Nobre,0,10,0,True
+A5014346862,Rodolfo Henrique de Paiva Cavalcante,4,4,4,True
+A5057116353,Caio Wthen Gambacorta Geranutti,3,1,3,True
+A5005106760,Ana Maria Saul,13,12,13,True
+A5007326449,Emilia Emilia Cipriano Sanches,18,19,18,True
+A5010355855,Cassiano Tamura Vieira Gomes,11,14,6,False
+A5115085185,Julia Parizoto Maschietto,1,16,1,True
+A5037580303,Penélope Alberto Rodrigues,18,8,11,False
+A5108331127,Vinicius Parron Keller,15,6,15,True
+A5085157133,Milena Carmona,18,19,18,True
+A5068982737,Neusa Maria Bastos Fernandes dos Santos,20,1,3,False
+A5033714308,José Luiz Alves Silva,20,12,13,False
+A5004226538,Ricardo Bagni Roveri,4,4,4,True
+A5026739476,Renan Paes de Camargo,0,10,0,True
+A5119194891,Gabriella Monteiro Alves,9,17,9,True
+A5014775555,Lucia Lucia,10,1,3,False
+A5091504963,Shirlei Nadaluti Monteiro,18,19,18,True
+A5113853177,Valquíria Neves Perin,3,1,3,True
+A5025645824,Heron Ledon Pereira,10,9,5,False
+A5111270569,Carlos Alberto de Oliveira,15,6,15,True
+A5044841576,Gabriel Salvestro,9,1,3,False
+A5032516281,Jerônimo Henrique Portes,20,20,17,False
+A5107133349,Gustavo Curti Alves Campalle,17,20,17,True
+A5006351890,Henrique Costermani Ribeiro,8,1,3,False
+A5062575293,Valdenise Leziér Martyniuk,21,7,21,True
+A5030202044,Nayanda Carvalho Bomtempo,9,17,9,True
+A5088113907,Adriana Cristina Motta,9,17,9,True
+A5061661870,José Odálio dos Santos,4,4,4,True
+A5032650858,Bruno Luiz Bucci Bandeira,17,15,14,False
+A5083889625,Luciane Helena Mendes Miranda,10,1,3,False
+A5036094526,Laurizete Ferragut Passos,16,2,16,True
+A5086377746,Eduardo Ernani Piazza da Silva,3,1,3,True
+A5114851699,Pamela Lima Felix da Silva,4,4,4,True
+A5036976118,Lilian Ferreira de Lima Giovanini,1,1,3,False
+A5093003189,Luiz Fernando Moura Piantino,7,21,7,True
+A5111227881,Joelma Veras da Silva,21,7,21,True
+A5057054650,Juliana Abeche Fermozelli,3,16,1,False
+A5050621262,Pedro Henrique Martins de Oliveira,14,14,6,False
+A5075360340,Dayane de Oliveira Ferreira,1,16,1,True
+A5067265448,Pedro Rinaldi Alves Cruz,15,6,15,True
+A5062140752,Patrícia Cristina de Souza Basilio,19,13,19,True
+A5087078210,João Pinheiro de Barros Neto,17,15,14,False
+A5053884382,Priscila Randazzo‐Moura,9,17,9,True
+A5092617493,Raíssa Campoy Tonon,10,1,3,False
+A5080789370,Isadora Consoni,2,16,1,False
+A5119242296,Lucas Mortagua Pilquevitch D'Anucio,15,1,3,False
+A5092705548,Mariana Sussai Nonato,6,14,6,True
+A5049099650,Eduardo Toshiyuki Moro,6,14,6,True
+A5122582038,Iara Gonçalves de Aguiar Sant’Anna,10,18,10,True
+A5043921614,Antonio Moscatelli,1,1,3,False
+A5054721105,Mariana Cesar de Azeredo Bissoli,9,17,9,True
+A5091319321,Lettícia Pinheiro de Oliveira Barros,17,20,17,True
+A5104202466,Ana Júlia Rocha De Souza,14,14,6,False
+A5015247570,Débora Cabral Nunes Polaz,1,1,3,False
+A5083579992,Américo Rodrigues de Figueiredo,19,13,19,True
+A5074971293,Luiz Felipe Napole de Haro Alvares,10,1,3,False
+A5065972752,Leonardo Ribeiro Gendra,17,20,17,True
+A5085634096,Ladislaw Dowbor,10,1,3,False
+A5094148370,Carolina Matielo E Lucas,14,14,6,False
+A5027554325,Getúlio Kazue Akabane,1,16,1,True
+A5035811872,Siméia Azevedo Santos,20,20,17,False
+A5071779999,Bruno Barbosa Cezar,20,12,13,False
+A5024551048,Giovanna Volpe Del Bel,11,14,6,False
+A5092548210,Ilzete Souza Couto,3,16,1,False
+A5035820882,Filipe Leite da Silva Botelho,4,4,4,True
+A5018975428,Luciana Gisele Bordinhão Duma,4,4,4,True
+A5120010560,Camila H K T da Matta,6,14,6,True
+A5102737227,Alexandre Saul,13,12,13,True
+A5119488581,Marina Oliveira Sustovich,3,1,3,True
+A5036647228,Otávio Finessi Júnior,4,4,4,True
+A5076107955,Gabriel Galindo,14,14,6,False
+A5039579300,Kelly Cristina Stachewski Verrone,1,1,3,False
+A5003148247,Arnoldo José de Hoyos Guevara,20,12,13,False
+A5030245678,Severino Matias de Alencar,9,17,9,True
+A5010274781,Maria Lourdes Peris Barbo,3,16,1,False
+A5120089962,Francisca Erika Torres Da Silva,4,4,4,True
+A5104003616,Bruno de Mendonça Moraes Araújo,0,10,0,True
+A5079550836,Ricardo de Oliveira Ayres,6,14,6,True
+A5049059323,Bruno Antônio Müzel Santos,3,1,3,True
+A5006776930,Patricia Huelsen,19,13,19,True
+A5046221527,Jéssica Rodrigues Borges Leão,1,16,1,True
+A5048201931,Thaís Benassi Billegas Carareto,4,4,4,True
+A5026317920,Cristina Rosa David Pereira da Silva,18,19,18,True
+A5065970354,Lucia Santaella-Braga,10,9,5,False
+A5045716465,André Nardy,4,4,4,True
+A5017700272,Sofia Gonçalves Tonoli,3,1,3,True
+A5075860656,Guilherme Borges Gomes da Silva,9,17,9,True
+A5085148928,Bruno Barreto Bucciarelli,21,1,3,False
+A5050962587,Wammer Alves de Almeida,3,1,3,True
+A5040019669,Vicente Spínola Dias Neto,2,16,1,False
+A5040589934,Roxane Borgès Da Silva,13,12,13,True
+A5048565264,Ivan Alberto Mendonça,9,17,9,True
+A5051140599,Jefferson O. Silva,7,21,7,True
+A5118667266,Lucas Alves Felipe,21,7,21,True
+A5122176494,Daniela Baccheschi Pioli Pellossi,18,19,18,True
+A5000909099,Luciana de Oliveira Rocha Magalhães,16,2,16,True
+A5036916929,Sílvia Augusta de Barros Albert,16,2,16,True
+A5053901984,Fábio Linardi,1,16,1,True
+A5041235737,Luiz Ferraz de Sampaio Neto,3,16,1,False
+A5041031209,Rafael da Silva Tosetti Pejão,18,8,11,False
+A5010593406,Alcinda Aranha Nigri,9,1,3,False
+A5114656026,Isabele Cyrillo,3,1,3,True
+A5020112155,Valdite Pereira Fuga,18,8,11,False
+A5104224730,Valeria Cristina Santucci Ramos,0,10,0,True
+A5037701486,Raphael de Souza Sanches,14,14,6,False
+A5046366302,Neide de Brito Cunha,13,12,13,True
+A5065983245,Rafael Taino,21,1,3,False
+A5066974551,Carlos Alexandre Ribeiro,4,4,4,True
+A5070853802,Nadjila Gabriela Santana Sidani,3,1,3,True
+A5011204399,José Mauro da Silva,14,14,6,False
+A5029098171,Matheus Herculano,8,5,8,True
+A5137056887,Vinicius Anholetti Teixeira,11,14,6,False
+A5114427243,Flávia Adriana Santos Rebello,21,7,21,True
+A5050553354,Mariana Machado Santos,3,1,3,True
+A5065820804,Priscila Alves Santos,17,20,17,True
+A5081538992,GUSTAVO BALADORE SZENDLER,15,6,15,True
+A5052914272,M. Silva,4,4,4,True
+A5137054802,André Eduardo Nunes Ferrari,11,14,6,False
+A5023082469,André de Magalhães Bravo,4,4,4,True
+A5077848951,Dalcio Augusto Pedreira Junqueira Franco,4,4,4,True
+A5028248281,Leonardo Dias Nascimento,21,7,21,True
+A5040472462,Ediléia Bagatin,1,1,3,False
+A5107975933,Francisco Fonseca,4,4,4,True
+A5063146685,Roseane Francisca de Santana,4,4,4,True
+A5083936828,Maria Laura Malzoni,11,1,3,False
+A5122554032,Diego Misael da Silva Motta,5,4,4,False
+A5047788426,Giovanna Mota Guimarães,1,1,3,False
+A5054426300,Cibele Isaac Saad Rodrigues,1,16,1,True
+A5096365004,Matheus Yudi Tabata Nakaoka,19,13,19,True
+A5031243508,SÉRGIO APARECIDO DO AMARAL JÚNIOR,15,6,15,True
+A5088123903,Karin Gerlach Dietz,10,18,10,True
+A5092705549,Lívea Athayde de Morais Ciantelli,6,14,6,True
+A5088997001,Katia Alexandra de Godoi e Silva,13,1,3,False
+A5092548209,Edilson da Costa Ogeda,3,16,1,False
+A5133198976,José Carlos Marion Marion,4,4,4,True
+A5074293146,Caio Kraide Gaeta,13,21,7,False
+A5087566662,Ruy Teske,21,1,3,False
+A5095881406,Beatriz Zurma Parri,1,1,3,False
+A5027997425,Juliana Ribeiro Mauad,15,6,15,True
+A5002877450,Julia Alice Cavecchioli Goldenberg,9,17,9,True
+A5016733444,Adélcio Machado dos Santos,21,7,21,True
+A5051537087,Rogério da Costa,10,9,5,False
+A5063836859,Wilson L. Medina,3,16,1,False
+A5023496270,Luciano Henrique Pereira da Silva,21,7,21,True
+A5084627396,Isabella G. Souto,6,14,6,True
+A5071953193,Luiz Paulo Batista de Souza,10,9,5,False
+A5071105726,Viviane Lovatti Ferreira,16,2,16,True
+A5114115734,Gilbero Santos Novaes,0,10,0,True
+A5005064448,Cladis Sanches Lopes,15,6,15,True
+A5088327598,Paulo Diniz da Gama,3,1,3,True
+A5006201227,Julia Villa Rios Borin,8,5,8,True
+A5030831807,Wagner Castropil,20,1,3,False
+A5078904809,Ana Maria Di Grado Hessel,7,11,20,False
+A5059281245,Haroldo da Silva,4,4,4,True
+A5109697179,Larissa Ribeiro Murakami,4,4,4,True
+A5087957744,João Mattar,7,21,7,True
+A5102659787,Deise Mara do Nascimento,21,7,21,True
+A5093671829,Aline Soares de Santana Dutra,21,7,21,True
+A5009763043,Jonas William Barros Godoy,17,15,14,False
+A5090197880,Adriano Dantas Silva,4,4,4,True
+A5059112343,Danielle Bispo Vieira Ortiz,9,17,9,True
+A5069596433,Andréa Pisan Soares Aguiar,16,2,16,True
+A5068910000,Isabel Marques Rizo,4,4,4,True
+A5067596297,Manoel Joaquim Fernandes de Barros,20,12,13,False
+A5025610468,Ana Flávia Costa Eccard,21,7,21,True
+A5114851764,Danilo Prado Figueiredo,4,4,4,True
+A5084830570,Giovani Caetano Padilha,15,6,15,True
+A5051971718,Gilson Luchezi Delgado,8,5,8,True
+A5120334952,Thiago Signorini Almada,15,1,3,False
+A5075302407,Estefânia Portomeo Cançado Lemos,7,11,20,False
+A5025613759,Mariel Vendramel Neves,3,1,3,True
+A5045262714,Henrique Souza da Silva,13,12,13,True
+A5098729783,Caren Sapienza,7,21,7,True
+A5014911837,Luciana Andréa Afonso Sigalla,10,1,3,False
+A5028721853,Francisco José Turra,20,1,3,False
+A5017730791,Ana Claudia Esteves Correa,10,18,10,True
+A5028661571,Luciane Tudda,21,1,3,False
+A5112455719,Edson de Oliveira,4,4,4,True
+A5049749565,Lílian Maria Ghiuro Passarelli,16,2,16,True
+A5012578866,Isabela Caiado Vencio,3,1,3,True
+A5067413703,Alexandre Franco de Godoi,4,4,4,True
+A5078796440,Branca Jurema Ponce,13,12,13,True
+A5114351721,Gabriella Di Cunto Alonso Munhoz,9,17,9,True
+A5116223697,Giselle Angelo Tanabe,17,20,17,True
+A5000003265,José Antônio da Silva,21,7,21,True
+A5130343193,Aline do Nascimento Silva,21,1,3,False
+A5006043572,Maria Amélia Jundurian Corá,20,1,3,False
+A5025695151,Moyses de Campos,1,1,3,False
+A5022710829,Carolina Maria Fernandes Guerra,19,13,19,True
+A5069252369,Helena Boldrini Niero,1,16,1,True
+A5064353466,Julio Geminiani,1,16,1,True
+A5049334472,José Roberto Pretel Pereira Job,9,17,9,True
+A5116280072,Fabiane Danelon Lopes,1,1,3,False
+A5069260669,Milena Regina dos Santos Perez,9,17,9,True
+A5136997818,Maria Luísa Fornazari,6,14,6,True
+A5017840817,Ivan Fernandes Filho,8,1,3,False
+A5015402232,Luis F. P. Salvador,6,14,6,True
+A5137032423,Eduardo Frem Di Nardo,11,14,6,False
+A5097958323,Isadora Medina Simião dos Santos,12,3,12,True
+A5061911490,Luiz Ângelo Vieira,15,6,15,True
+A5045481676,Ana Elisa Antunes Viviani,10,9,5,False
+A5059239499,Alexandre Gonzales,4,4,4,True
+A5097358196,Cristina Loyola Neger,21,1,3,False
+A5016336901,Melania Moroz,10,18,10,True
+A5024408447,Rosario Bermejo García,13,12,13,True
+A5113101104,Katia H. Takahashi,1,1,3,False
+A5115994539,Lucas Diniz Afonso,11,14,6,False
+A5116578283,Helma Regina Saturnino Leite,17,20,17,True
+A5027051282,Windsor Espenser Veiga,4,4,4,True
+A5038112129,Antonio Alberto Ramos Argento,14,14,6,False
+A5056713880,Isabela Dias dos Santos,12,3,12,True
+A5002200313,Christiane Barbara Odoki Melo,21,7,21,True
+A5098884072,Kathleen Vilarim Villena,9,17,9,True
+A5022405907,Marina Helena Mariano,3,1,3,True
+A5103797390,Neide Aparecida Arruda de Oliveira,7,21,7,True
+A5020236818,Erika Costa da Silva Gaudeoso,17,15,14,False
+A5101409215,Antônio Chizzotti,13,12,13,True
+A5088423491,Gabriela Pina,1,16,1,True
+A5002352441,Pedro Javier Aguerre Hughes,17,15,14,False
+A5030870988,Godofredo Campos Borges,3,16,1,False
+A5001548606,Ida Elizabeth Cardinalli,1,16,1,True
+A5093308386,Ana Lúcia Cabulon,1,16,1,True
+A5016249738,Simone Bueno da Silva,21,1,3,False
+A5024171697,Ariana de Souza Moraes,9,17,9,True
+A5064319039,Reinaldo José Gianini,9,17,9,True
+A5011944620,Marli Pitarello,17,20,17,True
+A5103786853,Fernando de Almeida Santos,4,4,4,True
+A5010929279,Luciana Kool Modesto-Sarra,18,8,11,False
+A5004648348,Mariana Pires Ferreira,2,16,1,False
+A5046552604,Vanessa R. Bevilaqua,9,17,9,True
+A5098884071,Abel Efraim Martuscelli-Neto,9,17,9,True
+A5003120736,Sérgio de Iudícibus,4,4,4,True
+A5056260141,Moema de Alencar Hausen,9,0,2,False
+A5009387163,Elaine Henna,3,1,3,True
+A5009225898,Débora Aparecida Rodrigueiro,3,1,3,True
+A5110079401,Claude Sicotte,13,12,13,True
+A5101299520,Mayko Guimarães,6,14,6,True
+A5025304768,Guilia Wendt Fadel,15,1,3,False
+A5111106685,Joao Otávio Rennó Grillo,0,10,0,True
+A5014742775,José E. Bona,6,14,6,True
+A5053414647,Ricardo Alexandre Figueiredo de Matos,21,7,21,True
+A5019928642,Íris Cristina Brock,3,1,3,True
+A5071159090,Everton Pessôa de Oliveira,18,8,11,False
+A5043898579,Leandro Capella,13,1,3,False
+A5028019481,Larissa Moreli Gomes,17,20,17,True
+A5067322601,Marina Graziela Feldmann,13,12,13,True
+A5079647366,Márcio Shoiti Kuniyoshi,21,7,21,True
+A5091325443,Pérsio Campos Correia Pinto,6,14,6,True
+A5109527156,Edineide Maria de Oliveira,19,13,19,True
+A5024003376,Rafael Angelini Aguiar,15,6,15,True
+A5000213503,Neil Ferreira Novo,12,3,12,True
+A5068798058,Débora Paulino de Lira,1,16,1,True
+A5068059873,Flávio Eduardo Frony Morgado,1,16,1,True
+A5079335638,Lívia Marques Marangoni,3,1,3,True
+A5040313375,Euclides Bezerra da Silva,4,4,4,True
+A5024623830,Luísa Motta Justo,11,14,6,False
+A5044178565,Gustavo Adolfo Rubio-Rodríguez,4,4,4,True
+A5042845176,Marcos Tarciso Masetto,13,12,13,True
+A5097357485,Ricardo Duarte Louro Corrêa de Freita,0,10,0,True
+A5079278383,Marina Wey,12,3,12,True
+A5003773226,Gisele Moreira,11,14,6,False
+A5047849647,Danilo José Silva Moreira,10,1,3,False
+A5137011515,Carla Santiago Fontenele Gomes Guatura,11,14,6,False
+A5076267507,Rommel Gabriel Gonçalves Ramos,7,11,20,False
+A5001324899,Amanda Feliciano Silva,3,16,1,False
+A5034648334,Adriana Teixeira Reis,16,2,16,True
+A5045950497,Glória Menezes,9,17,9,True
+A5043134307,Victor Ney Nunes Tozello,15,6,15,True
+A5076250472,Valmir Santana Santos Júnior,5,4,4,False
+A5118748664,Fabiana Alves Carriel,12,3,12,True
+A5060222111,Lucas Yuri Cetrangolo,3,1,3,True
+A5058403001,José Paulo Florenzano,4,4,4,True
+A5089120262,Carlos Henrique Dacoregio Perin,14,14,6,False
+A5046387741,Anderson Ferreira de Souza,7,11,20,False
+A5038964215,Eunice Maria de Toledo Damito,1,16,1,True
+A5046063755,Vitor Hernanes,14,14,6,False
+A5137066140,Thais Marcondes Jacomini,11,14,6,False
+A5006801124,CARLOS ALBERTO EGUEZ JELSKI,15,6,15,True
+A5019757461,Otávio Soriano Teruel Pagamisse,14,14,6,False
+A5086104882,Ana Valéria Barbosa da Silva,21,12,13,False
+A5063205419,Luisa Hercowitz Tagnin,1,16,1,True
+A5019999763,Jessica Jamile Simon,3,1,3,True
+A5114793964,Luiza Brazuna,4,4,4,True
+A5056178476,Sérgio Borges Bálsamo,12,3,12,True
+A5119372989,Bianca Argentino,6,1,3,False
+A5074337512,Valéria Kabzas Cecchini,17,15,14,False
+A5029257991,Rayssa Fabiana Chamma,12,3,12,True
+A5025636164,Bruna Carone Dias,8,5,8,True
+A5041132732,Túlio Stefanin Volpiani,15,6,15,True
+A5068137002,Babak Sarani,14,14,6,False
+A5080289599,Thais Chab Campano Latorre,0,10,0,True
+A5137017902,Beatriz Guedes Borges de proença,11,14,6,False
+A5026223801,Natalia Murate Junqueira,1,1,3,False
+A5007748477,Grácia Maria Garcia Silva,1,1,3,False
+A5103787000,José Iesca Rodrigues,19,13,19,True
+A5044490518,Gabriela Filgueiras Sales,8,5,8,True
+A5058707244,Enio Márcio Maia Guerra,1,16,1,True
+A5062891622,Daniela Carvalho Fernandes,17,20,17,True
+A5011891275,B. Rubin,1,16,1,True
+A5031727814,Guilherme Ricardo Nunes Silva,14,14,6,False
+A5027203841,Kallita Ester Magalhães,20,12,13,False
+A5011237101,Lucas P. Neff,14,14,6,False
+A5088659008,Leão Serva,10,9,5,False
+A5089648657,Evandro de Almeida,19,13,19,True
+A5060359395,Felipe de Oliveira Teixeira,3,16,1,False
+A5108405968,Cristiano Roberto Grimaldi Barcellos,12,3,12,True
+A5009270586,Vítor Hernandes Lopes,14,14,6,False
+A5034473495,Victor Sancassani,10,1,3,False
+A5051527417,Iara Susi Maria Silva,16,2,16,True
+A5101342571,Leticia Gouvea Rodrigues,1,1,3,False
+A5006902747,Juliana Fonseca de Oliveira Neri,13,12,13,True
+A5055180350,Maria Cristina Rodel Cuter,1,1,3,False
+A5093331135,Julia Naomi Mazoni Sasaki,3,1,3,True
+A5114406511,Janice Ferreira dos Santos,4,4,4,True
+A5030320224,Paula Regina Perón,1,16,1,True
+A5102530338,Ieda Ribeiro,1,1,3,False
+A5078192555,Tânia Filomena Knittel,7,21,7,True
+A5047211023,Regina Célia Fortuna Broti Gavassa,13,1,3,False
+A5037840639,Jaqueline Lima de Menezes,0,10,0,True
+A5122283273,Nadia Silveira,13,19,18,False
+A5064377360,Tom Pessoa Securato,4,1,3,False
+A5004047964,Amanda de Sylvio Goulart,17,20,17,True
+A5057741159,Ronaldo D’Ávila,12,1,3,False
+A5057407492,João Antonio Lopes,4,4,4,True
+A5102626080,Mathias Spínola de Góis Lima,4,4,4,True
+A5042558148,Alcidis Ferreira da Costa,4,4,4,True
+A5090725463,Emilio Michele Cirillo,17,15,14,False
+A5121988614,Marcela Campelo Lara Calefe,21,1,3,False
+A5014391680,Gabriel Sardini Covello,15,6,15,True
+A5057211716,Beatriz Ribeiro Farinha,0,10,0,True
+A5099470041,LUCAS MIRANDA CAPÓSSOLI,12,1,3,False
+A5013277356,Gabriela Karabachian Tebar,14,14,6,False
+A5111030778,Matheus Lucena de Macedo,6,14,6,True
+A5092175858,Bruna Vanessa Quevedo,9,0,2,False
+A5062345241,Newton Silva,19,19,18,False
+A5090354940,Roberta Cristina da Silva,4,4,4,True
+A5051727972,Mauricio Kenji Ishida,9,17,9,True
+A5049523795,Caio Eduardo Doná Araújo,17,15,14,False
+A5042585114,Beatriz D’Andrea Pigossi,12,1,3,False
+A5076090188,Andrea Gabriela do Prado Amorim,18,19,18,True
+A5028020732,Edie Benedito Caetano,15,6,15,True
+A5092938232,Leonardo Altieri Carletti,15,6,15,True
+A5006275371,Daniel Couto Gatti,7,11,20,False
+A5034777737,Mitsuko Aparecida Makino Antunes,10,18,10,True
+A5116037002,Julia Scaramal Mello,3,1,3,True
+A5060560054,Ícaro Luiz de Sousa Silva,4,4,4,True
+A5029848031,Elis Oliveira,14,14,6,False
+A5082134565,Stella Soares Ascenção,17,20,17,True
+A5084417081,Cecília Torqueti de Barros,9,17,9,True
+A5023429881,Maria do Carmo Guedes,10,18,10,True
+A5007836682,Carlos von Krakauer Hübner,6,14,6,True
+A5061143558,Karlene Thayane Barros da Silva,1,16,1,True
+A5099345483,Ararê Dias Calia,1,1,3,False
+A5063881398,Eliana de Fatima Martins Greghi,1,1,3,False
+A5099381273,Kilder Christofoli,15,6,15,True
+A5137023036,Yukie Correia Konish,11,14,6,False
+A5028685078,Fernanda Folla Pompeu Marques,11,14,6,False
+A5058306743,Crisomar Lôbo de Souza,21,7,21,True
+A5081985163,Shahin Mohseni,14,14,6,False
+A5050291488,Viviane Letícia Silva Carrijo,18,8,11,False
+A5136994724,Julia Rita Arikawa Tortorelli Da-silva,6,14,6,True
+A5051309411,Ricardo Pereira Rios,4,4,4,True
+A5042587418,Rosana Maria Paiva dos Anjos,2,16,1,False
+A5119537548,Rafael Silva,4,4,4,True
+A5098683611,Maria Feliciana Amaral,18,19,18,True
+A5063862086,Joyce Miranda Leão Martins,19,19,18,False
+A5122533630,Victor Alexandre Ferreira de Almeida,10,1,3,False
+A5113278737,Letícia Stefani Pacheco,14,14,6,False
+A5003040104,John Eiji Senaha,4,4,4,True
+A5032369689,Ana Lúcia Tinoco Cabral,16,2,16,True
+A5003560520,Matheus A.R. de Souza,6,14,6,True
+A5089572524,Bruna Maria Pereira da Silva,19,13,19,True
+A5106906354,Aimê Heloina Cândido da Silva Santos,10,1,3,False
+A5053127983,Alexandre Hamilton Bugelli,13,12,13,True
+A5028871809,Fernando de Almeida Santos,4,4,4,True
+A5118667265,Samir Nassif Palma,21,7,21,True
+A5122506200,Jorge Nebhan Haidar Filho,6,14,6,True
+A5041102332,Guilherme da Mata Lucena,6,14,6,True
+A5068859756,Aurélio Sbizzarro Neto,4,4,4,True
+A5004896599,Rebeca da Silva Sousa,1,16,1,True
+A5064141182,José Eduardo Martinez,0,10,0,True
+A5002544209,Márcio Cardoso Machado,21,1,3,False
+A5030226042,Gabriel Theodoro Soares,10,9,5,False
+A5063843547,Gilberto Santos Novaes,0,10,0,True
+A5045735563,José Augusto Costa,1,16,1,True
+A5097958322,Giulia de Moraes Grilo,12,3,12,True
+A5019700035,Cássia Ávila Duarte,13,12,13,True
+A5101093681,Camila Ananias Cardoso,5,4,4,False
+A5062691804,Elaine Pinheiro Palmeira,21,1,3,False
+A5108589362,José Victor Martinez,0,10,0,True
+A5101625632,Carlos Alberto de Oliveira,9,1,3,False
+A5021098126,Melissa Nóbrega Vasques de Freitas,0,10,0,True
+A5070182456,João Pedro Franco Leal de Oliveira,3,1,3,True
+A5019484856,Felipe Leonardo,1,16,1,True
+A5042379972,Gabriela Feres Sapienza,3,1,3,True
+A5055307080,Daniel Komatsu,9,0,2,False
+A5019473973,David de Oliveira Lemes,7,21,7,True
+A5047496600,Mateus Sudario Alencar,8,5,8,True
+A5113430029,Manoela Rios,11,14,6,False
+A5051988286,Adriano Chiereghin,0,10,0,True
+A5025338259,Fernando Antônio de Almeida,1,16,1,True
+A5054693131,Thalita Gabrieli Sanches Vasques,11,1,3,False
+A5034817499,João Carlos Ramos Dias,12,3,12,True
+A5007578608,Adelmário Cavalcanti Nogueira Júnior,15,6,15,True
+A5120268709,Caroline Zapelini,9,17,9,True
+A5068586170,Maria da Graça Moreira da Silva,13,12,13,True
+A5045037708,Marcelo Augusto Fontenelle Ribeiro,14,14,6,False
+A5034859503,Alessandra Raphael Novelli,12,3,12,True
+A5092938231,Igor Silva de Novais,15,6,15,True
+A5082741596,Viviane Inada de Oliveira Lima,1,1,3,False
+A5041587850,Gilson Luchesi Delgado,12,3,12,True
+A5040267971,Eliana Aparecida de Rezende Duek,9,0,2,False
+A5030118426,José Carlos Barbosa Lopes,18,19,18,True
+A5026757745,Alex Garrido,18,19,18,True
+A5067770492,Maximilian Peter Forssten,14,14,6,False
+A5102410683,Wagner Lopes Moreira Júnior,20,1,3,False
+A5076105633,Miguel Vieira Paschoal,8,1,3,False
+A5022736761,Letícia Goes,3,1,3,True
+A5083159303,Rafaela Smaniotto,3,14,6,False
+A5042816449,Lucas Alves de Oliveira Lima,21,7,21,True
+A5020011221,Winfried Nöth,10,9,5,False
+A5104114736,Sofia Barros,9,1,3,False
+A5085912771,Flavia Pedrini,9,17,9,True
+A5005722145,Beatriz Moreti Bellenzani,1,16,1,True
+A5035574005,Marta Wey Vieira,3,16,1,False
+A5083031786,Larissa Araujo Santos,8,5,8,True
+A5027225188,Luciana Adorno Sattin Rodrigues,1,1,3,False
+A5102659788,Ívina Mariana Duarte Marinho e Silva,21,7,21,True
+A5029391011,Ana Luíza Almeida Andrade,6,14,6,True
+A5031560458,Elisio Carolino Sousa Santos,21,1,3,False
+A5042969191,Wagner Barbosa de Lima Palanch,13,12,13,True
+A5048072511,Cyntia Watanabe,3,1,3,True
+A5086988190,Mônica Oliveira Bernardo,1,16,1,True
+A5082499388,Paulo de Melo,20,12,13,False
+A5006833166,Valmir De Santana Santos,5,4,4,False
+A5112754809,Gustavo Venâncio dos Santos,9,1,3,False
+A5017719600,Leandro Evangelista Poli,4,4,4,True
+A5039366594,MARIANNA KONYOSI MIYASHIRO,21,1,3,False
+A5064971975,Marcos Antônio Maia de Oliveira,21,7,21,True
+A5080912737,Ivelise Fortim,1,16,1,True
+A5031137399,Rodrigo César Gomes,9,17,9,True
+A5075071085,Juliana Naomi Okamoto,3,1,3,True
+A5086957256,Clécia Simone Gonçalves Rosa Pacheco,21,7,21,True
+A5018255114,Caíque Moreira Campos,0,1,3,False
+A5102628288,Filipe Feitosa de Carvalho,9,17,9,True
+A5061446058,Paulo Henrique Pires de Aguiar,3,16,1,False
+A5081338299,Levy Henrique Bittencourt Neto,10,9,5,False
+A5012538685,Fernando José de Almeida,13,12,13,True
+A5075454327,Rafael Vicente Lucena,3,16,1,False
+A5101313174,Erick Quintino Dos Santos,7,11,20,False
+A5117445105,Ana Carolina Cavalheri,8,1,3,False
+A5003437998,Eduardo Luís Cruells Vieira,15,6,15,True
+A5120010561,Bárbara M Bononi,6,14,6,True
+A5116349494,Fernando de Almeida Santos,21,1,3,False
+A5016773661,Gabriel Vieira Mendes Figueiredo,17,20,17,True
+A5088695518,Júlio César Gali,15,6,15,True
+A5080248911,Suzana Rosa Dos Santos,4,4,4,True
+A5032643349,Camila Grandberg,15,1,3,False
+A5054059001,Mariana Oliva Cassará Carvalho,12,3,12,True
+A5057569441,Rafael de Lima Silva,11,14,6,False
+A5064671275,Andréia Regina Silva Cabral Libório,13,12,13,True
+A5037071301,Rafaella Dourado Lima,1,16,1,True
+A5113113770,Isabela de Souza Ramos,10,1,3,False
+A5014039359,Lia D’Alessandro Pazin,21,7,21,True
+A5067049156,Ana Carolina Cavalheri,2,16,1,False
+A5075082160,Maria Jucilene Rodrigues Vieira da Silva,4,4,4,True
+A5050196431,Henri Augusto Korkes,8,1,3,False
+A5092804710,Fernando Viana de Oliveira Filho,4,4,4,True
+A5054325137,José Carlos Marion,4,4,4,True
+A5053497235,Ana Lúcia Madsen Gomboeff,16,2,16,True
+A5062917589,Newton Calegari,7,21,7,True
+A5119595895,Kaique G. Hergesel,9,17,9,True
+A5050772087,Maria Cilene Lucas Vieira,18,19,18,True
+A5023124205,Wanda Maria Junqueira de Aguiar,16,2,16,True
+A5057466614,Antônio J. M. M. Neto,6,14,6,True
+A5080106628,Eliane Pinheiro Fernandes,16,2,16,True
+A5057444480,José Carlos Menegoci,3,16,1,False
+A5093308960,João Francisco Farhat Kehdi,8,1,3,False
+A5120848251,Gabriela Casado,12,3,12,True
+A5001164804,Jorge Vieira da Silva,20,1,3,False
+A5097958321,Isabella Pacifico Hildebrandi,12,3,12,True
+A5110616090,Erika Ribeiro Fernandes,19,13,19,True
+A5085945669,Emerson de Albuquerque Seixas,12,3,12,True
+A5087695288,Agda Malheiro Ferraz de Carvalho,16,2,16,True
+A5051042579,Marcelo Augusto Vieira Graglia,19,13,19,True
+A5034411287,Willians Alves Rocha,7,21,7,True
+A5110720858,Gustavo Costa Oliveira,21,1,3,False
+A5031536410,Maria Helena Senger,3,16,1,False
+A5082421809,Luiz Mário Bellegard,1,1,3,False
+A5011268974,Mario Luiz Watanabe Gomes Martins,3,1,3,True
+A5055836110,Thaïs Helena Falcão Botelho,10,1,3,False
+A5058091229,Maria Helena da Conceição,4,4,4,True
+A5009073823,María José Ruiz,13,12,13,True
+A5019706727,Maria Otília José Montessanti Mathias,7,21,7,True
+A5054423395,Stela Souza Peña,9,17,9,True
+A5103844053,Rodnei Pereira,10,1,3,False
+A5038035868,Alípio Casali,13,19,18,False
+A5013358864,Isabella Martelli Rocca,6,1,3,False
+A5010802693,Leonardo Nelmi Trevisan,20,20,17,False
+A5018824234,Fernanda Coelho Liberali,18,8,11,False
+A5039522129,Carolina Federicci Haddad,8,5,8,True
+A5050685270,Sando Blasi Esposito,3,1,3,True
+A5020646453,Martti Antila,0,10,0,True
+A5014770915,Sandra Maria da Silva,5,4,4,False
+A5015326476,Heloisa Paes de Barros Arruda,7,21,7,True
+A5113847461,Lucio Hanai Viana,4,4,4,True
+A5032526955,Marina Vieira Maia,8,5,8,True
+A5014569425,José Jorge,3,16,1,False
+A5120848253,Izabela Zeh Fiuza,12,3,12,True
+A5120334953,Thiago Ferreira de Campos,15,1,3,False
+A5114406512,Flavia Braga de Souza,4,4,4,True
+A5101234020,José Octávio H. R. Ferreira,12,3,12,True
+A5013878482,Rodrigo Guimarães Motta,20,1,3,False
+A5104200908,Júlia Martins do Amaral,1,16,1,True
+A5073235253,Caíque Souza Jorge,0,1,3,False
+A5009886237,Rafael Pauletti Gonçalves,0,10,0,True
+A5010515727,Igor Queiroz Pedroso,12,1,3,False
+A5104107050,Jéssica Leão,1,16,1,True
+A5035361997,Fernando Luís Almeida,1,16,1,True
+A5057179107,Anna Maria Gouvea Melero,9,17,9,True
+A5039283198,Edivaldo Batista da Silva,4,4,4,True
+A5027075685,Maria de Jesus Ferreira César de Albuquerque,13,12,13,True
+A5057035658,Marcelo Galdino,7,21,7,True
+A5094148371,José Lucas Rodrigues Salgueiro,14,14,6,False
+A5102590592,Nathan Gabriel Reatti da Silva,17,20,17,True
+A5086680708,Alexandra Fogli Serpa Geraldini,3,1,3,True
+A5118667267,Waldir Carvalho Netto,21,7,21,True
+A5071121819,Kamilla Tietz,4,4,4,True
+A5071806859,Lucia Maria Cuque,7,21,7,True
+A5036998715,Dora Kaufman,10,1,3,False
+A5099164935,Luis Eduardo Viegas,10,13,19,False
+A5054952177,Michelle Li Pin Peng,12,3,12,True
+A5067772878,Gisleise Nogueira de Aguiar,4,4,4,True
+A5080183251,Lígia Oliveira Mattos,12,3,12,True
+A5125615801,Michelle Sheila Mayumi Gunji,4,4,4,True
+A5094150743,Hugo do Carmo Missé Vitalli,4,4,4,True
+A5025647214,María Elizabeth Bianconcini de Almeida,13,12,13,True
+A5032441782,Neide de Aquino Noffs,13,12,13,True
+A5035413073,Nelson Brancaccio dos Santos,9,17,9,True
+A5053451395,Ana Clara Salviato Capassi,8,5,8,True
+A5121433606,Victor Fiorotti,18,19,18,True
+A5042923602,Fabiana Aparecida Mayrink de Oliveira,7,21,7,True
+A5051255332,Sandra Joyce Silva de Souza,5,4,4,False
+A5066984125,Ana Lídia M. Almeida,9,17,9,True
+A5028344288,Thaís Oliveira Utiyama,1,1,3,False
+A5054553133,Bianca Sabino Leocádio Antunes,9,17,9,True
+A5036405916,Keissy Évelyn Rodrigues Alves Dias,4,4,4,True
+A5092736269,Marcelo Jr,14,1,3,False
+A5059824590,Patrick Cavalcanti Siqueira,1,16,1,True
+A5067174229,Guilherme Benette,6,14,6,True
+A5083862730,Sandra Cavaletti Toquetão,18,19,18,True
+A5056964173,Elvira Maria Godinho Aranha,16,2,16,True
+A5050729469,Matheus Rauen Oliveira,12,3,12,True
+A5057841253,Camila Gomes Arellaro Caetano,13,1,3,False
+A5122121660,Raquel Farias,21,1,3,False
+A5137048795,Thiago da Silva Cornelio,11,1,3,False
+A5040147096,VITOR LUIZ MANSUR SILVA,15,6,15,True
+A5074393017,Guilherme Henrique de Oliveira Cestari,10,9,5,False
+A5081749152,Janaína dos Santos Benvindo,21,7,21,True
+A5086809485,Ladislau Dowbor,13,12,13,True
+A5009134958,Ronaldo Antonio Borghesi,11,14,6,False
+A5109681828,Janaína Almeida Bastos,17,20,17,True
+A5107156936,Arthur Gonçalves Spada,19,19,18,False
+A5035824959,Helena B Niero,14,1,3,False
+A5099381270,Vinicius Santos Bueno,15,6,15,True
+A5098661874,Gabriel Lima de Carvalho,15,6,15,True
+A5061203285,Rafaela Chiarini Batistella,2,16,1,False
+A5115994538,Felipe Fernandes Iazzetti,11,14,6,False
+A5081866698,Tania Fátima Gómez Sánchez,13,12,13,True
+A5072885493,Alberto Galhego Neto,9,17,9,True
+A5015408185,Thaís Almeida Costa,13,12,13,True
+A5119750273,Marina Melo Pedroza,18,19,18,True
+A5110032068,Marcela Pellegrini Peçanha,3,1,3,True
+A5063073492,Eduardo Álvaro Vieira,15,6,15,True
+A5002047284,Christiane Machado Chen,12,3,12,True
+A5120848254,Carole Grippi,12,3,12,True
+A5070526739,Karen Cristina Barbosa Chaves,15,6,15,True
+A5042020128,Rosyane Costa de Arruda Campos,1,1,3,False
+A5093330682,Rubens Volpato Galvani Simiano,14,14,6,False
+A5119488580,Mariana Marques Seixas,3,1,3,True
+A5084336833,Pedro Henrique Araujo de Amorim,12,1,3,False
+A5054418421,Marcos Nascimento Magalhães,18,19,18,True
+A5101826754,Carlos Eduardo de Souza,10,1,3,False
+A5025938796,Andressa Zacharias Bendine,1,1,3,False
+A5058398246,Paulo Romaro,21,12,13,False
+A5076046444,José Carlos Trindade Filho,4,4,4,True
+A5067731591,R. A. M. Cadaval,0,10,0,True
+A5041598008,Walter Stefanuto,12,3,12,True
+A5065739381,Mamerto Granja Garcia,4,4,4,True
+A5035649573,Renata Maria Nogueira de Oliveira,1,16,1,True
+A5137002297,Bianca dos Santos Argentino,11,14,6,False
+A5106729278,Felipe Moreira Borges Nascimento Fabbrini,1,1,3,False
+A5120151402,Julia Mores Schumacher,12,3,12,True
+A5074745751,Maria Alfredo Moreira,13,12,13,True
+A5018472993,Eveline Bouteiller,10,18,10,True
+A5094069609,Esdras Tomaz De Almeida,7,21,7,True
+A5011650687,Andréa Soares,4,4,4,True
+A5048286963,Maria Eduarda Figueiredo Rebolho,2,16,1,False
+A5025334057,Lucas Camargo Soares Carvalho da Silva,9,17,9,True
+A5005550266,Danilo Nunes,20,20,17,False
+A5053068467,Maria Carolina Diana Simões,0,10,0,True
+A5030969989,Milena Maria Nunes de Matos Carmona,18,19,18,True
+A5035690276,Sueli Cristina Marquesi,16,2,16,True
+A5007134357,Tatiana Sansone Soster,13,12,13,True
+A5032911797,Ivan Luis Agnelli Torretta,20,1,3,False
+A5041256808,Vinicius Vertematti de Castro,14,14,6,False
+A5063448966,Priscila Gabriela Costa,21,1,3,False
+A5072876236,Júlia Santos do Cabo,1,16,1,True
+A5056840473,Luciano Antônio Prates Junqueira,20,1,3,False
+A5032603105,Renata Mendonça de Fazio,4,4,4,True
+A5119546531,Rafael Felix Pelvini,13,1,3,False
+A5100586250,Patricia Barbosa da Silva,4,4,4,True
+A5062283175,Antônio Carlos Caruso Ronca,10,18,10,True
+A5060006268,Raquel Aparecida de Oliveira,1,16,1,True
+A5095881405,Natália Ferreira Caneto,1,1,3,False
+A5021210669,Diogo Cortiz,7,21,7,True
+A5108880818,Andre Bortolino de Mendonca,4,4,4,True
+A5059428172,Heloisa Candia Hollnagel,4,4,4,True
+A5093330683,Julia Hoepers Willemann,14,14,6,False
+A5003101973,Joe Luiz Vieira Garcia Novo,12,3,12,True
+A5089348411,Dario Mendes Júnior,9,17,9,True
+A5041788844,Lucila Lerro Rupp,13,12,13,True
+A5005362595,Rebeca Barreiros Rolim,21,1,3,False
+A5036246727,Luiza Lista Bertonha,1,16,1,True
+A5119695794,Núbia dos Reis Sampaio,15,6,15,True
+A5089144323,Simone Dota Simis,15,6,15,True
+A5103181636,Suzana Guimarães Moraes,1,16,1,True
+A5010911042,Vivian Menezes Irineu,1,1,3,False
+A5120823100,Laís Stephany do Carmo Vieira Feitosa,21,1,3,False
+A5048603815,Ulisses Del Nero,8,1,3,False
+A5097984490,Eduardo Castellani Gomes dos Reis,10,1,3,False
+A5061666600,Luciana de Araújo Brito Buttros,8,5,8,True
+A5004232644,Silvana Gobbi Martinho,19,19,18,False
+A5064722136,Penélope de Lima Petuco,3,1,3,True
+A5077833501,Gabriela Ajani Venturoso,4,4,4,True
+A5040963394,Beatriz R. D. da Silva,6,14,6,True
+A5093776630,Odeilso Denis Leite,7,21,7,True
+A5094193188,Veronica Fontes de Assis,2,16,1,False
+A5039951202,Francisco Antônio Serralvo,21,12,13,False
+A5085353897,Renato José Bauer,8,1,3,False
+A5002475399,José Francisco Moron Morad,1,16,1,True
+A5078486643,Maria Cristina Sanches Amorim,1,16,1,True
+A5016976759,Renata Boralli,6,14,6,True
+A5066911189,Filipe Augusto Colombini,10,18,10,True
+A5031734603,Luís Fernando Gomes de Albuquerque,4,4,4,True
+A5099482065,Wilson Nunes Neto,0,10,0,True
+A5092760419,Hugo Marques Da Silva,7,11,20,False
+A5034047957,Nathália Oliva Marcon,3,1,3,True
+A5107631218,Luiz Henrique Santos Cardoso,4,4,4,True
+A5012988194,Marina Perini Françoso,9,17,9,True
+A5013498098,Giane Cristina de Moraes Garcia,12,3,12,True
+A5022576105,João Almeida Santos,1,16,1,True
+A5065163487,Vinicius Costa Patto dos Santos,15,6,15,True
+A5122491257,Fabiano Cardoso Boa Sorte,0,1,3,False
+A5037293511,Ana Carolina Zenone,20,12,13,False
+A5057523645,Nadia Yumi Hatamoto,8,5,8,True
+A5040669955,Jéssica Asami,9,0,2,False
+A5109870101,Danilo Vidal Ribeiro Martins,15,6,15,True
+A5101744109,Pedro Henrique Simm Pires de Aguiar,3,16,1,False
+A5029215286,Juliana Souza,6,14,6,True
+A5061846624,Danilo Pássaro Pires de Mello,15,6,15,True
+A5063526382,João Pedro Benzaquen Perosa,10,18,10,True
+A5039354001,Vera Chaia,19,13,19,True
+A5012357847,Begoña Rumbo Arcas,13,12,13,True
+A5063415815,Maria Cecília Camargo Magalhães,18,19,18,True
+A5103765163,Priscila Castro,1,16,1,True
+A5040878969,Ituo Teshima Filho,12,3,12,True
+A5101219536,Janete Regina Silveira Moreira,17,20,17,True
+A5014047614,Francisco Roldineli Varela Marques,21,7,21,True
+A5060316118,Judson de Carvalho Vieira,20,20,17,False
+A5031138385,Pâmela Soto Garcia,9,17,9,True
+A5038438787,Maurício Kazuyoshi Minata,11,14,6,False
+A5030824823,Patricia Varotto Wanderley,12,3,12,True
+A5120848252,Giovana Ragazzoni Mangini,12,3,12,True
+A5073906309,Maria Aparecida Custódio Marcolino,13,12,13,True
+A5014008942,Ruzia Chaouchar dos Santos,10,18,10,True
+A5090576433,Danielle Ferraro,10,9,5,False
+A5029207343,Elaine Ribeiro de Oliveira,21,7,21,True
+A5101217201,Eduardo Ferezim Santos,1,16,1,True
+A5137012458,Camilli Moraes Goulart,6,14,6,True
+A5001744177,Maura Pardini Bicudo Véras,10,1,3,False
+A5065789351,Belmiro do Nascimento João,21,7,21,True
+A5033246932,Marcelo Antonio Treff,20,20,17,False
+A5047704238,Cristiane Samária Gomes da Silva,7,21,7,True
+A5101407213,Alexandre Gomes,6,14,6,True
+A5001262991,Katia El Id,1,16,1,True
+A5010880201,Thiago Leme da Silva,17,20,17,True
+A5077046780,Lucas Pereira de Oliveira,17,20,17,True
+A5082563218,João Carlos Ramos‐Dias,12,3,12,True
+A5065188846,Laurinda Ramalho de Almeida,10,18,10,True
+A5116505046,Moira Malzoni,10,18,10,True
+A5059124565,Juliana Caetano Nêto,10,18,10,True
+A5071467192,Fabiane Domingues de Magalhães de Almeida,20,1,3,False
+A5137082336,Paulo Henrique Alves Júnior,11,14,6,False
+A5113223258,Marcos Vinicius Tassote da Silva,17,15,14,False
+A5039762154,Susana Cristina Lima da Costa e Silva,21,1,3,False
+A5023676129,João José Sabongi Neto,15,6,15,True
+A5040162201,Fernando Fukunaga,20,1,3,False
+A5054323571,Jorge Henna Neto,3,1,3,True
+A5013384056,Jacqueline Pereira da Silva,1,1,3,False
+A5020641331,Guilherme B. G. Silva,9,17,9,True
+A5019750511,Ie Tjie Lian,3,16,1,False
+A5009097844,Nicoli Abrão Fasanella,1,16,1,True
+A5043353744,Daniela Mary Terra,20,12,13,False
+A5023643363,Adriana Buarque de Gusmão Gomes de Freitas,21,7,21,True
+A5067930554,Dalila Iari Silva Barbosa,0,10,0,True
+A5101430192,Danilo de Assis Pereira,3,1,3,True
+A5077675605,Ana Júlia Campi Nunes de Oliveira,3,1,3,True
+A5098736349,Leticia de Conti Serec,19,13,19,True
+A5019662288,Luiz Gustavo Peixoto,17,20,17,True
+A5048099143,Bruna Zini de Paula Freitas,11,14,6,False
+A5029451627,Gisele Regina de Azevedo,1,1,3,False
+A5079497966,Tulio Mendes Quito Alves,0,10,0,True
+A5000963779,Fernanda Cardoso Romão Freitas,20,12,13,False
+A5012014369,Humberto Pinto de Matos,8,5,8,True
+A5016290248,Marcelo de Mattos Salgado,10,1,3,False
+A5069363446,Rafaella de Almeida Sousa,1,16,1,True
+A5015183109,Mariana Cordero Juve Rodrigues,1,1,3,False
+A5041353195,Ricardo Maciel Gazoni,10,1,3,False
+A5043178943,Pedro Paulo Perroni da Silva,8,5,8,True
+A5112976206,Államy Danilo Moura e Silva,4,4,4,True
+A5037082294,Bianca Sgai Franco Medeiros,18,19,18,True
+A5052443746,Roberta Dabdab,10,9,5,False
+A5056112028,Marlene Moraes Rosa Chinelato,1,1,3,False
+A5003326789,Larissa Picinato Mazuchelli,18,8,11,False
+A5143205986,Faculdade de Economia e Administração - PUC/SP,21,7,21,True
+A5078286055,Bárbara Jorge Neves dos Santos,4,4,4,True
+A5020400014,Matheus Jorge Assali,0,10,0,True
+A5020186646,Iraide Ancelmo Bonfim Pita,20,20,17,False
+A5113362029,Kathlen Marques dos Santos,17,20,17,True
+A5137047582,Mariana Miho Chibana,6,14,6,True
+A5072428685,Maria Emiliana Lima Penteado,16,2,16,True
+A5104074631,Alexandre Fernandes Andrade,4,4,4,True
+A5005183302,Alfredo Mendes Steffen,15,6,15,True
+A5063737718,Tatiana Almendra Dutra,20,20,17,False
+A5122938566,Fabio de Miranda,19,13,19,True
+A5039465560,Vera Maria Nigro de Souza Placco,10,18,10,True
+A5026275564,Fabíola Rosa Picosse,1,1,3,False
+A5114766278,Laura Maria Diani,3,1,3,True
+A5054650555,Antônio Robles,4,4,4,True
+A5082215806,Nicole Soares Resende,20,20,17,False
+A5056299344,Roberto Carlos de Oliveira,19,13,19,True
+A5099381271,Giovanni Chammas Consorte,15,6,15,True
+A5061411172,Wesley Batista Araújo,13,12,13,True
+A5003175761,Iara Cristina de Fátima Mola,20,1,3,False
+A5041927158,Rebecca de Souza Costa,0,10,0,True
+A5038302836,Sandro Blasi Espósito,3,16,1,False
+A5114741452,Isaías Lopes da Cunha,4,4,4,True
+A5007995635,Augusto Felippe Caramico dos Santos,4,4,4,True
+A5038473840,Noêmia Lazzareschi,19,13,19,True
+A5091416598,Cristiano A. F. Zerbini,1,1,3,False
+A5064947179,Renata Leme,9,17,9,True
+A5093330684,Isabela Mendonça Destro,14,14,6,False
+A5082235683,Daniela Gonçalves de Souza,11,14,6,False
+A5012810596,Edmir Kuazaqui,4,4,4,True
+A5114217444,Michele Rodrigues,13,12,13,True
+A5084204852,Andréa Soares Da Silva,4,4,4,True
+A5069883121,Ana Alice Amaral de Oliveira,12,3,12,True
+A5055088719,Roberto Sanches Padula,17,15,14,False
+A5068927278,Luis Antonio Volpato,4,4,4,True
+A5077847675,Bárbara Letícia Ferreira de Carvalho,15,6,15,True
+A5027109314,Jeanny Meiry Sombra Silva,10,18,10,True
+A5093942894,Imaculada Da Conceição,17,20,17,True
+A5143489677,Harley Sato,10,18,10,True
+A5062015086,Arthur Hayasi Maniero,9,17,9,True
+A5038105338,Henrique Ribeiro Tavares,10,18,10,True
+A5084842620,Vitor Maia Santos,10,1,3,False
+A5072970290,Alexandre Luzzi Las Casas,21,7,21,True
+A5102609613,André Augusto De Oliveira,7,21,7,True
+A5078006055,Rodrigo Gomes,9,17,9,True
+A5049958257,Augusto L. Hilkner,6,14,6,True
+A5059639735,Viviane Klen-Alves,18,8,11,False
+A5038261445,Vanessa Rigoni Marcato,9,17,9,True
+A5001591922,Cristina Maria Alcântara de Brito Vieitez,21,1,3,False
+A5093655717,Gustavo Porto Oliveria,0,10,0,True

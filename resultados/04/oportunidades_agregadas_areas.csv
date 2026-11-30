@@ -1,0 +1,19 @@
+﻿par_areas,pares_candidatos,similaridade_mediana
+Arts and Humanities ↔ Arts and Humanities,3,0.0684931506849315
+"Arts and Humanities ↔ Business, Management and Accounting",1,0.05
+Arts and Humanities ↔ Computer Science,26,0.24285714285714285
+Arts and Humanities ↔ Medicine,1,0.10526315789473684
+Arts and Humanities ↔ Social Sciences,16,0.13392857142857142
+"Business, Management and Accounting ↔ Computer Science",21,0.05405405405405406
+"Business, Management and Accounting ↔ Decision Sciences",1,0.2857142857142857
+"Business, Management and Accounting ↔ Social Sciences",17,0.2
+Computer Science ↔ Computer Science,199,0.5
+Computer Science ↔ Medicine,24,0.125
+Computer Science ↔ Social Sciences,73,0.16666666666666666
+Decision Sciences ↔ Social Sciences,1,0.06451612903225806
+Engineering ↔ Mathematics,1,0.0546875
+Engineering ↔ Social Sciences,2,0.06797235023041474
+Mathematics ↔ Mathematics,1,0.2
+Mathematics ↔ Social Sciences,6,0.22195121951219512
+Medicine ↔ Social Sciences,5,0.06451612903225806
+Social Sciences ↔ Social Sciences,169,0.16666666666666666

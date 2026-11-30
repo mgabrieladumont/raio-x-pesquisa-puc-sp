@@ -1,0 +1,1484 @@
+﻿instituicao_id,instituicao,grau_ponderado,pagerank,grau,comunidade,classificacao_pais,paises_inferidos
+I17974374,Universidade de São Paulo,1391,0.032417453847525195,510,1.0,nacional (BR),BR
+I181391015,Universidade Estadual de Campinas (UNICAMP),622,0.013723012041787018,237,1.0,nacional (BR),BR
+I88273585,Universidade Federal de São Paulo,491,0.011296618916805608,211,1.0,nacional (BR),BR
+I879563668,Universidade Estadual Paulista (Unesp),446,0.010379679575261085,217,1.0,nacional (BR),BR
+I122140584,Universidade Federal do Rio de Janeiro,382,0.008279728647535964,189,1.0,nacional (BR),BR
+I110200422,Universidade Federal de Minas Gerais,333,0.007669378828896303,174,1.0,nacional (BR),BR
+I25112270,Universidade Federal de Pernambuco,266,0.0056539279622005315,107,1.0,nacional (BR),BR
+I4210145268,Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo,260,0.005414361111462951,135,1.0,nacional (BR),BR
+I52418104,Universidade Federal do Paraná,257,0.005530277393685438,136,1.0,nacional (BR),BR
+I45643870,Pontifícia Universidade Católica do Rio Grande do Sul,227,0.004745604875266702,121,1.0,nacional (BR),BR
+I3017888287,Universidade Nove de Julho,223,0.005272936997136967,133,1.0,nacional (BR),BR
+I150729083,Universidade de Brasília,209,0.005070617074972692,129,1.0,nacional (BR),BR
+I130442723,Universidade Federal do Rio Grande do Sul,209,0.0048010875987266385,114,1.0,nacional (BR),BR
+I126158947,Universidade Federal da Bahia,207,0.004772042600222751,99,1.0,nacional (BR),BR
+I79889768,Universidade Federal de Alagoas,202,0.004105784333897692,51,1.0,nacional (BR),BR
+I4104125,Universidade Federal de Santa Catarina,199,0.004708028797122044,126,1.0,nacional (BR),BR
+I4210123352,Bambino Gesù Children's Hospital,188,0.0031508011904106304,136,35.0,internacional,IT
+I40034438,Universidade do Estado do Rio de Janeiro,183,0.0042172671554371495,84,1.0,nacional (BR),BR
+I68106152,Universidade Federal de Goiás,175,0.0041399251091871255,88,1.0,nacional (BR),BR
+I4210151833,Amsterdam University Medical Centers,172,0.0027566448900166038,86,11.0,internacional,NL
+I40120149,University of Oxford,170,0.0031539523844974064,122,12.0,internacional,GB
+I59606676,Universidade Federal do Pará,169,0.0041264980744782735,111,3.0,nacional (BR),BR
+I161127581,Universidade Federal Fluminense,168,0.0037094919259511765,90,1.0,nacional (BR),BR
+I4210097146,Hospital de Clínicas de Porto Alegre,166,0.0034080558502694934,86,1.0,nacional (BR),BR
+I45129253,University College London,165,0.0032025093148242956,100,12.0,internacional,GB
+I176838256,Pontifícia Universidade Católica do Paraná,164,0.004063266434172839,88,1.0,nacional (BR),BR
+I4210108594,Amsterdam Neuroscience,164,0.0026151634826619458,82,11.0,internacional,NL
+I35046152,Universidade Federal do Rio Grande do Norte,161,0.003818574565808897,105,3.0,nacional (BR),BR
+I79576946,University of Pennsylvania,155,0.0025707469477878834,102,35.0,internacional,US
+I4210165349,Hospital Geral de Fortaleza,150,0.003013990719362289,85,1.0,nacional (BR),BR
+I2799503643,Columbia University Irving Medical Center,141,0.002488460580408809,69,12.0,internacional,US
+I185261750,University of Toronto,141,0.002454056365524287,132,19.0,internacional,CA
+I5023651,McGill University,141,0.002295899614212471,90,35.0,internacional,CA
+I1330342723,Mayo Clinic,138,0.0023480884643642414,66,35.0,internacional,US
+I1335321130,Children's Hospital of Philadelphia,138,0.0021334056297111314,90,35.0,internacional,US
+I150468666,Emory University,138,0.0021334056297111314,90,35.0,internacional,US
+I177909021,Universidade Federal de São Carlos,136,0.003555979640268895,70,1.0,nacional (BR),BR
+I865915315,Vrije Universiteit Amsterdam,135,0.002194600003242141,61,11.0,internacional,NL
+I4210112182,Faculdade de Ciências Médicas da Santa Casa de São Paulo,132,0.00290267318958457,71,1.0,nacional (BR),BR
+I157614274,University of Cape Town,130,0.0022113930179939586,61,11.0,internacional,ZA
+I101100930,Universidade Federal de Juiz de Fora,129,0.003107983960677305,76,1.0,nacional (BR),BR
+I2802557943,Agostino Gemelli University Polyclinic,129,0.0027171138809701013,97,12.0,internacional,IT
+I62921916,Universidade Federal Rural de Pernambuco,128,0.002662510056447662,29,1.0,nacional (BR),BR
+I80850581,Universidade Federal de Uberlândia,122,0.0027167987818585804,72,1.0,nacional (BR),BR
+I193662353,Utrecht University,119,0.001922989578230277,101,34.0,internacional,NL
+I103320735,Università Cattolica del Sacro Cuore,118,0.002969949278537861,104,22.0,internacional,IT
+I136199984,Harvard University,117,0.0030301816790709243,92,6.0,internacional,US
+I4210106570,Universidade Federal do Triângulo Mineiro,114,0.0026199282411663305,76,1.0,nacional (BR),BR
+I97018004,Stanford University,114,0.0021029118072226276,74,12.0,internacional,US
+I2801766832,McGill University Health Centre,111,0.00179911957587066,65,35.0,internacional,CA
+I132950312,Escola Bahiana de Medicina e Saúde Pública,108,0.002349748209262631,58,1.0,nacional (BR),BR
+I28166907,Karolinska Institutet,107,0.001939535624722343,68,11.0,internacional,SE
+I10947320,South African Medical Research Council,106,0.0018884434544192985,38,11.0,internacional,ZA
+I4210143330,Faculdade de Medicina do ABC,105,0.0026067230776424056,58,1.0,nacional (BR),BR
+I2801797538,Clínica Alemana,105,0.002015397850932152,102,8.0,internacional,CL
+I51235708,Universidade Federal do Espírito Santo,104,0.002438149187960223,62,1.0,nacional (BR),BR
+I11385950,Conselho Nacional de Desenvolvimento Científico e Tecnológico,103,0.002515067081107196,49,1.0,nacional (BR),BR
+I26092322,Stellenbosch University,103,0.0017086834840731688,35,11.0,internacional,ZA
+I1317776637,Universidade Federal do Acre,102,0.0022397202077392192,42,1.0,nacional (BR),BR
+I4210134516,Hospital de Clínicas Universidade Federal do Paraná,102,0.0020726083000573393,64,1.0,nacional (BR),BR
+I125749732,Western University,102,0.0016567958335978671,70,35.0,internacional,CA
+I4387152181,NIHR Great Ormond Street Hospital Biomedical Research Centre,101,0.0017323163888395372,47,12.0,internacional,GB
+I4210153126,Istituti di Ricovero e Cura a Carattere Scientifico,99,0.0015865974405215256,54,35.0,internacional,IT
+I190085865,Universidade Federal de Sergipe,98,0.00234647114787003,71,1.0,nacional (BR),BR
+I4210090703,Centro de Investigación Biomédica en Red de Salud Mental,98,0.0015965334137197302,67,11.0,internacional,ES
+I184779318,Anhembi Morumbi University,97,0.002343996321647549,66,3.0,nacional (BR),BR
+I4405263283,Research Institute of the McGill University Health Centre,96,0.0015081522802235167,52,35.0,internacional,CA
+I2800231306,Universitair Ziekenhuis Leuven,91,0.001519984215279784,76,12.0,internacional,BE
+I114457229,University of Geneva,90,0.001515707623038931,88,34.0,internacional,CH
+I3121799822,Universidade Federal do Piauí,89,0.0021186030045504145,75,3.0,nacional (BR),BR
+I4210156537,Clinics Hospital of Ribeirão Preto,89,0.001868399058586153,73,1.0,nacional (BR),BR
+I4210093832,Sheikh Shakhbout Medical City,88,0.0018698364838584246,24,17.0,internacional,AE
+I161046081,University of Freiburg,88,0.0015205178219384892,45,12.0,internacional,DE
+I2801240073,University Medical Center Freiburg,88,0.0015205178219384892,45,12.0,internacional,DE
+I62885914,Universidade Federal do Amazonas,86,0.002409864367183358,61,1.0,nacional (BR),BR
+I153976015,University of Ljubljana,86,0.001494645534691082,85,19.0,indeterminada ou evidência conflitante,
+I70640408,Tehran University of Medical Sciences,86,0.001494645534691082,85,19.0,internacional,IR
+I18167132,Universidade Presbiteriana Mackenzie,84,0.002283072706057046,50,1.0,nacional (BR),BR
+I4210099176,Universidade Cidade de São Paulo,84,0.0022460329343816283,66,3.0,nacional (BR),BR
+I2800698854,Hospital de Base,83,0.0017242006260652705,47,1.0,nacional (BR),BR
+I27837315,University of Michigan,82,0.001634114639890108,63,35.0,internacional,US
+I4210136522,Tokyo Women's Medical University,81,0.0014808705429524597,50,12.0,internacional,JP
+I4210134014,Hospital das Clínicas da Universidade Federal de Minas Gerais,80,0.0016441874448119356,53,1.0,nacional (BR),BR
+I4210137306,Stanford Medicine,80,0.0016041254894352023,63,12.0,internacional,US
+I4210111188,Universidade Paulista,79,0.002527353866472008,46,1.0,nacional (BR),BR
+I71999127,Universitat de Barcelona,79,0.0014974982002689762,46,11.0,internacional,ES
+I141596103,University of Lisbon,78,0.0019313902619489361,67,19.0,internacional,PT
+I2799391451,University Hospital Bonn,76,0.0014153729353824354,52,12.0,internacional,DE
+I123443094,Universidade Estadual de Maringá,75,0.0019548398201603644,54,1.0,nacional (BR),BR
+I4210149843,Hospital Sírio-Libanês,75,0.0019180652750481239,47,6.0,nacional (BR),BR
+I154526488,Inserm,74,0.0014049309358538853,74,8.0,internacional,FR
+I79767729,Pontifícia Universidade Católica de Campinas,73,0.002104524943562198,46,1.0,nacional (BR),BR
+I68207295,Universidade Estadual de Ponta Grossa,73,0.001729304507559943,40,1.0,nacional (BR),BR
+I1340031499,Faculdade de Medicina de São José do Rio Preto,73,0.001576748979724608,48,1.0,nacional (BR),BR
+I4210122181,Unichristus,73,0.0015718695296755869,44,3.0,nacional (BR),BR
+I1294671590,Centre National de la Recherche Scientifique,72,0.0017948367041935147,35,16.0,internacional,FR
+I243754102,Universidade Federal do Ceará,72,0.0017880124387003767,56,1.0,nacional (BR),BR
+I32971472,Yale University,72,0.0015026668278856768,43,1.0,internacional,US
+I44202434,Fundação Getulio Vargas,71,0.0019088381381935928,35,1.0,nacional (BR),BR
+I4210088480,Universidade Potiguar,71,0.0016493820449191771,45,3.0,nacional (BR),BR
+I154130895,University of Auckland,70,0.0012882227753134843,69,34.0,internacional,NZ
+I4210087915,Massachusetts General Hospital,69,0.001881857119940166,50,6.0,internacional,US
+I43727914,Pontifícia Universidade Católica de Goiás,68,0.0016724764515211148,52,3.0,nacional (BR),BR
+I122558511,Universidade Federal de Mato Grosso do Sul,68,0.0016572152440262266,58,1.0,nacional (BR),BR
+I157674565,University of Liège,68,0.0011193918968269256,48,35.0,internacional,BE
+I4210166250,Universidade de Santo Amaro,66,0.0018976518252303313,54,1.0,nacional (BR),BR
+I2699952,Pontifícia Universidade Católica do Rio de Janeiro,66,0.0017359451452404625,40,1.0,nacional (BR),BR
+I163039527,Universidade Metodista de São Paulo,66,0.0016948092960016236,40,1.0,nacional (BR),BR
+I861853513,Sapienza University of Rome,66,0.0016358428853785391,60,22.0,internacional,IT
+I4210097720,Hospital Santa Paula,66,0.001505802018626494,34,1.0,nacional (BR),BR
+I115752224,University of Insubria,66,0.0013261077721223122,64,19.0,internacional,IT
+I142340749,Universidade de Taubaté,65,0.0020344684812873097,48,1.0,nacional (BR),BR
+I169045520,Universidade Federal da Paraíba,65,0.0015523565638543018,47,1.0,nacional (BR),BR
+I133599470,Universidad del Desarrollo,63,0.001386951212611348,60,6.0,internacional,CL
+I4210138879,Hospital das Clínicas da Universidade Federal de Pernambuco,63,0.0013798572743279145,46,1.0,nacional (BR),BR
+I200284239,Universidade de Santiago de Compostela,63,0.0013677594237116507,61,19.0,internacional,ES
+I10824318,Universidade Federal de Ouro Preto,62,0.0016438924507795676,52,1.0,nacional (BR),BR
+I84218800,"University of California, Davis",62,0.0011549139590474973,57,8.0,internacional,US
+I98704320,Icahn School of Medicine at Mount Sinai,62,0.0011404379495682899,61,8.0,internacional,US
+I118019719,Roche (Switzerland),62,0.001103129409848937,38,12.0,internacional,CH
+I135140700,University of Bonn,62,0.001103129409848937,38,12.0,internacional,DE
+I3125581668,Universidade de Fortaleza,61,0.0014702659972334888,52,1.0,nacional (BR),BR
+I4210096594,Emma Kinderziekenhuis,61,0.0010089925792973664,49,35.0,internacional,NL
+I2800288331,Hospital Israelita Albert Einstein,60,0.0015403630721514594,47,1.0,nacional (BR),BR
+I71715416,Universidade Federal do ABC,60,0.001514918864562432,36,1.0,nacional (BR),BR
+I176601375,Khalifa University of Science and Technology,60,0.0013138644233086651,19,17.0,internacional,AE
+I4210127641,Vall d'Hebron Hospital Universitari,60,0.0011988378952505062,37,12.0,internacional,ES
+I76903346,University of Coimbra,59,0.001771397800164543,41,1.0,internacional,PT
+I4210160503,Universidade Cruzeiro do Sul,59,0.0015311598198449454,41,1.0,nacional (BR),BR
+I4210149451,Hospital do Servidor Público Estadual,59,0.0013234677877687884,40,35.0,nacional (BR),BR
+I83558840,Universidade Nova de Lisboa,59,0.0012604371828996836,59,19.0,internacional,PT
+I123338534,Università degli Studi del Piemonte Orientale “Amedeo Avogadro”,59,0.001197339103244775,59,19.0,internacional,IT
+I4210164485,Fondazione IRCCS Istituto Neurologico Carlo Besta,59,0.0011112439809490514,41,12.0,internacional,IT
+I153718931,University of Ottawa,59,0.0009467427479972477,27,35.0,internacional,CA
+I2799330578,Children's Hospital of Eastern Ontario,59,0.0009467427479972477,27,35.0,internacional,CA
+I2800925808,London Health Sciences Centre,59,0.0009467427479972477,27,35.0,internacional,CA
+I4210146983,Children's Healthcare of Atlanta,59,0.0009467427479972477,27,35.0,internacional,US
+I4210107309,Faculdade de Ciências Médicas de Minas Gerais,58,0.00127033780988753,35,1.0,nacional (BR),BR
+I4405258887,Sociedade Brasileira de Nefrologia,58,0.001220709069183537,28,1.0,nacional (BR),BR
+I41458283,Universidade Federal do Tocantins,57,0.0015229499911466168,51,1.0,nacional (BR),BR
+I4210100389,Universidade da Região de Joinville,57,0.0013420874712745594,40,1.0,nacional (BR),BR
+I4403386576,Faculdade Metropolitana de Manaus,57,0.001319350820601096,32,3.0,nacional (BR),BR
+I2960094004,Hospital General Universitario Gregorio Marañón,57,0.0010208979086727072,56,8.0,internacional,ES
+I83648350,Universidade Federal do Estado do Rio de Janeiro,56,0.0013114889749014193,37,1.0,nacional (BR),BR
+I26437253,Örebro University,56,0.001235797239677177,16,17.0,internacional,SE
+I145608581,University of Miami,56,0.0010587461949210554,51,35.0,internacional,US
+I139264467,Seoul National University,56,0.0009701967205270912,26,11.0,internacional,KR
+I2801357902,Instituto de Salud Carlos III,56,0.0009701967205270912,26,11.0,internacional,ES
+I2802050225,Bellvitge University Hospital,56,0.0009701967205270912,26,11.0,internacional,ES
+I40677808,Kyoto Prefectural University of Medicine,56,0.0009701967205270912,26,11.0,internacional,JP
+I4210087039,Institut d'Investigació Biomédica de Bellvitge,56,0.0009701967205270912,26,11.0,internacional,ES
+I127110123,Universidade Estadual de Londrina,55,0.0016275138246823779,43,1.0,nacional (BR),BR
+I1316675753,Universidade do Estado da Bahia,55,0.0014513742197219109,44,1.0,nacional (BR),BR
+I187576290,Universidade Paranaense,55,0.0013109044839979453,45,3.0,nacional (BR),BR
+I4391012585,"Novartis Gene Therapies, Inc. (United States)",55,0.0010957943202161103,27,12.0,internacional,GB
+I78577930,Columbia University,55,0.001005498219000857,29,11.0,internacional,US
+I4388891851,New York State Psychiatric Institute,55,0.0009803369738056015,19,11.0,internacional,US
+I161318765,"University of California, Los Angeles",55,0.0009416457116711549,55,8.0,internacional,US
+I3018588415,Centro Universitário Cesumar,54,0.0014255135632570486,45,1.0,nacional (BR),BR
+I1307323311,Hospital Sant Joan de Déu Barcelona,54,0.0011926024642617138,52,12.0,internacional,ES
+I4210137387,Arbor Research Collaborative for Health,54,0.001129055102860841,24,1.0,indeterminada ou evidência conflitante,
+I1313298211,St. Jude Children's Research Hospital,54,0.0010546759580121851,27,12.0,internacional,US
+I121748325,Universidad Complutense de Madrid,53,0.0009983647620193943,51,8.0,internacional,ES
+I24354313,Universidad de Buenos Aires,52,0.0015269034757446323,49,1.0,internacional,AR
+I4210131693,Estácio (Brazil),52,0.0015099056593302638,44,1.0,nacional (BR),BR
+I4210126837,Instituto Universitario de Ciencias de la Salud - Fundación Héctor A. Barceló,52,0.0011854084036774545,28,3.0,internacional,AR
+I163074564,Gulf Medical University,52,0.0011376736373872973,17,17.0,indeterminada ou evidência conflitante,
+I66946132,"University of Maryland, College Park",52,0.0011086536280287295,51,19.0,internacional,US
+I4210155407,Hospital de Base,52,0.0010848602228912922,25,1.0,nacional (BR),BR
+I2800562746,Hospital Universitario La Paz,52,0.0010085907342706848,52,8.0,internacional,ES
+I31944674,Universidad de Costa Rica,52,0.0009801596029977305,51,34.0,internacional,CR
+I70931966,Université de Montréal,52,0.0009771320069523874,28,35.0,internacional,CA
+I4210105683,Universidade Regional de Blumenau,51,0.0015880365500905223,47,1.0,nacional (BR),BR
+I4210148598,Instituto de Neurologia de Curitiba,51,0.0011079648428920315,35,1.0,nacional (BR),BR
+I4210089242,Düsseldorf University Hospital,51,0.00097884215445682,50,35.0,internacional,DE
+I44260953,Heinrich Heine University Düsseldorf,51,0.00097884215445682,50,35.0,internacional,DE
+I57206974,New York University,51,0.000924719741496375,50,34.0,internacional,US
+I4210088382,Universidade do Sul de Santa Catarina,50,0.001218654113891961,44,1.0,nacional (BR),BR
+I4210129463,Örebro University Hospital,50,0.0010669589831414767,15,17.0,internacional,SE
+I44314228,Universidade Salvador,49,0.0012002198759882153,40,3.0,nacional (BR),BR
+I33501960,Universidade Federal de Santa Maria,49,0.0011912767866736301,33,1.0,nacional (BR),BR
+I4210085984,Hospital Moinhos de Vento,49,0.001122589559000265,36,1.0,nacional (BR),BR
+I4210090775,Centro Universitário UNINOVAFAPI,49,0.0010950408360976193,25,3.0,nacional (BR),BR
+I151201029,Consejo Nacional de Investigaciones Científicas y Técnicas,49,0.0010662151062538123,30,35.0,internacional,AR
+I25217355,University of Pavia,49,0.0010598383089670293,49,19.0,internacional,IT
+I2801227569,Ghent University Hospital,49,0.000894011139185528,35,12.0,internacional,BE
+I4210086685,Hôpital Armand-Trousseau,49,0.000894011139185528,35,12.0,internacional,FR
+I4210108467,Queen Fabiola Children's University Hospital,49,0.000894011139185528,35,12.0,internacional,BE
+I170935008,Pontifícia Universidade Católica de Minas Gerais,48,0.0013955032840754391,35,1.0,nacional (BR),BR
+I4210089278,Universidade do Oeste Paulista,48,0.0012311510754707145,28,1.0,nacional (BR),BR
+I134363262,Universidade Federal de Ciências da Saúde de Porto Alegre,48,0.0010852610892310628,36,1.0,nacional (BR),BR
+I193531525,George Washington University,48,0.0010369185234670824,15,17.0,internacional,US
+I79510175,Cardiff University,48,0.000998477856053247,48,8.0,internacional,GB
+I28022161,King Saud University,48,0.00097274054765426,48,34.0,internacional,SA
+I16097986,Universitat de València,47,0.0010554002286287157,29,35.0,internacional,ES
+I197097402,Universidad Peruana Cayetano Heredia,47,0.0010451343471227358,43,6.0,internacional,PE
+I21803372,University of Évora,47,0.0009509872064782396,47,19.0,internacional,PT
+I169108374,University of the Basque Country,47,0.0009436752772217317,46,19.0,internacional,ES
+I699696,National Institute of Mental Health and Neurosciences,47,0.0008396316819960504,15,11.0,internacional,IN
+I16391192,Tel Aviv University,47,0.0008341511265731811,46,8.0,internacional,IL
+I3131263933,São Paulo State Technological College,46,0.0014263721405308888,26,16.0,nacional (BR),BR
+I4210133832,Universidade Estadual do Centro-Oeste,46,0.00124235300049497,35,3.0,nacional (BR),BR
+I162148367,Pontificia Universidad Católica de Chile,46,0.0012338560448075333,42,1.0,internacional,CL
+I145311948,Johns Hopkins University,46,0.0011036450674603625,45,6.0,internacional,US
+I116067653,University of Rome Tor Vergata,46,0.0010321648019566909,44,22.0,internacional,IT
+I4210125574,Azienda Ospedaliera Sant'Andrea,46,0.0010321648019566909,44,22.0,internacional,IT
+I19880235,Lomonosov Moscow State University,46,0.000930495035795302,46,19.0,internacional,RU
+I52099693,University of York,46,0.0008997261054294117,46,34.0,internacional,GB
+I909854389,London School of Economics and Political Science,46,0.0008646798834632699,45,34.0,internacional,GB
+I107371206,Federal Institute of São Paulo,45,0.0013633843119631895,22,1.0,nacional (BR),BR
+I71437568,Universidade de Pernambuco,45,0.0011659032071292023,36,1.0,nacional (BR),BR
+I106785703,Institut polytechnique de Grenoble,45,0.0010839259771091125,12,16.0,internacional,FR
+I899635006,Université Grenoble Alpes,45,0.0010839259771091125,12,16.0,internacional,FR
+I2799853436,Johns Hopkins Medicine,45,0.0010790605522614223,44,6.0,internacional,US
+I41156924,Victoria University of Wellington,45,0.0008704951747048357,45,34.0,indeterminada ou evidência conflitante,
+I913958620,Erasmus University Rotterdam,45,0.0008271354851512431,44,34.0,internacional,NL
+I4210086903,Azienda Ospedaliera Citta' della Salute e della Scienza di Torino,44,0.0010515441174579418,41,22.0,internacional,IT
+I55143463,University of Turin,44,0.0010515441174579418,41,22.0,internacional,IT
+I4210140911,Hospital do Coração,44,0.0009321009609153827,22,1.0,nacional (BR),BR
+I4210153321,Sociedade Brasileira de Cardiologia,44,0.0009321009609153827,22,1.0,nacional (BR),BR
+I83816512,University of Genoa,44,0.0008995771356200278,44,22.0,internacional,IT
+I4061448,Universidad de Sonora,44,0.0008884132106485813,44,34.0,internacional,MX
+I197251160,Hebrew University of Jerusalem,44,0.0008377954175540065,44,19.0,internacional,IL
+I3121153395,West University of Timişoara,43,0.0008156128822613271,43,19.0,internacional,RO
+I255234318,Universidad de Zaragoza,43,0.0008156128822613271,43,19.0,internacional,ES
+I102015815,Christian Brothers University,43,0.0008156128822613271,43,19.0,internacional,US
+I115891769,Universidade dos Açores,43,0.0008156128822613271,43,19.0,internacional,PT
+I1281109512,Nevşehir Hacı Bektaş Veli University,43,0.0008156128822613271,43,19.0,internacional,TR
+I141595442,University of Bucharest,43,0.0008156128822613271,43,19.0,internacional,RO
+I143288331,Hasso Plattner Institute,43,0.0008156128822613271,43,19.0,internacional,DE
+I17389662,University of Nicosia,43,0.0008156128822613271,43,19.0,internacional,CY
+I176453806,University of Potsdam,43,0.0008156128822613271,43,19.0,internacional,DE
+I181343428,University of Zagreb,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I204881574,University of Pavol Jozef Šafárik,43,0.0008156128822613271,43,19.0,internacional,SK
+I2801014300,Florida Gulf Coast University,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I2802285097,Ontario Shores Centre for Mental Health Sciences,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I317352782,Leyte Normal University,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I368840534,University of Mississippi,43,0.0008156128822613271,43,19.0,internacional,US
+I4210098031,International Academy of Astronautics,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I4210102853,Parkwood Institute,43,0.0008156128822613271,43,19.0,internacional,CA
+I4210104006,International School of Management Slovakia,43,0.0008156128822613271,43,19.0,internacional,SK
+I4210105474,Universal Scientific Education and Research Network,43,0.0008156128822613271,43,19.0,internacional,IR
+I4210112675,Children's Medical Center,43,0.0008156128822613271,43,19.0,internacional,IR
+I4210131167,Centro Universitario Internazionale,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I4210135982,Universidad Católica Sedes Sapientiae,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I4210162964,Moscow City University,43,0.0008156128822613271,43,19.0,internacional,RU
+I4405269445,British Association for Behavioural and Cognitive Psychotherapies,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I51209816,Eskişehir Osmangazi University,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I80606768,Universidad de Extremadura,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I88491126,Bucharest University of Economic Studies,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I98702875,Université de Caen Normandie,43,0.0008156128822613271,43,19.0,indeterminada ou evidência conflitante,
+I69737025,University of Chile,43,0.0007843129446813196,43,34.0,internacional,CL
+I109173049,Beijing Foreign Studies University,43,0.0007843129446813196,43,34.0,internacional,CN
+I130828816,University of Leeds,43,0.0007843129446813196,43,34.0,internacional,GB
+I136722135,Claremont Graduate University,43,0.0007843129446813196,43,34.0,internacional,US
+I152031979,Nanjing Normal University,43,0.0007843129446813196,43,34.0,internacional,CN
+I153648349,University of Leicester,43,0.0007843129446813196,43,34.0,internacional,GB
+I162827531,Indian Institute of Technology Bombay,43,0.0007843129446813196,43,34.0,indeterminada ou evidência conflitante,
+I170658231,Osnabrück University,43,0.0007843129446813196,43,34.0,indeterminada ou evidência conflitante,
+I174143326,Macedonian Academy of Sciences and Arts,43,0.0007843129446813196,43,34.0,internacional,MK
+I175691731,Pondicherry University,43,0.0007843129446813196,43,34.0,internacional,IN
+I176790772,Murdoch University,43,0.0007843129446813196,43,34.0,internacional,AU
+I199080787,International Christian University,43,0.0007843129446813196,43,34.0,indeterminada ou evidência conflitante,
+I25254941,Beijing Normal University,43,0.0007843129446813196,43,34.0,internacional,CN
+I2799379113,Royal Commission for Jubail and Yanbu,43,0.0007843129446813196,43,34.0,indeterminada ou evidência conflitante,
+I28407311,University of Manchester,43,0.0007843129446813196,43,34.0,indeterminada ou evidência conflitante,
+I4068193,University of Belgrade,43,0.0007843129446813196,43,34.0,internacional,RS
+I4387152209,Vinča Institute of Nuclear Sciences,43,0.0007843129446813196,43,34.0,internacional,RS
+I4387156402,Instituto Serrapilheira,43,0.0007843129446813196,43,34.0,internacional,TR
+I4391768142,State Key Laboratory of Cognitive Neuroscience and Learning,43,0.0007843129446813196,43,34.0,internacional,CN
+I4405260389,Centro de Estudios de Conflicto y Cohesión Social,43,0.0007843129446813196,43,34.0,indeterminada ou evidência conflitante,
+I4405273105,International Institute of Social Studies,43,0.0007843129446813196,43,34.0,internacional,NL
+I60559429,Nazarbayev University,43,0.0007843129446813196,43,34.0,internacional,KZ
+I66867065,East China Normal University,43,0.0007843129446813196,43,34.0,indeterminada ou evidência conflitante,
+I74897591,Marmara University,43,0.0007843129446813196,43,34.0,internacional,TR
+I79619799,University of Birmingham,43,0.0007843129446813196,43,34.0,internacional,GB
+I84339108,Sunway University,43,0.0007843129446813196,43,34.0,indeterminada ou evidência conflitante,
+I91712215,Saarland University,43,0.0007843129446813196,43,34.0,internacional,DE
+I99464096,KU Leuven,43,0.0007645946104737688,43,8.0,internacional,BE
+I2799810450,Sheba Medical Center,43,0.0007452131064715488,42,8.0,internacional,IL
+I204205638,Austral University,43,0.0007170509324223185,24,35.0,internacional,AR
+I4210103251,Hospital Ramos Mejía,43,0.0007170509324223185,24,35.0,internacional,AR
+I4210147665,Children's Hospital of Western Ontario,43,0.0007170509324223185,24,35.0,internacional,CA
+I4210140372,Universidade Metropolitana de Santos,42,0.0012337953907393753,38,1.0,nacional (BR),BR
+I4210148978,Hospital de Clínicas da Unicamp,42,0.0009478588783917017,37,1.0,nacional (BR),BR
+I185443292,Wayne State University,42,0.0009301836971822324,23,35.0,internacional,US
+I114027177,University of North Carolina at Chapel Hill,42,0.0007301262973884346,42,8.0,internacional,US
+I129975664,Albert Einstein College of Medicine,42,0.0007301262973884346,42,8.0,internacional,US
+I1325899441,University Health Network,42,0.0007301262973884346,42,8.0,internacional,CA
+I1338135719,Centre for Addiction and Mental Health,42,0.0007301262973884346,42,8.0,internacional,CA
+I142762351,Royal College of Surgeons in Ireland,42,0.0007301262973884346,42,8.0,internacional,IE
+I170897317,Duke University,42,0.0007301262973884346,42,8.0,internacional,US
+I20388574,SUNY Upstate Medical University,42,0.0007301262973884346,42,8.0,internacional,US
+I21491767,Aix-Marseille Université,42,0.0007301262973884346,42,8.0,internacional,FR
+I2801317318,Hospital for Sick Children,42,0.0007301262973884346,42,8.0,internacional,CA
+I2801845744,Toronto General Hospital,42,0.0007301262973884346,42,8.0,internacional,CA
+I2801846703,Beaumont Hospital,42,0.0007301262973884346,42,8.0,internacional,IE
+I3018483916,University Medical Center Utrecht,42,0.0007301262973884346,42,8.0,internacional,NL
+I34352273,Maastricht University,42,0.0007301262973884346,42,8.0,internacional,NL
+I4210126021,Health Research Institute of the Balearic Islands,42,0.0007301262973884346,42,8.0,internacional,ES
+I4210126298,Duke Medical Center,42,0.0007301262973884346,42,8.0,internacional,US
+I4210143392,University of Pennsylvania Health System,42,0.0007301262973884346,42,8.0,internacional,US
+I4210144215,Edmond and Lily Safra Children's Hospital,42,0.0007301262973884346,42,8.0,internacional,IL
+I4210152826,Hospital Universitario Son Espases,42,0.0007301262973884346,42,8.0,internacional,ES
+I4210162850,Wilhelmina Children's Hospital,42,0.0007301262973884346,42,8.0,indeterminada ou evidência conflitante,
+I4210162909,Hôpital de la Timone,42,0.0007301262973884346,42,8.0,internacional,FR
+I4405268975,Instituto de Investigación Sanitaria Gregorio Marañón,42,0.0007301262973884346,42,8.0,internacional,ES
+I78757542,University of Newcastle Australia,42,0.0007301262973884346,42,8.0,internacional,AU
+I4210119971,Universidade de Sorocaba,41,0.001210153501885365,32,1.0,nacional (BR),BR
+I4210147677,Centro Universitário São Camilo,41,0.0011804068020409553,29,1.0,nacional (BR),BR
+I156655148,Universidade Municipal de São Caetano do Sul,41,0.0011302491124460443,33,1.0,nacional (BR),BR
+I123044942,Universitat Autònoma de Barcelona,41,0.0009990422484187687,38,11.0,internacional,ES
+I2802934949,Radboud University Medical Center,41,0.0007893892012157387,41,35.0,internacional,NL
+I170201317,University of Pittsburgh,41,0.0007545111644198306,25,11.0,internacional,US
+I32725510,Universidade Federal de Mato Grosso,40,0.0011979726266869398,36,3.0,nacional (BR),BR
+I4210109824,Escola Superior de Ciências da Santa Casa de Misericórdia de Vitória,40,0.0010238115158998412,23,1.0,nacional (BR),BR
+I166595947,Federal University of São João del-Rei,40,0.0010156682020663467,20,1.0,nacional (BR),BR
+I4210127604,Faculdade de Medicina de Petrópolis,40,0.0009245451120062597,30,3.0,nacional (BR),BR
+I151854742,Faculdade de Medicina de Marília,40,0.0009239084459962108,31,3.0,nacional (BR),BR
+I2799950917,Montreal Children's Hospital,40,0.0007174673519548349,38,35.0,internacional,CA
+I124055696,University of Copenhagen,39,0.0009574430861492595,21,35.0,internacional,DK
+I2802567020,Copenhagen University Hospital,39,0.0009574430861492595,21,35.0,internacional,DK
+I4405257498,Faculdades Nova Esperança,39,0.0009172369661202425,28,3.0,nacional (BR),BR
+I4210088441,Complexo Hospitalar Universitário Professor Edgard Santos,39,0.0008722089047992562,30,1.0,nacional (BR),BR
+I166722992,University of Massachusetts Chan Medical School,39,0.0007308647088376932,17,12.0,internacional,US
+I2800129641,Great Ormond Street Hospital,39,0.0007308647088376932,17,12.0,internacional,GB
+I4210141362,Centro Universitário Maurício de Nassau,38,0.0010489698881987707,35,3.0,nacional (BR),BR
+I4210114445,Michigan Medicine,38,0.0008336278928530284,19,35.0,internacional,US
+I1850255,University of Basel,38,0.000714826268079715,28,12.0,internacional,CH
+I4210126115,University Children’s Hospital Basel,38,0.000714826268079715,28,12.0,internacional,CH
+I81009624,Universidade São Francisco,37,0.0010323501181042911,29,1.0,nacional (BR),BR
+I126460647,Universidade Federal do Rio Grande,37,0.0010062307177235357,31,1.0,nacional (BR),BR
+I1174212,University of Southern California,37,0.0008362406178766834,36,11.0,internacional,US
+I1291836623,Mount Sinai Hospital,37,0.0006659685038242546,37,35.0,internacional,CA
+I1292859797,Montreal Neurological Institute and Hospital,37,0.0006659685038242546,37,35.0,internacional,CA
+I171892758,Forschungszentrum Jülich,37,0.0006659685038242546,37,35.0,internacional,DE
+I189158943,University of Milan,37,0.0006659685038242546,37,35.0,internacional,IT
+I2801533059,German Center for Neurodegenerative Diseases,37,0.0006659685038242546,37,35.0,indeterminada ou evidência conflitante,
+I4210093292,Centre Hospitalier Universitaire de Montpellier,37,0.0006659685038242546,37,35.0,indeterminada ou evidência conflitante,
+I4210131692,Dr. John T. Macdonald Foundation,37,0.0006659685038242546,37,35.0,indeterminada ou evidência conflitante,
+I4210138560,European Molecular Biology Laboratory,37,0.0006659685038242546,37,35.0,internacional,DE
+I4210139308,Centre hospitalier de l'Université Laval,37,0.0006659685038242546,37,35.0,internacional,CA
+I4210140859,Ospedale dei Bambini Vittore Buzzi,37,0.0006659685038242546,37,35.0,internacional,IT
+I4210141865,Hertie Institute for Clinical Brain Research,37,0.0006659685038242546,37,35.0,indeterminada ou evidência conflitante,
+I4210142782,University of Iowa Health Care,37,0.0006659685038242546,37,35.0,internacional,US
+I4210153543,European Molecular Biology Laboratory,37,0.0006659685038242546,37,35.0,internacional,DE
+I4210166203,Max Planck Institute for Terrestrial Microbiology,37,0.0006659685038242546,37,35.0,internacional,DE
+I4405257837,CHU de Québec-Université Laval,37,0.0006659685038242546,37,35.0,internacional,CA
+I8087733,University of Tübingen,37,0.0006659685038242546,37,35.0,indeterminada ou evidência conflitante,
+I860889466,Friedrich Miescher Institute,37,0.0006659685038242546,37,35.0,indeterminada ou evidência conflitante,
+I182534213,Universidade do Porto,36,0.0011007031236667142,30,1.0,internacional,PT
+I881427289,University of Gothenburg,36,0.0010609324536955708,35,12.0,internacional,SE
+I47327664,Universidade Federal do Maranhão,36,0.0010558432294261375,31,1.0,nacional (BR),BR
+I4210162743,Hospital São Paulo,36,0.0007944174045949403,35,1.0,nacional (BR),BR
+I1321649718,Royal Children's Hospital,36,0.0007815946870406629,36,6.0,internacional,AU
+I24871856,Universidade Católica de Brasília,35,0.0011858282700448702,34,1.0,nacional (BR),BR
+I3131871626,Anhanguera-Uniderp University,35,0.0010050001723242847,32,1.0,nacional (BR),BR
+I1299022934,United States Department of Health and Human Services,35,0.0007754113193208012,18,35.0,internacional,US
+I1299303238,National Institutes of Health,35,0.0007754113193208012,18,35.0,internacional,US
+I2800326109,Detroit Medical Center,35,0.0007754113193208012,18,35.0,internacional,US
+I2802709434,Rigshospitalet,35,0.0007754113193208012,18,35.0,internacional,DK
+I3019010403,Hospital Universitari i Politècnic La Fe,35,0.0007754113193208012,18,35.0,internacional,ES
+I4210099458,Valencian Infertility Institute,35,0.0007754113193208012,18,35.0,internacional,ES
+I4210104067,Zeynep Kamil Hospital,35,0.0007754113193208012,18,35.0,internacional,TR
+I4210144228,Eunice Kennedy Shriver National Institute of Child Health and Human Development,35,0.0007754113193208012,18,35.0,internacional,US
+I4210153400,King's College Hospital,35,0.0007754113193208012,18,35.0,internacional,GB
+I87216513,Michigan State University,35,0.0007754113193208012,18,35.0,internacional,US
+I4210099359,Hospital Universitário Pedro Ernesto,35,0.000768219679205188,34,1.0,nacional (BR),BR
+I4210159329,Children's Hospital of Fudan University,35,0.0007230612146681594,34,12.0,internacional,CN
+I1288882113,Boston Children's Hospital,35,0.0007224848849113757,32,12.0,internacional,US
+I4400600936,Escola de Administração de Empresas de São Paulo,34,0.0009143357137935203,10,1.0,nacional (BR),BR
+I102939073,Universidade Estadual do Ceará,34,0.000905234162207377,29,1.0,nacional (BR),BR
+I4210110712,Universidade de Cuiabá,34,0.0007923869409925148,23,3.0,nacional (BR),BR
+I4210117182,Hospital Universitário Evangélico de Curitiba,34,0.000747367006552636,33,1.0,nacional (BR),BR
+I139221136,Centro Universitário FEI,33,0.0012224021110880218,16,6.0,nacional (BR),BR
+I4210123045,Universidade de Rio Verde,33,0.0010858720400322027,30,3.0,nacional (BR),BR
+I2800628709,Lenox Hill Hospital,33,0.0008620780247367111,21,1.0,internacional,US
+I1302444339,Northwell Health,33,0.000862078024736711,21,1.0,internacional,US
+I3123346794,Universidade Estadual do Piauí,33,0.0008397706581931486,22,1.0,nacional (BR),BR
+I4210131915,Grupo Hospitalar Conceição,33,0.0007335642553097918,32,1.0,nacional (BR),BR
+I56590836,Monash University,32,0.0008087364488072322,27,22.0,internacional,AU
+I4210144357,Universidade Vila Velha,32,0.0008022512943424017,26,1.0,nacional (BR),BR
+I141945490,University of British Columbia,32,0.0007712815372876809,32,6.0,internacional,CA
+I4210098119,Hospital Alemão Oswaldo Cruz,32,0.0007658275311241274,17,1.0,nacional (BR),BR
+I4210104430,Laboratoire d'Informatique de Grenoble,32,0.0007641889618242758,7,16.0,internacional,FR
+I4210100636,Faculdade Ceres,32,0.000754326173362564,23,3.0,nacional (BR),BR
+I4210124275,Faculdades Integradas Aparício Carvalho,32,0.000754326173362564,23,3.0,nacional (BR),BR
+I4210135665,Stockholm Health Care Services,32,0.0006415555824112004,25,11.0,internacional,SE
+I219826191,Universidade do Estado de Minas Gerais,31,0.0009641523185407624,26,1.0,nacional (BR),BR
+I167242333,Escola Superior de Propaganda e Marketing,31,0.0009361235821477022,20,1.0,nacional (BR),BR
+I4403386592,Faculdade Santa Marcelina,31,0.0008773480139530029,29,1.0,nacional (BR),BR
+I4210114248,Beneficência Portuguesa de São Paulo,31,0.0007776435736069699,30,1.0,nacional (BR),BR
+I2948539688,AbbVie (United States),31,0.0007715640809719892,29,22.0,internacional,US
+I4210114476,Universidade Estadual do Norte do Paraná,31,0.0007539176302005674,14,1.0,nacional (BR),BR
+I102064193,University of Siena,31,0.0007375822523864587,31,22.0,internacional,IT
+I4401200253,Instituto de Assistência Médica ao Servidor Público Estadual,31,0.0007305611709231593,30,1.0,nacional (BR),BR
+I4210111560,Instituto de Medicina Integral Professor Fernando Figueira,31,0.0006911809207407565,31,1.0,nacional (BR),BR
+I4210126369,Polydoro Ernani de São Thiago University Hospital,31,0.0006911809207407565,31,1.0,nacional (BR),BR
+I4210161913,Governador Celso Ramos Hospital,31,0.0006911809207407565,31,1.0,nacional (BR),BR
+I4405270286,Sociedade Brasileira de Reumatologia,31,0.0006911809207407565,31,1.0,nacional (BR),BR
+I4210116822,Fundação de Amparo à Pesquisa do Estado de São Paulo,31,0.0006907690470585383,7,1.0,nacional (BR),BR
+I4210096247,Centro Universitário de Várzea Grande,30,0.0008763138471525225,26,3.0,nacional (BR),BR
+I4210102764,D’Or Institute for Research and Education,30,0.0008554855903733226,23,11.0,nacional (BR),BR
+I180910786,Universidad de la República de Uruguay,30,0.0008232901067811232,30,1.0,internacional,UY
+I4210148707,Universidade Estadual do Maranhão,30,0.0007686753786242978,28,3.0,nacional (BR),BR
+I187531555,Lund University,30,0.0006103922212418315,26,11.0,internacional,SE
+I99682543,University of Minho,29,0.0009403683146404493,22,1.0,internacional,PT
+I184942183,University of Oslo,29,0.000754811776072533,29,22.0,internacional,NO
+I4402553991,Faculdade Faci Wyden,29,0.0006811416414675828,19,3.0,indeterminada ou evidência conflitante,
+I2801939835,Region Stockholm,29,0.0005882545357902299,25,11.0,internacional,SE
+I2801463291,Istituto Giannina Gaslini,29,0.000541362435711786,29,35.0,internacional,IT
+I98635879,American University of Beirut,28,0.0008964735417741272,26,6.0,internacional,LB
+I172901346,St Petersburg University,28,0.0008939130797854422,15,1.0,internacional,RU
+I4387153644,Brazilian Association of Psychiatry,28,0.0008250933280961866,23,1.0,nacional (BR),BR
+I72227227,Makerere University,28,0.0007150078030330677,28,6.0,internacional,UG
+I138689650,University of Padua,28,0.0006716952182758176,28,22.0,internacional,IT
+I172446870,University of Cagliari,28,0.0006716952182758176,28,22.0,internacional,IT
+I2799318839,Universitätsmedizin Greifswald,28,0.0006716952182758176,28,22.0,internacional,DE
+I2803066834,Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico,28,0.0006716952182758176,28,22.0,internacional,IT
+I36522303,Universität Greifswald,28,0.0006716952182758176,28,22.0,internacional,DE
+I39063666,University of Catania,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210090508,Azienda Sanitaria Unità Locale di Reggio Emilia,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210094363,Azienda Ospedaliera Universitaria Integrata Verona,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210098459,Ospedale Santa Maria alle Scotte,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210102769,Azienda Ospedaliera di Cosenza,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210103289,Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210103438,Azienda Unità Sanitaria Locale Piacenza,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210107542,Azienda Unità Sanitaria Locale Della Romagna,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210110840,Azienda Ospedaliera San Gerardo,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210117483,Istituto di Ematologia di Bologna,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210126260,Arcispedale Sant'Anna,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210127681,Ospedale di Belcolle,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210129188,A. O. Ordine Mauriziano di Torino,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210146472,Ospedale Policlinico San Martino,28,0.0006716952182758176,28,22.0,internacional,IT
+I9360294,University of Bologna,28,0.0006716952182758176,28,22.0,internacional,IT
+I4210123796,Grupo Santa Casa de Belo Horizonte,28,0.0006428020830874238,16,1.0,nacional (BR),BR
+I4210137261,Hospital São Lucas da PUCRS,28,0.0006428020830874238,16,1.0,nacional (BR),BR
+I51882195,Universidade Luterana do Brasil,27,0.0007961148384318633,26,1.0,nacional (BR),BR
+I4210143895,Universidade Nilton Lins,27,0.0007763371754774626,23,3.0,nacional (BR),BR
+I4210100867,Centro Universitário do Pará,27,0.0007680405200000488,26,1.0,nacional (BR),BR
+I3019930557,Universidade Unigranrio,27,0.0007549526525763031,23,1.0,nacional (BR),BR
+I4405258467,Instituto do Coração - HCFMUSP,27,0.0007048490753625781,17,1.0,nacional (BR),BR
+I111088046,Boston University,27,0.0006982494195879817,26,22.0,internacional,US
+I123387679,Uppsala University,27,0.000607909927545889,27,6.0,indeterminada ou evidência conflitante,
+I1342225141,"Global Fund to Fight AIDS, Tuberculosis and Malaria",27,0.000607909927545889,27,6.0,internacional,CH
+I154840374,Muhimbili University of Health and Allied Sciences,27,0.000607909927545889,27,6.0,indeterminada ou evidência conflitante,
+I156762387,Addis Continental Institute of Public Health,27,0.000607909927545889,27,6.0,internacional,ET
+I165779595,The University of Melbourne,27,0.000607909927545889,27,6.0,internacional,AU
+I180670191,"University of California, San Francisco",27,0.000607909927545889,27,6.0,internacional,US
+I181631907,University of Ibadan,27,0.000607909927545889,27,6.0,internacional,NG
+I205889620,International Centre for Diarrhoeal Disease Research,27,0.000607909927545889,27,6.0,internacional,BD
+I2800598127,"University College Hospital, Ibadan",27,0.000607909927545889,27,6.0,internacional,NG
+I2841861,Kenya Medical Research Institute,27,0.000607909927545889,27,6.0,indeterminada ou evidência conflitante,
+I4210150290,Murdoch Children's Research Institute,27,0.000607909927545889,27,6.0,internacional,AU
+I4405267625,KEMRI-Wellcome Trust Research Programme,27,0.000607909927545889,27,6.0,indeterminada ou evidência conflitante,
+I75418795,Fiji National University,27,0.000607909927545889,27,6.0,indeterminada ou evidência conflitante,
+I78281549,Instituut voor Tropische Geneeskunde,27,0.000607909927545889,27,6.0,indeterminada ou evidência conflitante,
+I98677209,University of Edinburgh,27,0.000607909927545889,27,6.0,internacional,GB
+I193619003,Centro Universitário das Faculdades Metropolitanas Unidas,26,0.0008793216933085734,21,1.0,nacional (BR),BR
+I4210090392,Universidade Federal de Jataí,26,0.000804186560580747,25,3.0,nacional (BR),BR
+I4210147594,Universidade do Estado do Amazonas,26,0.0007917353777709419,21,3.0,nacional (BR),BR
+I43526919,Universidade Estadual de Montes Claros,26,0.0007908159081192988,23,3.0,nacional (BR),BR
+I4210106491,Guarulhos University,26,0.0007783422873668354,17,1.0,nacional (BR),BR
+I30338065,Universidade de Caxias do Sul,26,0.0007740591389697633,12,1.0,nacional (BR),BR
+I4210087270,Irmandade da Santa Casa de Misericórdia de São Paulo,26,0.0007696988690529278,25,1.0,nacional (BR),BR
+I4210158152,Universidade de Uberaba,26,0.0007215609858831201,26,1.0,nacional (BR),BR
+I61722147,Universidade do Vale do Rio dos Sinos,26,0.0007080052989266974,20,1.0,nacional (BR),BR
+I4210119618,Hospital Universitário Lauro Wanderley,26,0.000613572826570818,23,1.0,nacional (BR),BR
+I195731000,Université de Versailles Saint-Quentin-en-Yvelines,26,0.0005188868719469691,13,12.0,internacional,FR
+I4210134648,Hôpital Raymond-Poincaré,26,0.0005188868719469691,13,12.0,internacional,FR
+I1283613182,Universidade Tecnológica Federal do Paraná,25,0.0008924503331180947,23,3.0,nacional (BR),BR
+I1331278255,Universidade de Ribeirão Preto,25,0.0008302230490996343,22,1.0,nacional (BR),BR
+I3018035901,Universidade Evangelica de Goiás,25,0.0007852262724633495,23,1.0,nacional (BR),BR
+I4210129940,Faculdade São Leopoldo Mandic,25,0.0007679298067911629,24,3.0,nacional (BR),BR
+I4210103065,Universidade do Estado do Rio Grande do Norte,25,0.0007408788355358852,22,3.0,nacional (BR),BR
+I77063049,Universidade do Extremo Sul Catarinense,25,0.0007262540761641894,24,3.0,nacional (BR),BR
+I3122449915,Universidade Estadual de Santa Cruz,25,0.0006953981262650234,24,1.0,nacional (BR),BR
+I4210137548,Centro Universitário Cesmac,25,0.0006387025859674713,20,1.0,nacional (BR),BR
+I39398033,Pontificia Universidad Católica del Ecuador,25,0.0006036221984516604,25,1.0,internacional,EC
+I4210097900,Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán,25,0.0006036221984516604,25,1.0,internacional,MX
+I4210100938,Hospital Universitario de Maracaibo,25,0.0006036221984516604,25,1.0,internacional,VE
+I4210119967,"Hospital de Clínicas ""José de San Martín""",25,0.0006036221984516604,25,1.0,internacional,AR
+I4210140850,Hospital Alemán,25,0.0006036221984516604,25,1.0,internacional,AR
+I4210148193,Hospital Británico de Buenos Aires,25,0.0006036221984516604,25,1.0,internacional,AR
+I4210160961,Hospital da Restauração,25,0.0006036221984516604,25,1.0,nacional (BR),BR
+I4405259290,Hospital de Especialidades Carlos Andrade Marín,25,0.0006036221984516604,25,1.0,internacional,EC
+I4210095102,Instituto de Neurociências e Comportamento,25,0.0005978404747899126,23,1.0,nacional (BR),BR
+I2801112126,University Hospital of Bern,25,0.0005061248974586295,25,12.0,internacional,CH
+I4210134544,Centre Hospitalier Universitaire de Liège,25,0.0005061248974586295,25,12.0,indeterminada ou evidência conflitante,
+I75124487,Gdańsk Medical University,25,0.0005061248974586295,25,12.0,internacional,PL
+I4210097716,Coordenação de Aperfeicoamento de Pessoal de Nível Superior,24,0.0007997797129271169,17,1.0,nacional (BR),BR
+I56001253,Universidade São Judas Tadeu,24,0.0007898006750373595,20,1.0,nacional (BR),BR
+I155381812,University of Trás-os-Montes and Alto Douro,24,0.0007430863308916874,20,3.0,internacional,PT
+I262037059,Universidade Norte do Paraná,24,0.0007252537551721747,20,3.0,nacional (BR),BR
+I121797337,Leiden University,24,0.0007234002546474092,24,12.0,internacional,NL
+I345918524,Southwest Bahia State University,24,0.0007050188525714315,24,3.0,nacional (BR),BR
+I4210112693,Universidade de Marília,24,0.0006630932723375709,21,1.0,nacional (BR),BR
+I4210163733,Mater Dei Hospital,24,0.0005901912943293258,8,1.0,nacional (BR),BR
+I878454856,Hasselt University,24,0.0005612116644723276,15,1.0,internacional,BE
+I203339264,Université de Lyon,24,0.0004916437489898528,24,12.0,internacional,FR
+I4210085940,Hôpital Femme Mère Enfant,24,0.0004916437489898528,24,12.0,internacional,FR
+I4210100596,Hospices Civils de Lyon,24,0.0004916437489898528,24,12.0,internacional,FR
+I4210111366,Centre for Biomedical Network Research on Rare Diseases,24,0.0004916437489898528,24,12.0,internacional,ES
+I4210159123,Centre hospitalier régional de la Citadelle,24,0.0004916437489898528,24,12.0,indeterminada ou evidência conflitante,
+I4654613,University of Warsaw,24,0.0004916437489898528,24,12.0,internacional,PL
+I84554738,Universidade Federal Rural do Semi-Árido,23,0.0009353362988701361,18,16.0,nacional (BR),BR
+I174216632,City University of New York,23,0.0007289711397181074,8,1.0,internacional,US
+I4210100888,Universidade Tiradentes,23,0.0006763293947386113,23,1.0,nacional (BR),BR
+I52325,Fundação Oswaldo Cruz,23,0.0006087361680201942,14,1.0,nacional (BR),BR
+I169248161,Universidade Federal de Pelotas,23,0.0005939770104283277,19,1.0,nacional (BR),BR
+I1288880153,Hôpital Necker-Enfants Malades,23,0.0005175768332376276,22,12.0,internacional,FR
+I911458345,Amsterdam UMC Location Vrije Universiteit Amsterdam,23,0.0004602666443560588,13,11.0,internacional,NL
+I211891151,Universidade do Estado do Pará,22,0.0007077314819239569,18,1.0,nacional (BR),BR
+I4210111762,Instituto de Pesquisas Energéticas e Nucleares,22,0.0006852882429335289,11,16.0,nacional (BR),BR
+I184999862,Universidad de Salamanca,22,0.0006531715818031263,20,22.0,internacional,ES
+I59530521,Universidade Federal do Vale do São Francisco,22,0.0006215629737682561,20,1.0,nacional (BR),BR
+I180949307,Illinois Institute of Technology,22,0.00045618198917248204,22,11.0,internacional,US
+I2801795740,Hospital de Sant Pau,22,0.00045618198917248204,22,11.0,internacional,ES
+I2802835388,Seoul National University Hospital,22,0.00045618198917248204,22,11.0,internacional,KR
+I4210104143,Advanced Telecommunications Research Institute International,22,0.00045618198917248204,22,11.0,internacional,JP
+I4210130874,Hospital Del Mar,22,0.00045618198917248204,22,11.0,internacional,ES
+I41455075,Universidade Federal de Campina Grande,21,0.0006419398492679833,19,1.0,nacional (BR),BR
+I4210158946,Centro Universitário de João Pessoa,21,0.0006334365467870249,19,3.0,nacional (BR),BR
+I4401726978,Faculdade Pernambucana de Saúde,21,0.0006165089557360133,19,3.0,indeterminada ou evidência conflitante,
+I4210112140,Universidade Estadual do Rio Grande do Sul,21,0.0005847558455587511,20,1.0,nacional (BR),BR
+I36258959,University of California San Diego,21,0.000561057972610425,21,16.0,internacional,US
+I4210106620,Instituto Nacional de Cardiologia,21,0.000520508783968059,7,1.0,nacional (BR),BR
+I4210136843,Hospital Universitário de Brasília,21,0.0005159428915617123,21,1.0,nacional (BR),BR
+I49886154,Rush University,21,0.0005127781053506076,21,1.0,indeterminada ou evidência conflitante,
+I84027002,Leeds Beckett University,21,0.0005127781053506076,21,1.0,internacional,GB
+I4405253594,Centro Paula Souza,20,0.0007825144250597819,17,16.0,nacional (BR),BR
+I4210129882,Instituto Federal do Amapá,20,0.0006424902045293874,16,3.0,nacional (BR),BR
+I76248293,National Nuclear Energy Commission,20,0.0006370076215874406,11,16.0,nacional (BR),BR
+I3018305852,"Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso",20,0.0006006063751741637,20,3.0,nacional (BR),BR
+I105292261,Ministry of Health,20,0.0005991295114093809,20,12.0,internacional,MY
+I11944219,Universidad de La Frontera,20,0.0005991295114093809,20,12.0,internacional,CL
+I1336788258,California Department of Public Health,20,0.0005991295114093809,20,12.0,internacional,US
+I138801177,University of Ulster,20,0.0005991295114093809,20,12.0,internacional,GB
+I183003952,Ilia State University,20,0.0005991295114093809,20,12.0,internacional,GE
+I2800513542,Sibu Hospital,20,0.0005991295114093809,20,12.0,internacional,MY
+I2800585909,Atal Bihari Vajpayee Institute of Medical Sciences and Dr. Ram Manohar Lohia Hospital,20,0.0005991295114093809,20,12.0,internacional,IN
+I4210089211,Hospital Psiquiatrico Infantil Juan N Navarro,20,0.0005991295114093809,20,12.0,internacional,MX
+I4210090359,Dr. Behçet Uz Çocuk Hastalıkları Hastanesi,20,0.0005991295114093809,20,12.0,internacional,TR
+I4210095685,Secretaria de Salud,20,0.0005991295114093809,20,12.0,internacional,MX
+I4210105654,World Health Organization,20,0.0005991295114093809,20,12.0,internacional,CH
+I4210114109,Hospital General Dr. Manuel Gea Gonzalez,20,0.0005991295114093809,20,12.0,internacional,MX
+I4210129319,University of the West Indies,20,0.0005991295114093809,20,12.0,internacional,JM
+I4210142379,Skaraborg Hospital,20,0.0005991295114093809,20,12.0,internacional,SE
+I4210164175,INCLEN Trust International,20,0.0005991295114093809,20,12.0,internacional,IN
+I72816309,Drexel University,20,0.0005991295114093809,20,12.0,internacional,US
+I76245029,Ss. Cyril and Methodius University in Skopje,20,0.0005991295114093809,20,12.0,internacional,MK
+I4210116730,Universitätsmedizin Göttingen,20,0.0005907524651134884,19,16.0,internacional,DE
+I74656192,University of Göttingen,20,0.0005907524651134884,19,16.0,internacional,DE
+I44839336,Universidade Católica Dom Bosco,20,0.0005784592493854581,15,1.0,nacional (BR),BR
+I1336742384,Children's National,20,0.000520585103185897,15,12.0,internacional,US
+I4210134724,PTC Therapeutics (United States),20,0.000520585103185897,15,12.0,internacional,US
+I4210120689,Universitätsklinikum Aachen,20,0.00047261565826334803,8,17.0,internacional,DE
+I60858718,University of Aveiro,19,0.0006906470280706442,14,3.0,internacional,PT
+I4210140661,Senac University Center,19,0.0005709311637269941,10,1.0,nacional (BR),BR
+I4210144834,Universidade Federal de Roraima,19,0.0005408959384328729,17,1.0,nacional (BR),BR
+I4210089052,University of Vassouras,18,0.0007507182094577769,18,1.0,nacional (BR),BR
+I4405259677,Centro Universitário Salesiano,18,0.0007110133226367259,9,3.0,nacional (BR),BR
+I4141589,National University of Rosario,18,0.0007099079517339551,17,3.0,internacional,AR
+I72872986,Universidade Federal do Pampa,18,0.0005978891437254007,17,3.0,nacional (BR),BR
+I116953780,Tongji University,18,0.0005730645754942212,18,6.0,internacional,CN
+I1332387789,Siriraj Hospital,18,0.0005730645754942212,18,6.0,internacional,TH
+I138006243,University of Arizona,18,0.0005730645754942212,18,6.0,internacional,US
+I177933477,Second Military Medical University,18,0.0005730645754942212,18,6.0,internacional,CN
+I183067930,Shanghai Jiao Tong University,18,0.0005730645754942212,18,6.0,internacional,CN
+I25399158,Mahidol University,18,0.0005730645754942212,18,6.0,internacional,TH
+I2800006345,Leiden University Medical Center,18,0.0005730645754942212,18,6.0,internacional,NL
+I2802209374,King Chulalongkorn Memorial Hospital,18,0.0005730645754942212,18,6.0,internacional,TH
+I4210099558,Shanghai Changzheng Hospital,18,0.0005730645754942212,18,6.0,internacional,CN
+I4210101215,Alrijne Ziekenhuis,18,0.0005730645754942212,18,6.0,internacional,NL
+I4210128175,Shanghai East Hospital,18,0.0005730645754942212,18,6.0,internacional,CN
+I4210132741,Shanghai Tenth People's Hospital,18,0.0005730645754942212,18,6.0,internacional,CN
+I4210144482,Shanghai Sixth People's Hospital,18,0.0005730645754942212,18,6.0,internacional,CN
+I4405270726,Hospital Departamental de Villavicencio,18,0.0005730645754942212,18,6.0,internacional,CO
+I145689991,Universidade Feevale,18,0.0005399421598848317,15,1.0,nacional (BR),BR
+I226123470,Universidade Franciscana,18,0.0005376220546192994,15,3.0,nacional (BR),BR
+I180923762,University of Cologne,18,0.0004636916407814416,18,22.0,internacional,DE
+I2799807261,Tel Aviv Sourasky Medical Center,18,0.0004636916407814416,18,22.0,internacional,IL
+I2800192669,Akershus University Hospital,18,0.0004636916407814416,18,22.0,internacional,NO
+I4210100061,Hong Kong Sanatorium and Hospital,18,0.0004636916407814416,18,22.0,internacional,HK
+I4210161817,Aoyama Hospital Tokyo Women’s Medical University,18,0.0004636916407814416,18,22.0,internacional,JP
+I4387155530,NeuroDiderot,18,0.0004636916407814416,18,22.0,internacional,FR
+I56085075,University of Tartu,18,0.0004636916407814416,18,22.0,internacional,EE
+I4210136526,Harris Birthright Research Centre for Fetal Medicine,18,0.0004495963039380411,18,35.0,internacional,GB
+I4210106982,Fundação Jorge Duprat Figueiredo de Segurança e Medicina do Trabalho,17,0.0007466468412411923,15,1.0,nacional (BR),BR
+I36243813,Universidad Nacional de Colombia,17,0.0007105101457110693,16,6.0,internacional,CO
+I161106909,Iran University of Medical Sciences,17,0.0006244555077956924,14,6.0,internacional,IR
+I4210124799,Azienda Ospedaliero-Universitaria Cagliari,17,0.0006244555077956924,14,6.0,internacional,IT
+I65285256,Pontificia Universidad Católica del Perú,17,0.0005995532159645957,15,22.0,internacional,PE
+I4210154871,Fundação Carlos Chagas,17,0.0005836951978845463,15,1.0,nacional (BR),BR
+I4210167315,Fundação Técnico Educacional Souza Marques,17,0.0005486618796164247,15,3.0,nacional (BR),BR
+I1329807341,Serviço Nacional de Aprendizagem Industrial,17,0.0005431303696462352,13,1.0,nacional (BR),BR
+I4210165725,Serviço Nacional de Aprendizagem Comercial,17,0.0005371201854812232,8,1.0,nacional (BR),BR
+I4210136434,Faculdade Única,17,0.0005231447633665601,14,1.0,nacional (BR),BR
+I4210158208,Atitus Educação,17,0.0005223243958883732,14,3.0,nacional (BR),BR
+I63634437,Universidad Autónoma de Madrid,17,0.0005113005401890882,17,22.0,internacional,ES
+I4210156200,Universidade Presidente Antônio Carlos,17,0.0004969863794504814,14,1.0,nacional (BR),BR
+I3017928408,Universidade do Estado de Mato Grosso,17,0.000490019252023705,15,1.0,nacional (BR),BR
+I4210089926,Centro Universitário Lusíada,17,0.00045637305677069095,15,1.0,nacional (BR),BR
+I4210131263,Universidad Privada del Valle,17,0.00045394038800703905,17,3.0,indeterminada ou evidência conflitante,
+I91732220,Universidad del Valle,17,0.00045394038800703905,17,3.0,internacional,CO
+I1315085146,Universidade Federal de Lavras,16,0.0008741935239453153,15,1.0,nacional (BR),BR
+I2802295813,Universidade Estadual de Mato Grosso do Sul,16,0.0008225215580683669,15,1.0,nacional (BR),BR
+I4210095520,Methodist University of Piracicaba,16,0.0006353525195116432,9,16.0,nacional (BR),BR
+I123001628,Universidade Federal de Rondônia,16,0.0005926627067053256,16,1.0,nacional (BR),BR
+I4405259975,Faculdade de Direito de São Bernardo do Campo,16,0.0005299678772439184,11,1.0,nacional (BR),BR
+I4210094603,Fucape Business School,16,0.000492697387325462,16,3.0,nacional (BR),BR
+I871049931,Wills Eye Hospital,16,0.0004906536460425914,13,3.0,internacional,US
+I130009713,Suez University,16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I145354842,University of Medical Sciences and Technology,16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I201448701,University of Washington,16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I204250578,"University of California, Irvine",16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I2801159745,Huntsman Cancer Institute,16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I4210089486,Fred Hutch Cancer Center,16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I4210094195,Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda,16,0.0004818469174715488,16,22.0,internacional,IT
+I4210101641,Mount Sinai Hospital,16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I4210106645,Ospedale Papa Giovanni XXIII,16,0.0004818469174715488,16,22.0,internacional,IT
+I4210154430,VA Long Beach Healthcare System,16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I4210157726,Azienda Ospedaliera Nazionale SS. Antonio e Biagio e Cesare Arrigo,16,0.0004818469174715488,16,22.0,indeterminada ou evidência conflitante,
+I4210131910,Centro Universitário da Fundação Educacional Guaxupé,16,0.0004807364978882386,16,1.0,nacional (BR),BR
+I4396570522,Centro Universitário das Américas (FAM) - São Paulo,16,0.0004805031053694231,15,3.0,nacional (BR),BR
+I1305995100,Clinic for Special Children,16,0.0004602713721471881,13,12.0,internacional,US
+I1314135232,Nationwide Children's Hospital,16,0.0004602713721471881,13,12.0,internacional,US
+I136754270,Universidade Estadual da Paraíba,16,0.00043932994254937353,15,1.0,nacional (BR),BR
+I4210108548,Hospital Regional Universitario de Málaga,16,0.0004171141979310857,16,1.0,internacional,ES
+I82767444,Universidad de Málaga,16,0.0004171141979310857,16,1.0,internacional,ES
+I887968799,RWTH Aachen University,16,0.0003972983575505774,8,17.0,internacional,DE
+I2802351361,Centre Hospitalier Universitaire Sainte-Justine,16,0.00033198628870785644,16,35.0,internacional,CA
+I4210088984,Centro Universitário Salesiano de São Paulo,15,0.000634942355680381,6,3.0,nacional (BR),BR
+I4210111468,Centro Universitário de Volta Redonda,15,0.0005111120463045475,14,3.0,nacional (BR),BR
+I8165072,Universidade Federal de Itajubá,15,0.00047891952044318905,15,3.0,nacional (BR),BR
+I16371252,Universidade de Passo Fundo,15,0.0004699536655874282,15,1.0,nacional (BR),BR
+I3020002803,Instituto Federal do Rio Grande do Norte,15,0.0004604640742591294,13,3.0,nacional (BR),BR
+I4210101361,Uninter,15,0.0004472904293624457,9,1.0,nacional (BR),BR
+I161460629,Universidade Federal Rural do Rio de Janeiro,15,0.0004441919189862568,12,1.0,nacional (BR),BR
+I197610006,University of Lagos,15,0.00043971371051584776,15,1.0,internacional,NG
+I4210126867,Fundação de Desenvolvimento de Tecnópolis,15,0.00043971371051584776,15,1.0,nacional (BR),BR
+I183935753,King's College London,15,0.00039205321787908983,13,11.0,internacional,GB
+I126231945,Queen's University Belfast,15,0.000391602450650182,15,22.0,internacional,GB
+I2801993434,The Alfred Hospital,15,0.000391602450650182,15,22.0,internacional,AU
+I2802654988,Princess Margaret Cancer Centre,15,0.000391602450650182,15,22.0,internacional,CA
+I2803043754,Henry Ford Hospital,15,0.000391602450650182,15,22.0,internacional,US
+I4210146710,Mayo Clinic in Florida,15,0.000391602450650182,15,22.0,internacional,US
+I4387155398,Vall d'Hebron Institute of Oncology,15,0.000391602450650182,15,22.0,internacional,ES
+I51556381,University of Virginia,14,0.0005793654163185006,14,22.0,internacional,US
+I23925101,Universidade Federal de Alfenas,14,0.0005465143976665881,14,34.0,nacional (BR),BR
+I126307644,University of Iowa,14,0.0005461540815104776,9,1.0,internacional,US
+I4403928426,Instituto de Estudos Avançados da Universidade de São Paulo,14,0.0005396867251455432,12,16.0,nacional (BR),BR
+I3018999404,Centro Universitário de Belo Horizonte,14,0.0004960160729790174,14,1.0,nacional (BR),BR
+I146165071,Universidade Federal de Viçosa,14,0.0004833811297561728,14,1.0,nacional (BR),BR
+I4392738281,Centro de Estudos Sociais,14,0.0004624338633583571,7,1.0,internacional,PT
+I4210118133,Universidade Federal dos Vales do Jequitinhonha e Mucuri,14,0.0004531671152624013,14,1.0,nacional (BR),BR
+I4210126477,Centro Universitário de Votuporanga,14,0.0004431375199660946,13,3.0,nacional (BR),BR
+I162185876,Universidade da Amazônia,14,0.0004351337809367908,12,3.0,nacional (BR),BR
+I293362453,Polytechnic Institute of Coimbra,14,0.0004280586267204952,14,6.0,internacional,PT
+I26999989,University of the Free State,14,0.00041897151254789917,10,1.0,internacional,ZA
+I1340951533,Institut de la Vision,14,0.0004125049877094234,14,16.0,internacional,FR
+I204778367,Norwegian University of Science and Technology,14,0.0004125049877094234,14,16.0,internacional,NO
+I27897274,Istituto Superiore di Sanità,14,0.0004125049877094234,14,16.0,internacional,IT
+I3018134672,Helmholtz Munich,14,0.0004125049877094234,14,16.0,internacional,DE
+I39804081,Sorbonne Université,14,0.0004125049877094234,14,16.0,internacional,FR
+I4210087384,Rady Children's Hospital-San Diego,14,0.0004125049877094234,14,16.0,internacional,US
+I149899117,Max Planck Society,14,0.00040081454598379614,9,1.0,internacional,DE
+I73417466,Coventry University,13,0.0006699310678978922,13,12.0,internacional,GB
+I4210127296,Governo do Estado de São Paulo,13,0.000608446145336418,12,1.0,nacional (BR),BR
+I110676245,Universidade Católica de Pelotas,13,0.0005542260882370948,13,1.0,nacional (BR),BR
+I4210119063,Autonomous University of Lisbon,13,0.0005016616262616002,13,1.0,internacional,PT
+I249163148,Centro Universitário Eurípedes de Marilia,13,0.0004649963120598713,10,1.0,nacional (BR),BR
+I4210099050,Universidade Iguaçu,13,0.0004351850409913664,13,3.0,nacional (BR),BR
+I4387153031,Universidade Federal do Delta do Parnaíba,13,0.0004316323443488223,13,3.0,nacional (BR),BR
+I142740786,University of Louisville,13,0.0004082724719564363,10,3.0,internacional,US
+I4210116537,Universidade Ibirapuera,13,0.000395336863714142,11,1.0,nacional (BR),BR
+I4210138087,Hospital Universitário Clementino Fraga Filho,13,0.000374796970350745,8,1.0,nacional (BR),BR
+I4210147143,Associação Brasileira de Alergia e Imunologia,13,0.00036096172930892903,8,1.0,nacional (BR),BR
+I4210142721,Hospital Universitário da Universidade de São Paulo,13,0.000359241433875269,7,1.0,nacional (BR),BR
+I4210107416,Roche (France),13,0.0003105301191411663,13,12.0,indeterminada ou evidência conflitante,
+I132157203,Barwon Health,13,0.0003103709038257299,13,11.0,indeterminada ou evidência conflitante,
+I149704539,Deakin University,13,0.0003103709038257299,13,11.0,indeterminada ou evidência conflitante,
+I4210144729,Universidade do Vale do Itajaí,12,0.0005045740035740523,12,1.0,nacional (BR),BR
+I3124150290,San Sebastián University,12,0.000497791736721527,9,1.0,internacional,CL
+I63181348,Universidad Nacional de La Matanza,12,0.000497791736721527,9,1.0,internacional,AR
+I4210159009,University Alto Vale do Rio do Peixe,12,0.0004609676244135152,12,1.0,nacional (BR),BR
+I4210138102,University Center of Brasília,12,0.0004358131891206709,12,1.0,nacional (BR),BR
+I4210093059,Centro Universitário Barão de Mauá,12,0.00043488913068987,12,1.0,nacional (BR),BR
+I11019714,Universidade da Coruña,12,0.0004188390098029941,12,1.0,internacional,ES
+I4405258913,Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira,12,0.00041236507111502125,12,1.0,nacional (BR),BR
+I4210111069,Krankenanstalt Rudolfstiftung der Stadt Wien,12,0.00040116771435318177,5,1.0,internacional,AT
+I27804330,Brown University,12,0.00039785848337075993,9,22.0,internacional,US
+I2802060973,Butler Hospital,12,0.00039785848337075993,9,22.0,internacional,US
+I4210161278,Universidad de la Integración de las Américas,12,0.00039313946917378796,12,3.0,internacional,PY
+I4210110660,Universidade Estadual da Região Tocantina do Maranhão,12,0.00037755953423610346,10,3.0,nacional (BR),BR
+I2800505568,Santa Casa Hospital,12,0.0003747147659585423,11,1.0,nacional (BR),BR
+I143302722,University of Kentucky,12,0.00036798272040551843,12,6.0,internacional,US
+I4210102980,Escola Superior de Tecnologia da Saúde de Coimbra,12,0.00036798272040551843,12,6.0,internacional,PT
+I4210137068,Elmhurst Hospital Center,12,0.00036798272040551843,12,6.0,internacional,US
+I4405267500,Complexo Hospitalar de Niterói,12,0.00036798272040551843,12,6.0,nacional (BR),BR
+I4210124285,Amsterdam Public Health,12,0.00029157667254506547,12,11.0,internacional,NL
+I166337079,Queen Mary University of London,11,0.0006934359998798491,11,12.0,internacional,GB
+I187420256,Universidade Federal da Grande Dourados,11,0.0006108499381291329,9,1.0,nacional (BR),BR
+I52977244,Insper,11,0.0004869559227885661,7,6.0,nacional (BR),BR
+I2802865875,Flame University,11,0.0004686062153969236,7,1.0,internacional,IN
+I3020440027,University of Tyumen,11,0.0004686062153969236,7,1.0,internacional,RU
+I4405275072,WageIndicator Foundation,11,0.0004686062153969236,7,1.0,internacional,NL
+I69552723,University of Pretoria,11,0.0004686062153969236,7,1.0,internacional,ZA
+I4210133268,Secretaria da Educação,11,0.00045219064302713403,11,1.0,nacional (BR),BR
+I193876067,Universidade Estadual do Oeste do Paraná,11,0.0004386342941627635,11,1.0,nacional (BR),BR
+I4210135412,Universidade Federal do Amapá,11,0.0004373405120413978,8,3.0,nacional (BR),BR
+I3129565396,Universidade Estadual de Goiás,11,0.00042934835969020944,8,3.0,nacional (BR),BR
+I221977067,Universidade Católica de Pernambuco,11,0.00042438294594757803,11,3.0,nacional (BR),BR
+I4394709203,Centro Universitário Integrado,11,0.0004179117815761706,9,3.0,indeterminada ou evidência conflitante,
+I4400573166,Faculdade de Tecnologia de São Paulo,11,0.00040588958022022136,9,1.0,nacional (BR),BR
+I4210136482,Federal Center for Technological Education of Minas Gerais,11,0.00039411089613794914,9,1.0,nacional (BR),BR
+I1281029379,International Atomic Energy Agency,11,0.00038812041084390256,8,6.0,internacional,AT
+I4210148508,Instituto Federal do Amazonas,11,0.00038734281395204015,10,1.0,nacional (BR),BR
+I4210102243,Instituto Nacional de Salud del Niño,11,0.000377439523319002,11,6.0,internacional,PE
+I4210113212,Hospital Pablo Tobon Uribe,11,0.000377439523319002,11,6.0,internacional,CO
+I4210153526,Hospital del Niño,11,0.000377439523319002,11,6.0,internacional,PA
+I4387153073,Instituto Nacional de Salud del Niño-San Borja,11,0.000377439523319002,11,6.0,internacional,PE
+I112862951,University of Messina,11,0.0003733702272184148,11,1.0,indeterminada ou evidência conflitante,
+I26415053,University of L'Aquila,11,0.0003733702272184148,11,1.0,indeterminada ou evidência conflitante,
+I3130083209,National University of Lomas de Zamora,11,0.0003733702272184148,11,1.0,indeterminada ou evidência conflitante,
+I4405256755,Universidade SENAI CIMATEC,11,0.0003649424936453897,7,1.0,nacional (BR),BR
+I4387153859,Universidade Federal do Agreste de Pernambuco,11,0.0003644839492727708,11,3.0,indeterminada ou evidência conflitante,
+I4210150739,Fundacao Joaquim Nabuco,11,0.0003644839492727708,11,3.0,nacional (BR),BR
+I4210091200,Instituto de Infectologia Emílio Ribas,11,0.0003448510002570893,10,1.0,nacional (BR),BR
+I4210102483,Hospital Heliópolis,11,0.00034411570059369523,8,1.0,nacional (BR),BR
+I4210130349,Centro Universitário Serra dos Órgãos,11,0.0003432514955416278,11,1.0,indeterminada ou evidência conflitante,
+I4210151307,Phelps Hospital,11,0.0003432514955416278,11,1.0,internacional,US
+I167360494,University of Wuppertal,11,0.00034233485649233053,6,1.0,indeterminada ou evidência conflitante,
+I4210131460,Escola Nacional de Saúde Pública,11,0.00034219073969672903,6,1.0,nacional (BR),BR
+I4210142084,Governo do Estado do Rio de Janeiro,11,0.0003404698739859406,5,1.0,nacional (BR),BR
+I43369023,"California State University, San Bernardino",11,0.0003309906414303039,11,1.0,internacional,US
+I4391767936,Topos Institute,11,0.0003309906414303039,11,1.0,indeterminada ou evidência conflitante,
+I4210136854,Hospital Infantil Joana de Gusmão,11,0.0003251879600075535,8,1.0,nacional (BR),BR
+I4210096910,Centro Universitário Adventista de São Paulo,10,0.0005382361034864765,10,1.0,nacional (BR),BR
+I4210104580,American University of Beirut Medical Center,10,0.00042224140897977047,10,6.0,internacional,LB
+I4210113876,Sri Sathya Sai Institute of Higher Medical Sciences,10,0.00042224140897977047,10,6.0,internacional,IN
+I4210121471,Sri Sathya Sai Institute of Higher Medical Sciences,10,0.00042224140897977047,10,6.0,internacional,IN
+I4210122486,Klinički Bolnički Centar Rijeka,10,0.00042224140897977047,10,6.0,internacional,HR
+I4210166522,Azienda Ospedaliera G. Brotzu,10,0.00042224140897977047,10,6.0,internacional,IT
+I48633490,Mass General Brigham,10,0.00042224140897977047,10,6.0,internacional,US
+I4210104043,Universidade do Planalto Catarinense,10,0.0004156055055074818,9,1.0,nacional (BR),BR
+I4210134160,Instituição Toledo de Ensino,10,0.00041011645145609937,9,3.0,nacional (BR),BR
+I185652977,University of Tarapacá,10,0.00039059256175856744,8,22.0,internacional,CL
+I138898306,Reichman University,10,0.0003834802036428754,10,11.0,internacional,IL
+I129192303,Universidade Federal do Recôncavo da Bahia,10,0.0003673670746686033,8,1.0,nacional (BR),BR
+I4210090709,Secretaria de Educação de Pernambuco,10,0.00036481302195461463,7,1.0,nacional (BR),BR
+I111350863,Pontifical Catholic University of Puerto Rico,10,0.00036287190100250575,6,1.0,indeterminada ou evidência conflitante,
+I4400009030,Uningá - Centro Universitário Ingá,10,0.00035940910518196404,10,3.0,nacional (BR),BR
+I4210153860,State University of Gorontalo,10,0.0003535556767335318,6,1.0,indeterminada ou evidência conflitante,
+I304370547,Centro Universitário Curitiba,10,0.00034514029747912794,9,1.0,nacional (BR),BR
+I4210125208,Hospital de São Marcos,10,0.00033502244313729046,10,3.0,internacional,PT
+I1282516798,Atrium Health Wake Forest Baptist,10,0.00031896583042663695,10,17.0,indeterminada ou evidência conflitante,
+I4405268073,Pediatric Trauma Society,10,0.00031896583042663695,10,17.0,indeterminada ou evidência conflitante,
+I4405269449,Wake Forest University Health Sciences,10,0.00031896583042663695,10,17.0,indeterminada ou evidência conflitante,
+I47251452,Wake Forest University,10,0.00031896583042663695,10,17.0,indeterminada ou evidência conflitante,
+I1336910626,Children's Hospital of Los Angeles,10,0.0003153956879416173,10,12.0,internacional,US
+I139669409,Nizam's Institute of Medical Sciences,10,0.0003153956879416173,10,12.0,internacional,IN
+I4210088469,Miyagi Children's Hospital,10,0.0003153956879416173,10,12.0,internacional,JP
+I1283582996,Novartis (Switzerland),10,0.000314840618537254,10,12.0,internacional,CH
+I4210131804,National Taiwan University Hospital,10,0.000314840618537254,10,12.0,internacional,TW
+I4400600974,Novartis Institutes for BioMedical Research,10,0.000314840618537254,10,12.0,internacional,CH
+I4210100555,Drottning Silvias barn- och ungdomssjukhus,10,0.00030414002750948845,10,12.0,internacional,SE
+I4210128540,Hospital da Luz,9,0.000413310504019896,9,22.0,internacional,PT
+I4210166615,INESC TEC,9,0.0003923966962437891,6,3.0,internacional,PT
+I4405252513,Centro de Investigação Didática e Tecnologia na Formação de Formadores,9,0.0003923966962437891,6,3.0,internacional,PT
+I4210147816,Instituto Federal do Maranhão,9,0.0003844473015973403,8,3.0,nacional (BR),BR
+I98496276,Universidade de Mogi das Cruzes,9,0.00037760204975733605,8,1.0,nacional (BR),BR
+I165972669,Universidade Federal da Integração Latino-Americana,9,0.00037035060799226057,9,1.0,nacional (BR),BR
+I95674353,UCLouvain,9,0.00036854228499023423,9,11.0,internacional,BE
+I4210100360,Centro Universitário do Norte,9,0.00036620833644540466,9,3.0,nacional (BR),BR
+I180669731,Universidade Católica de Santos,9,0.000364092061943179,7,1.0,nacional (BR),BR
+I4210160371,Instituto Federal do Espírito Santo,9,0.00036010318156803726,9,1.0,nacional (BR),BR
+I4405273639,Prefeitura Municipal de Porto Alegre,9,0.00035819077463851076,9,1.0,nacional (BR),BR
+I4210095644,Secretaria Municipal de Educação de São Paulo,9,0.0003491242074377947,9,1.0,nacional (BR),BR
+I90669466,École des hautes études en sciences sociales,9,0.0003475342980298902,9,1.0,internacional,FR
+I1292114621,Universidade Fundação Mineira de Educação e Cultura,9,0.00033611720458706336,7,1.0,nacional (BR),BR
+I2802466933,Cambridge University Hospitals NHS Foundation Trust,9,0.0003358801161392502,9,35.0,internacional,GB
+I181547552,Baylor College of Medicine,9,0.00033257501460845626,9,22.0,internacional,US
+I2800446032,Rhode Island Hospital,9,0.00033257501460845626,9,22.0,internacional,US
+I2802759389,Providence VA Medical Center,9,0.00033257501460845626,9,22.0,internacional,US
+I4210094266,University Gama Filho,9,0.0003187864374009202,9,1.0,nacional (BR),BR
+I4210126848,Universidade Ceuma,9,0.00031072804312409503,9,1.0,nacional (BR),BR
+I4210156734,Universidad de Ciencias Empresariales y Sociales,9,0.00030699770481270434,8,1.0,internacional,AR
+I4210092040,Universidad Politécnica y Artística del Paraguay,9,0.00030088482742659237,9,3.0,internacional,PY
+I4387152431,Universidade Federal do Norte do Tocantins,9,0.0002935090674161813,3,1.0,nacional (BR),BR
+I4210093009,Hospital de Câncer de Barretos,9,0.00029212955519204237,9,1.0,nacional (BR),BR
+I1297540436,Biogen (United States),9,0.00027302848370929227,9,12.0,internacional,US
+I204337017,Aarhus University,8,0.00044097674102564074,8,12.0,internacional,DK
+I2738703131,Commissariat à l'Énergie Atomique et aux Énergies Alternatives,8,0.000400125770773855,5,6.0,internacional,FR
+I3020098449,CEA Grenoble,8,0.000400125770773855,5,6.0,internacional,FR
+I4210150049,Laboratoire d'Électronique des Technologies de l'Information,8,0.000400125770773855,5,6.0,internacional,FR
+I45084792,University of Florence,8,0.00037800754497647766,8,22.0,internacional,IT
+I122147150,Universidad Mayor de San Andrés,8,0.00033534521948035844,8,22.0,internacional,BO
+I162608824,University of Sussex,8,0.00033534521948035844,8,22.0,internacional,GB
+I82002896,Universidad Central de Venezuela,8,0.00033534521948035844,8,22.0,internacional,VE
+I25169866,Universidade Católica Portuguesa,8,0.00032328710451140383,7,1.0,internacional,PT
+I142393192,College of Staten Island,8,0.00031374810464562764,5,1.0,internacional,US
+I4210127138,Centro Universitário Fundação Assis Gurgacz,8,0.0003132952338081096,8,3.0,nacional (BR),BR
+I2800496781,North Shore University Hospital,8,0.00031309643089979773,8,1.0,internacional,US
+I54713919,Geisinger Health System,8,0.00031309643089979773,8,1.0,internacional,US
+I75747061,Geisinger College of Health Sciences,8,0.00031309643089979773,8,1.0,internacional,US
+I4210136792,Universidade do Contestado,8,0.0003126394571715857,8,1.0,nacional (BR),BR
+I4405252678,Escola de Direito de São Paulo da Fundação Getulio Vargas,8,0.0003121590429080168,5,1.0,nacional (BR),BR
+I4210124990,Faculdades Guarulhos,8,0.00030339625184578744,8,1.0,nacional (BR),BR
+I4210135384,Centro Universitário São Lucas,8,0.0003020815607115778,8,3.0,nacional (BR),BR
+I204730241,Université Paris Cité,8,0.00029340775540833905,8,1.0,internacional,FR
+I4210101723,UniFG Centro Universitário,8,0.0002897634930100826,8,1.0,nacional (BR),BR
+I4210162356,Governo do Estado de Mato Grosso,8,0.0002884588314256774,8,1.0,nacional (BR),BR
+I4210091821,Sociedade Brasileira de Diabetes,8,0.0002852123221827454,8,1.0,nacional (BR),BR
+I4210111429,Hospital São Vicente de Paulo,8,0.0002787559153365087,7,1.0,nacional (BR),BR
+I1293226324,UNESCO,8,0.00026589180843631516,8,1.0,indeterminada ou evidência conflitante,
+I125043107,Nathan Kline Institute for Psychiatric Research,8,0.00023781245390509307,8,11.0,internacional,US
+I102322142,"Rutgers, The State University of New Jersey",7,0.000715742762051318,7,37.0,internacional,US
+I114756412,Universidad Autónoma de Ciudad Juárez,7,0.000715742762051318,7,37.0,internacional,MX
+I126863827,Pace University,7,0.000715742762051318,7,37.0,internacional,US
+I165733156,University of Georgia,7,0.000715742762051318,7,37.0,internacional,US
+I169335092,University of North Carolina at Greensboro,7,0.000715742762051318,7,37.0,internacional,US
+I4210150356,University of Washington Tacoma,7,0.000715742762051318,7,37.0,internacional,US
+I4405263174,Universidad Pedagógica Nacional del Estado de Chihuahua,7,0.000715742762051318,7,37.0,internacional,MX
+I94658018,University of Memphis,7,0.000715742762051318,7,37.0,internacional,US
+I4210102254,Hospital Royo Villanova,7,0.0005586435274153838,5,4.0,internacional,ES
+I4210135032,Hospital Clínico Universitario Lozano Blesa,7,0.0005586435274153838,5,4.0,internacional,ES
+I4387152291,Brighton and Sussex University Hospitals NHS Trust,7,0.0005586435274153838,5,4.0,internacional,GB
+I12912129,Northeastern University,7,0.00043056002946333615,6,1.0,internacional,US
+I115953327,Çanakkale Onsekiz Mart Üniversitesi,7,0.0004173218699838996,7,12.0,internacional,TR
+I133731052,University of Helsinki,7,0.0004173218699838996,7,12.0,internacional,FI
+I21449261,Masaryk University,7,0.0004173218699838996,7,12.0,internacional,CZ
+I4210127762,Coventry (United Kingdom),7,0.0004173218699838996,7,12.0,internacional,GB
+I887064364,University of Amsterdam,7,0.0004173218699838996,7,12.0,internacional,NL
+I124601658,University of Parma,7,0.0004079099029669363,4,22.0,internacional,IT
+I4210091363,ASL Roma,7,0.0004079099029669363,4,22.0,internacional,IT
+I4210112462,Ospedale Cristo Re,7,0.0004079099029669363,4,22.0,internacional,IT
+I2800330116,Policlinico Umberto I,7,0.00036474853736941017,7,22.0,internacional,IT
+I4210117450,Federico II University Hospital,7,0.00036474853736941017,7,22.0,internacional,IT
+I4210140815,Ospedale Monaldi,7,0.00036474853736941017,7,22.0,internacional,IT
+I4210141868,"Istituto Nazionale Tumori IRCCS ""Fondazione G. Pascale""",7,0.00036474853736941017,7,22.0,internacional,IT
+I71267560,University of Naples Federico II,7,0.00036474853736941017,7,22.0,internacional,IT
+I162096671,Universidad de Los Andes,7,0.0003544835987693676,7,1.0,indeterminada ou evidência conflitante,
+I203303854,Universidad de Los Andes,7,0.0003544835987693676,7,1.0,indeterminada ou evidência conflitante,
+I4210121739,Ministério da Saúde,7,0.0003544835987693675,7,1.0,nacional (BR),BR
+I32597200,Ghent University,7,0.0003458151434783987,4,6.0,internacional,BE
+I4210114974,IMEC,7,0.0003458151434783987,4,6.0,internacional,BE
+I121847817,"The Graduate Center, CUNY",7,0.00033851937948639545,6,1.0,internacional,US
+I29607241,École Normale Supérieure - PSL,7,0.00031324563562910976,4,16.0,indeterminada ou evidência conflitante,
+I4210095273,Institut des Textes et Manuscrits Modernes,7,0.00031324563562910976,4,16.0,indeterminada ou evidência conflitante,
+I4210138878,Centro Universitário do Sul de Minas,7,0.0003055184390477482,6,1.0,nacional (BR),BR
+I4210122369,Universidad Santo Tomás,7,0.00030097069446980383,7,22.0,internacional,CL
+I4210097843,Firoozgar General Hospital,7,0.0002997371941049966,7,6.0,internacional,IR
+I4210119436,Azienda Ospedaliero Universitaria Maggiore della Carita,7,0.0002997371941049966,7,6.0,internacional,IT
+I2800423888,Instituto Butantan,7,0.0002960964381272923,7,1.0,nacional (BR),BR
+I4210099922,Centro Universitário de Caratinga,7,0.00029353591369904756,7,3.0,nacional (BR),BR
+I4396570648,Universidade Federal de Rondonópolis,7,0.0002900781671483808,7,1.0,nacional (BR),BR
+I4210157743,Universidad Privada del Este,7,0.0002849323178929735,7,3.0,internacional,PY
+I4405255437,Secretaria de Estado de Educação de Minas Gerais,7,0.0002819744054577619,7,1.0,nacional (BR),BR
+I3130743028,Universidad Nacional de la Amazonía Peruana,7,0.00027385674284674446,7,3.0,indeterminada ou evidência conflitante,
+I4405260707,University of Gurupi,7,0.00027385674284674446,7,3.0,nacional (BR),BR
+I4210118969,"Laboratoire de génie des procédés pour la bioraffinerie, les matériaux bio-sourcés et l’impression fonctionnelle",7,0.0002718316349811889,7,16.0,internacional,FR
+I3129508524,Universidade Federal do Sul e Sudeste do Pará,7,0.000251545532334002,2,3.0,nacional (BR),BR
+I4210146377,Centro Universitário do Distrito Federal,7,0.0002507756092036059,7,1.0,nacional (BR),BR
+I4210096578,Universidade Federal do Sul da Bahia,7,0.0002464228126884592,7,11.0,nacional (BR),BR
+I130769515,Pennsylvania State University,7,0.0002454314539699025,4,3.0,indeterminada ou evidência conflitante,
+I1335113835,Karolinska University Hospital,7,0.00023320863019514893,7,17.0,internacional,SE
+I4210127211,Universidad de Manizales,6,0.000677721913146528,6,2.0,internacional,CO
+I8961855,Universidad Nacional Autónoma de México,6,0.0006439325452467001,5,14.0,internacional,MX
+I4210129339,Fundação Escola de Sociologia e Política de São Paulo,6,0.0005876132251450881,5,1.0,nacional (BR),BR
+I155125353,Università Campus Bio-Medico,6,0.0004154382115488898,6,12.0,internacional,IT
+I2802767308,Mile End Hospital,6,0.0004154382115488898,6,12.0,internacional,GB
+I4210108212,Fatebenefratelli Hospital,6,0.0004154382115488898,6,12.0,internacional,IT
+I4210165969,Ospedale San Pietro Fatebenefratelli,6,0.0004154382115488898,6,12.0,internacional,IT
+I56007636,Keele University,6,0.0004154382115488898,6,12.0,internacional,GB
+I207417044,Universidade de Santa Cruz do Sul,6,0.00035616068173547363,6,1.0,nacional (BR),BR
+I4405263532,Charles P. Taft Research Center,6,0.0003470474842683309,6,8.0,internacional,US
+I4405267940,Gender Centre,6,0.0003470474842683309,6,8.0,internacional,CH
+I51158804,Massey University,6,0.0003470474842683309,6,8.0,internacional,NZ
+I63135867,University of Cincinnati,6,0.0003470474842683309,6,8.0,internacional,US
+I951315,Graduate Institute of International and Development Studies,6,0.0003470474842683309,6,8.0,internacional,CH
+I4405252728,Fatec Praia Grande,6,0.00032887270767777545,5,16.0,nacional (BR),BR
+I108290504,University of Pisa,6,0.00032600153765536416,6,22.0,internacional,IT
+I2800188116,Casa Sollievo della Sofferenza,6,0.00032600153765536416,6,22.0,internacional,IT
+I2801531103,Association of Perioperative Registered Nurses,6,0.00032600153765536416,6,22.0,internacional,US
+I4210134772,AOU San Giovanni di Dio e Ruggi d'Aragona,6,0.00032600153765536416,6,22.0,internacional,IT
+I4405268468,Exército Brasileiro,6,0.00031665351830753515,5,1.0,nacional (BR),BR
+I194450716,Jilin University,6,0.0003012883273169568,6,11.0,internacional,CN
+I43439940,University of Southampton,6,0.0003012883273169568,6,11.0,internacional,GB
+I55732556,Arizona State University,6,0.0003012883273169568,6,11.0,internacional,US
+I166401450,Universidad Nacional de Córdoba,6,0.00029390411221589223,5,1.0,internacional,AR
+I47548798,Universidade Candido Mendes,6,0.00027979840598129334,5,1.0,nacional (BR),BR
+I13897259,Universidad Andrés Bello,6,0.00027948946966688005,6,22.0,internacional,CL
+I194672558,Universidad Autónoma de Coahuila,6,0.00027948946966688005,6,22.0,internacional,MX
+I4405253692,Centro de Investigação em Teologia e Estudos da Religião,6,0.00027608551560519615,5,1.0,indeterminada ou evidência conflitante,
+I1293487690,Ministry of Education,6,0.00027334909770764524,3,35.0,indeterminada ou evidência conflitante,
+I4405259870,Centre de recherche en santé publique,6,0.00027334909770764524,3,35.0,internacional,CA
+I4405257241,Faculdade de Tecnologia da Zona Leste,6,0.00027254430589096035,3,16.0,nacional (BR),BR
+I2801496451,German Primate Center,6,0.00027220994373658956,6,1.0,internacional,DE
+I4387154714,Max Planck Institute for Multidisciplinary Sciences,6,0.00027220994373658956,6,1.0,internacional,DE
+I4387156107,Multiscale Bioimaging,6,0.00027220994373658956,6,1.0,internacional,DE
+I4210101068,Institute of Natural Fibres and Medicinal Plants,6,0.0002720752304788202,6,1.0,indeterminada ou evidência conflitante,
+I4210122720,Instituto de Tecnologia e Pesquisa,6,0.0002720752304788202,6,1.0,nacional (BR),BR
+I110026055,Iscte – Instituto Universitário de Lisboa,6,0.0002702878673673305,6,1.0,internacional,PT
+I4210126709,Secretaria da Educação do Estado da Bahia,6,0.00026883848722101573,6,1.0,nacional (BR),BR
+I197809005,"University of Campania ""Luigi Vanvitelli""",6,0.0002680549868677401,6,35.0,indeterminada ou evidência conflitante,
+I4210156194,Addenbrooke's Hospital,6,0.00026805498686774,6,35.0,internacional,GB
+I4396570597,Aziende Socio Sanitarie Territoriale dei Sette Laghi,6,0.00026805498686774,6,35.0,indeterminada ou evidência conflitante,
+I1314665148,Universidade Federal do Oeste do Pará,6,0.0002627269723234835,6,1.0,nacional (BR),BR
+I4210105355,Instituto Superior de Teologia Aplicada,6,0.00026175958473670873,6,1.0,nacional (BR),BR
+I4210134555,Union zur Förderung von Oel- und Proteinpflanzen e.V.,6,0.00026175958473670873,6,1.0,indeterminada ou evidência conflitante,
+I4405266443,Tribunal Superior do Trabalho,6,0.0002612470386057648,6,1.0,nacional (BR),BR
+I4210125622,Fundação de Apoio à Universidade de São Paulo,6,0.00025864856443468323,6,1.0,nacional (BR),BR
+I110378019,Southern Illinois University Carbondale,6,0.0002581223386906022,6,1.0,internacional,US
+I196729704,SIU Medicine,6,0.0002581223386906022,6,1.0,internacional,US
+I7947594,University of Maine,6,0.0002581223386906022,6,1.0,internacional,US
+I4210132153,Instituto Federal de Goiás,6,0.00025566251606102717,6,3.0,nacional (BR),BR
+I4405285658,Faculdade Dinâmica do Vale do Piranga,6,0.0002525682199848236,6,1.0,nacional (BR),BR
+I223822909,Heidelberg University,6,0.0002507881276749706,6,1.0,internacional,DE
+I4210124863,Centre Hospitalier Sainte-Anne,6,0.0002507881276749706,6,1.0,indeterminada ou evidência conflitante,
+I4210156023,Universidad Central de Chile,6,0.00024964355525165305,6,1.0,internacional,CL
+I3133219032,National University of Catamarca,6,0.00024699765630696764,6,1.0,indeterminada ou evidência conflitante,
+I44852757,Liverpool Hope University,6,0.0002448174680417645,6,1.0,indeterminada ou evidência conflitante,
+I522815984,Robert Gordon University,6,0.0002448174680417645,6,1.0,internacional,GB
+I4210141621,Faculdade de Medicina de Jundiaí,6,0.00024393359953315662,6,1.0,nacional (BR),BR
+I204465549,Washington University in St. Louis,6,0.00024081988602972005,6,12.0,indeterminada ou evidência conflitante,
+I52357470,The Ohio State University,6,0.00024081988602972005,6,12.0,internacional,US
+I4405266616,Asociación de Psiquiatras de América Latina,6,0.00023830755881809794,6,1.0,indeterminada ou evidência conflitante,
+I2799912023,Instituto Adolfo Lutz,6,0.00023793921979724234,6,1.0,nacional (BR),BR
+I4210113965,Centro Universitário Nossa Senhora do Patrocínio,6,0.00023740877873349803,3,1.0,nacional (BR),BR
+I4210109247,Instituto Sedes Sapientiae,6,0.00022962562983182115,4,1.0,nacional (BR),BR
+I4210144677,Hospital do Rim e Hipertensão,6,0.00022911123694957335,6,1.0,nacional (BR),BR
+I4210124925,Hospital Municipal São José,6,0.0002279752474839554,6,1.0,nacional (BR),BR
+I23923803,University of Exeter,6,0.0002278076960978157,6,1.0,internacional,GB
+I4210152499,Instituto Dante Pazzanese de Cardiologia,6,0.00022727943546754453,6,1.0,nacional (BR),BR
+I39387349,University of Chieti-Pescara,6,0.00022696852540762214,3,1.0,indeterminada ou evidência conflitante,
+I4210144841,Fundace,6,0.00022627274335008712,1,1.0,nacional (BR),BR
+I4210134769,University of Pittsburgh Medical Center,6,0.00022475089509181465,3,17.0,internacional,US
+I145459687,El Colegio de la Frontera Norte,5,0.0006399285795940099,5,2.0,indeterminada ou evidência conflitante,
+I35961687,Universidad de Antioquia,5,0.0006399285795940099,5,2.0,internacional,CO
+I4210098121,Facultad Latinoamericana de Ciencias Sociales Sede Argentina,5,0.0006399285795940099,5,2.0,indeterminada ou evidência conflitante,
+I4210150934,Universidad De Santander,5,0.0006399285795940099,5,2.0,indeterminada ou evidência conflitante,
+I4405263615,Fundación Centro Internacional de Educación y Desarrollo Humano,5,0.0006399285795940099,5,2.0,indeterminada ou evidência conflitante,
+I155501849,Instituto Mauá de Tecnologia,5,0.0006317581953812476,5,24.0,nacional (BR),BR
+I126744593,"University of Maryland, Baltimore",5,0.0005076844884897316,5,2.0,internacional,US
+I3020652664,Universidade Estadual do Paraná,5,0.0004967381068322781,4,1.0,nacional (BR),BR
+I2799535320,Catholic University of the Maule,5,0.0004390931771115033,3,1.0,internacional,CL
+I4210140968,Complejo Asistencial Sótero del Río,5,0.0004189468759495086,5,4.0,internacional,CL
+I4210151332,University Hospitals Sussex NHS Foundation Trust,5,0.0004189468759495086,5,4.0,internacional,GB
+I224606282,Faculdade Cásper Líbero,5,0.0003983051824519451,4,1.0,nacional (BR),BR
+I1320796813,Mount Sinai Health System,5,0.0003706621882964558,5,12.0,internacional,US
+I1324220072,Mount Sinai Hospital,5,0.0003706621882964558,5,12.0,internacional,US
+I3123915005,Universitat Internacional de Catalunya,5,0.0003706621882964558,5,12.0,internacional,ES
+I3129582600,Spartan Health Sciences University,5,0.0003706621882964558,5,12.0,internacional,LC
+I166459259,Shiraz University,5,0.00033595768280349583,5,22.0,internacional,IR
+I194604659,Shiraz University of Medical Sciences,5,0.00033595768280349583,5,22.0,internacional,IR
+I4210134211,University of Virginia Medical Center,5,0.00033595768280349583,5,22.0,internacional,US
+I4390039272,University of Virginia Cancer Center,5,0.00033595768280349583,5,22.0,internacional,US
+I161321875,University of Beira Interior,5,0.00031524804470667127,5,1.0,internacional,PT
+I233745408,Pontificia Universidad Javeriana,5,0.00031264306172619515,5,1.0,internacional,CO
+I4210091051,Universidad Mariana,5,0.00031264306172619515,5,1.0,indeterminada ou evidência conflitante,
+I4210091247,University for Peace,5,0.00031264306172619515,5,1.0,indeterminada ou evidência conflitante,
+I4405260668,"Universidad Andina Simón Bolívar, Sede Ecuador",5,0.00031264306172619515,5,1.0,indeterminada ou evidência conflitante,
+I114832834,Tulane University,5,0.0002966136715393566,4,11.0,internacional,US
+I90844405,Instituto Brasileiro de Mercado de Capitais,5,0.0002898925332277622,5,1.0,nacional (BR),BR
+I4405261087,Instituto de Educação da Universidade de Lisboa,5,0.00026899511022738897,3,19.0,internacional,PT
+I169744251,Damanhour University,5,0.0002689797001005534,5,34.0,internacional,EG
+I33858575,Nagoya City University,5,0.0002689797001005534,5,34.0,indeterminada ou evidência conflitante,
+I84524832,Alexandria University,5,0.0002689797001005534,5,34.0,indeterminada ou evidência conflitante,
+I201025148,Universidade Aberta,5,0.00026484351589170204,5,3.0,internacional,PT
+I107428990,Instituto Tecnológico de Aeronáutica,5,0.00026465080250233895,5,16.0,nacional (BR),BR
+I4210164961,Faculdades Integradas Teresa D'Ávila,5,0.00026465080250233895,5,16.0,nacional (BR),BR
+I4210129156,Universidade para o Desenvolvimento do Alto Vale do Itajaí,5,0.0002616106696375415,5,3.0,nacional (BR),BR
+I161593684,Stockholm University,5,0.00025554582439108565,3,1.0,internacional,SE
+I203847022,Universidade Politécnica de Lisboa,5,0.00025268389560978216,5,19.0,indeterminada ou evidência conflitante,
+I4210096501,Fundação de Amparo à Pesquisa do Estado de Minas Gerais,5,0.00025268389560978216,5,19.0,indeterminada ou evidência conflitante,
+I4405253709,Instituto de História Contemporânea,5,0.00025268389560978216,5,19.0,indeterminada ou evidência conflitante,
+I4210089573,Universidade do Tocantins,5,0.00025204676320834105,5,1.0,nacional (BR),BR
+I3020668385,Instituto Federal Goiano,5,0.00025194870557303147,5,3.0,nacional (BR),BR
+I4210158500,National Institute of Mental Health,5,0.00025006399606663355,5,6.0,indeterminada ou evidência conflitante,
+I4210160792,National Institute of Mental Health,5,0.00025006399606663355,5,6.0,indeterminada ou evidência conflitante,
+I4210167247,National Institute of Mental Health,5,0.00025006399606663355,5,6.0,indeterminada ou evidência conflitante,
+I103187081,Smithsonian Institution,5,0.00024875522449961624,5,1.0,indeterminada ou evidência conflitante,
+I4210092160,Unidade Integrada de Farmacologia e Gastroenterologia,5,0.00024875522449961624,5,1.0,nacional (BR),BR
+I4210153385,Instituto Federal do Acre,5,0.0002477884559695068,5,1.0,nacional (BR),BR
+I919628346,University of the Pacific,5,0.0002457711601174178,5,1.0,internacional,PE
+I100930933,University College Dublin,5,0.0002424028045648709,5,1.0,internacional,IE
+I4405282426,Sta. Teresa College,5,0.00023585999422297868,5,3.0,indeterminada ou evidência conflitante,
+I65794948,Fundação Armando Alvares Penteado,5,0.00023288739349221948,5,1.0,nacional (BR),BR
+I20121455,Bielefeld University,5,0.00023180903587671417,5,1.0,indeterminada ou evidência conflitante,
+I92924379,European Graduate School,5,0.00023180903587671417,5,1.0,indeterminada ou evidência conflitante,
+I4210142152,ORCID,5,0.00022783537541997228,5,1.0,indeterminada ou evidência conflitante,
+I4210147834,Centro Universitário de Sete Lagoas,5,0.00022670214133054884,5,1.0,nacional (BR),BR
+I4210115314,Opty,5,0.00022422258075819614,5,3.0,indeterminada ou evidência conflitante,
+I4210152403,Universidad Cooperativa de Colombia,5,0.0002238336886376725,5,1.0,internacional,CO
+I4210133889,Centro Universitário de Brusque,5,0.00022310113700937218,5,1.0,nacional (BR),BR
+I149251103,Thomas Jefferson University,5,0.00021721194024673543,5,3.0,internacional,US
+I130913789,Instituto Federal da Bahia,5,0.0002078773037864994,4,3.0,nacional (BR),BR
+I4210095631,Associação Nacional de Pós-Graduação e Pesquisa em Educação,5,0.0002075902081801281,5,1.0,nacional (BR),BR
+I268303160,Medical University of Warsaw,5,0.00020702172373739938,5,6.0,indeterminada ou evidência conflitante,
+I4210097205,Hospital Samaritano de São Paulo,5,0.00019881170707339502,3,6.0,nacional (BR),BR
+I106778892,Princess Nourah bint Abdulrahman University,4,0.00042858861177777756,4,1.0,internacional,SA
+I137996928,Selçuk University,4,0.00042858861177777756,4,1.0,internacional,TR
+I185163786,King Abdulaziz University,4,0.00042858861177777756,4,1.0,internacional,SA
+I23075662,Taibah University,4,0.00042858861177777756,4,1.0,internacional,SA
+I3130805194,Universidad Nacional del Centro de la Provincia de Buenos Aires,4,0.0003909919545969599,4,24.0,internacional,AR
+I4210090279,Instituto Universitário de Pesquisas do Rio de Janeiro,4,0.000382626798836435,4,1.0,nacional (BR),BR
+I4405283150,Faculdade ESEG - Grupo Etapa,4,0.00036703383992353286,4,1.0,nacional (BR),BR
+I161010349,Atma Jaya Catholic University of Indonesia,4,0.0003589143245394407,4,6.0,internacional,ID
+I181085462,Sunan Kalijaga State Islamic University Yogyakarta,4,0.0003589143245394407,4,6.0,internacional,ID
+I205133468,Universitas Airlangga,4,0.0003589143245394407,4,6.0,internacional,ID
+I29617571,University of Indonesia,4,0.0003589143245394407,4,6.0,internacional,ID
+I4405264959,"Instituto Brasileiro de Ensino, Desenvolvimento e Pesquisa",4,0.0003316177512362454,4,1.0,nacional (BR),BR
+I4392738254,Instituto Politécnico do Rio de Janeiro,4,0.00031758906002127784,3,1.0,nacional (BR),BR
+I181418319,SKEMA Business School,4,0.00031257771122430403,4,1.0,internacional,FR
+I201841394,Université Côte d'Azur,4,0.00031257771122430403,4,1.0,internacional,FR
+I4210096615,"Groupe de Recherche en Droit, Économie, Gestion",4,0.00031257771122430403,4,1.0,internacional,FR
+I4210095143,Azienda Ospedaliera San Camillo-Forlanini,4,0.0002777177556724878,4,22.0,internacional,IT
+I138164181,Alexandru Ioan Cuza University,4,0.00026836292327903153,4,1.0,indeterminada ou evidência conflitante,
+I182627622,Université Sorbonne Nouvelle,4,0.00026836292327903153,4,1.0,indeterminada ou evidência conflitante,
+I198244214,Université Clermont Auvergne,4,0.00026836292327903153,4,1.0,indeterminada ou evidência conflitante,
+I1286959531,United Nations,4,0.00026199010610148733,4,1.0,indeterminada ou evidência conflitante,
+I2801150652,Frederiksberg Hospital,4,0.0002592399811908138,4,35.0,internacional,DK
+I2801941904,Bispebjerg Hospital,4,0.0002592399811908138,4,35.0,internacional,DK
+I4210153378,Zealand University Hospital Køge,4,0.0002592399811908138,4,35.0,internacional,DK
+I205092303,Institut d'Etudes Politiques de Paris,4,0.00025726627399089337,4,1.0,indeterminada ou evidência conflitante,
+I3131883934,Agostinho Neto University,4,0.00024281019022887517,4,6.0,indeterminada ou evidência conflitante,
+I191420491,Universidad de Jaén,4,0.0002421969587309289,4,1.0,indeterminada ou evidência conflitante,
+I4210109615,Centro Universitário de Lavras,4,0.0002421066529929657,4,1.0,nacional (BR),BR
+I4210144368,Hospital Santa Marcelina,4,0.0002416708918327309,4,1.0,nacional (BR),BR
+I118118575,New Jersey Institute of Technology,4,0.00023974015239223274,2,6.0,internacional,US
+I199856841,Universidad de Oriente,4,0.0002305032134020901,4,3.0,indeterminada ou evidência conflitante,
+I187986737,Collège de France,4,0.00022449643384879923,4,16.0,internacional,FR
+I123534392,University of North Texas,4,0.00022425685113592846,4,3.0,internacional,US
+I4210143082,Universidad De Aquino Bolivia,4,0.0002180253783521856,4,3.0,internacional,BO
+I40347166,University of Chicago,4,0.00021800977240203338,4,34.0,internacional,US
+I91136226,University of Sheffield,4,0.000217578328393362,4,1.0,internacional,GB
+I80180929,Universidad de Murcia,4,0.00021521875281244117,4,16.0,indeterminada ou evidência conflitante,
+I4210155484,"Instituto Federal de Educação, Ciência e Tecnologia de Alagoas",4,0.00021447485759043926,4,1.0,nacional (BR),BR
+I79189158,University of Castilla-La Mancha,4,0.00021256732046515863,4,1.0,internacional,ES
+I4210088975,Instituto Brasileiro de Informação em Ciência e Tecnologia,4,0.00021230221598743252,4,12.0,nacional (BR),BR
+I4210143109,Instituto Federal de Educação Ciência e Tecnologia do Norte de Minas Gerais,4,0.00021085369206762393,1,3.0,nacional (BR),BR
+I4210086797,Faculdade Brasil,4,0.00021000073830925944,4,1.0,nacional (BR),BR
+I102149020,University of North Carolina at Charlotte,4,0.0002090127293263368,4,19.0,internacional,US
+I123946342,Binghamton University,4,0.0002090127293263368,4,19.0,internacional,US
+I111467783,Pontifical Gregorian University,4,0.00020846328669258058,4,1.0,indeterminada ou evidência conflitante,
+I145872427,Radboud University Nijmegen,4,0.00020469227275749473,4,1.0,internacional,NL
+I4405261313,"Donders Institute for Brain, Cognition and Behaviour",4,0.00020469227275749473,4,1.0,internacional,NL
+I204136569,The Open University,4,0.00020159347644077455,4,1.0,internacional,GB
+I47403697,"Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina",4,0.00020103267320578116,2,1.0,nacional (BR),BR
+I4210157350,University Association for Research in Fundamental Psychopathology,4,0.00020008318981563542,4,1.0,nacional (BR),BR
+I4210162039,Brazilian Network Information Center,4,0.00019699874719089177,3,1.0,nacional (BR),BR
+I4210143229,Centro Universitário Anhanguera,4,0.00019670005081218,4,3.0,nacional (BR),BR
+I4210143202,Universidade José do Rosário Vellano,4,0.00019586172979942779,4,1.0,nacional (BR),BR
+I874386039,Universidad Nacional de La Plata,4,0.00019542041184798643,3,1.0,internacional,AR
+I4210147797,Instituto Federal Farroupilha,4,0.00019504595601343245,4,1.0,nacional (BR),BR
+I4210094372,Universidade Tuiuti do Paraná,4,0.0001939290696664319,4,1.0,nacional (BR),BR
+I3019322962,Universidade Brasil,4,0.00019251585230569166,4,1.0,nacional (BR),BR
+I75619284,Universidade Positivo,4,0.00018960891468222747,4,22.0,nacional (BR),BR
+I5100685,University of Education,4,0.00018875161388739225,4,1.0,indeterminada ou evidência conflitante,
+I4210148210,Fundação Padre Albino,4,0.00018853007588305875,4,1.0,nacional (BR),BR
+I98259816,"Birkbeck, University of London",4,0.0001819648155485858,4,34.0,internacional,GB
+I98813999,American College of Surgeons,4,0.00017703083693070367,4,17.0,indeterminada ou evidência conflitante,
+I148314036,Uniformed Services University of the Health Sciences,4,0.00017703083693070367,4,17.0,indeterminada ou evidência conflitante,
+I4210101327,Twin Cities Orthopedics,3,0.0007947533101501742,2,5.0,internacional,US
+I4210107677,Mahatma Gandhi Mission Institute of Health Sciences,3,0.0007947533101501742,2,5.0,internacional,IN
+I4210090690,Centro de Investigação em Artes e Comunicação,3,0.0007157427620513185,1,7.0,internacional,PT
+I71503853,University of Algarve,3,0.0007157427620513185,1,7.0,internacional,PT
+I143002897,Université de Toulon,3,0.0007157427620513183,3,30.0,internacional,FR
+I4210123691,Centre de Recherches sur les Arts et le Langage,3,0.0007157427620513183,3,30.0,internacional,FR
+I4210128193,École Nationale Supérieure de Formation de l’Enseignement Agricole,3,0.0007157427620513183,3,30.0,internacional,FR
+I4387154931,"Education, Formation, Travail, Savoirs",3,0.0007157427620513183,3,30.0,internacional,FR
+I1298354342,Brazilian Institute of Geography and Statistics,3,0.0004613029369477872,3,16.0,nacional (BR),BR
+I203172682,Northern Arizona University,3,0.0003490081622067893,3,16.0,internacional,US
+I4400600950,Faculdade de Direito de Vitória,3,0.00034804156667722803,3,1.0,nacional (BR),BR
+I134695357,University of Talca,3,0.00031142947361232774,3,1.0,internacional,CL
+I170979836,Jadavpur University,3,0.00031142947361232774,3,1.0,internacional,IN
+I60054993,Graphic Era University,3,0.00031142947361232774,3,1.0,internacional,IN
+I4210128504,Universidad Europea del Atlántico,3,0.00029691737084796264,3,19.0,indeterminada ou evidência conflitante,
+I4210137514,Sociedade Brasileira de Psicologia,3,0.00029691737084796264,3,19.0,nacional (BR),BR
+I4387156111,Universidad Internacional Iberoamericana,3,0.00029691737084796264,3,19.0,nacional (BR),BR
+I1629065,Central Michigan University,3,0.0002934676929180097,3,2.0,internacional,US
+I4210117648,Northeast Georgia Medical Center,3,0.0002934676929180097,3,2.0,internacional,US
+I4401041623,Tehran Heart Center,3,0.0002934676929180097,3,2.0,indeterminada ou evidência conflitante,
+I163612194,Outcomes Research Consortium,3,0.00028616523240397476,3,12.0,indeterminada ou evidência conflitante,
+I4210120869,inVentiv Health Clinical,3,0.00028616523240397476,3,12.0,indeterminada ou evidência conflitante,
+I4405259572,University of Arizona College of Medicine- Phoenix,3,0.00028616523240397476,3,12.0,indeterminada ou evidência conflitante,
+I182083151,Universidad Rey Juan Carlos,3,0.00027751768635979476,3,1.0,internacional,ES
+I170486558,Universitat Pompeu Fabra,3,0.0002423645127085504,3,1.0,indeterminada ou evidência conflitante,
+I184565670,Georgetown University,3,0.00024120571889225086,3,11.0,internacional,US
+I192619145,University of the Witwatersrand,3,0.00024120571889225086,3,11.0,internacional,ZA
+I1315496137,University of Maryland Medical Center,3,0.00023792065059415526,3,1.0,internacional,US
+I108103353,Universidad de Valladolid,3,0.00023650774619862793,3,1.0,indeterminada ou evidência conflitante,
+I3018203808,University Center Augusto Motta,3,0.000235311989000769,3,1.0,nacional (BR),BR
+I4405264784,Faculdade de Educação da Ibiapaba,3,0.000235311989000769,3,1.0,nacional (BR),BR
+I4210142765,Instituto de Pesquisas Tecnológicas,3,0.0002240226057665965,3,1.0,nacional (BR),BR
+I4392021120,Equipe de recherche interdisciplinaire sur les aires culturelles,3,0.0002116172715167457,3,1.0,internacional,FR
+I62396329,Université de Rouen Normandie,3,0.0002116172715167457,3,1.0,internacional,FR
+I4392738132,Instituto de Ciências Sociais da Universidade de Lisboa,3,0.00020607160438695474,3,1.0,indeterminada ou evidência conflitante,
+I4405264515,Paris-Sorbonne University,3,0.00020607160438695474,3,1.0,indeterminada ou evidência conflitante,
+I4405252500,Ivey Business School,3,0.00020531717144980157,3,1.0,indeterminada ou evidência conflitante,
+I4210131097,Universidade do Oeste de Santa Catarina,3,0.0002020723065884177,3,3.0,nacional (BR),BR
+I3130695932,University for International Integration of the Afro-Brazilian Lusophony,3,0.0002006635273099237,3,1.0,nacional (BR),BR
+I4210131358,Instituto de Saúde,3,0.00019837049129382112,2,1.0,nacional (BR),BR
+I2800203172,Association for Behavior Analysis International,3,0.00019643558617006261,3,3.0,internacional,US
+I4405256611,Escola da Magistratura do Estado de Rondônia - Emeron,3,0.00019642915216197467,3,1.0,nacional (BR),BR
+I250481426,University of Cape Verde,3,0.00019639499136189822,3,1.0,indeterminada ou evidência conflitante,
+I4210136275,Secretaria da Saúde,3,0.0001947503570468728,3,1.0,nacional (BR),BR
+I158509141,Federal Center for Technological Education Celso Suckow da Fonseca,3,0.00019208024464418725,3,1.0,nacional (BR),BR
+I4387152938,Instituto de Investigaciones Psicológicas,3,0.00019080949884922837,3,1.0,internacional,AR
+I4210135669,Centro Universitário Una,3,0.00018888900585349255,3,1.0,nacional (BR),BR
+I196355604,National Research Tomsk State University,3,0.00018741454858142958,3,34.0,internacional,RU
+I4210145213,Dow Chemical (Brasil),3,0.00018707794573399154,3,1.0,nacional (BR),BR
+I4210134254,Fundación Universitaria Konrad Lorenz,3,0.00018610062270867366,3,1.0,internacional,CO
+I4405268207,Centro de Investigação em Ciências Sociais,3,0.00018574216197959388,3,1.0,indeterminada ou evidência conflitante,
+I4405260354,Centro Universitário de Adamantina,3,0.00018496792636819303,3,1.0,nacional (BR),BR
+I4210103790,Faculdades Oswaldo Cruz,3,0.00018249512941268518,3,3.0,nacional (BR),BR
+I4405261755,Centro Universitário FUNORTE,3,0.0001823449330208608,3,1.0,nacional (BR),BR
+I4210109382,Instituto Federal do Sudeste de Minas Gerais,3,0.00018168829131096529,3,1.0,nacional (BR),BR
+I4210107867,Research Institute for Sustainability at GFZ,3,0.00018080003145522352,3,16.0,internacional,DE
+I161463649,Audencia Business School,3,0.00018009421871842046,3,1.0,internacional,FR
+I2801922374,Jesuit School of Philosophy and Theology,3,0.00018003556737263717,3,1.0,nacional (BR),BR
+I63596082,Tunis El Manar University,3,0.00017842521714613515,3,3.0,internacional,TN
+I157650460,Universidad de La Sabana,3,0.00017788753977011803,3,1.0,internacional,CO
+I3130823459,Universidade Federal Rural da Amazônia,3,0.0001762650824134266,2,3.0,nacional (BR),BR
+I4210097431,Centro Universitário Leonardo da Vinci,3,0.00017567106219280355,3,3.0,nacional (BR),BR
+I90812881,Steinbeis University Berlin,3,0.0001741496151106655,3,1.0,indeterminada ou evidência conflitante,
+I4210157569,Centro Universitário Internacional,3,0.00017393336491038574,3,1.0,indeterminada ou evidência conflitante,
+I4210139493,Instituto Federal do Tocantins,3,0.0001733725620609806,3,1.0,nacional (BR),BR
+I1283280774,Brigham and Women's Hospital,3,0.00016985411798559885,3,3.0,internacional,US
+I21606457,Universidade Estadual de Feira de Santana,3,0.00016974332225269824,3,1.0,nacional (BR),BR
+I3019843814,Community University of Chapecó Region - Unochapecó,3,0.00016928730390197277,3,1.0,nacional (BR),BR
+I4210125245,Centro Brasileiro de Pesquisas Físicas,3,0.00016818804458625144,3,1.0,nacional (BR),BR
+I4210151261,Centro Universitário Carioca,3,0.00016733874381497067,3,1.0,nacional (BR),BR
+I4210142333,Centro de Tecnologia da Informação Renato Archer,3,0.0001671317604740456,2,1.0,nacional (BR),BR
+I203951103,Keio University,3,0.00016708944822534238,3,1.0,indeterminada ou evidência conflitante,
+I4210096775,Faculdade Ruy Barbosa,3,0.00016665040425125938,3,1.0,nacional (BR),BR
+I4210133653,Centre for Research in Anthropology,3,0.00016548010455610156,3,1.0,indeterminada ou evidência conflitante,
+I31575130,SOAS University of London,3,0.00016545536380428673,3,1.0,indeterminada ou evidência conflitante,
+I51101395,Université Paris 1 Panthéon-Sorbonne,3,0.00016493522684914814,3,1.0,internacional,FR
+I128649747,Libera Università Maria SS. Assunta,3,0.00015622475095623318,3,35.0,internacional,IT
+I128590013,National Technological University,2,0.0010033385036770858,2,9.0,indeterminada ou evidência conflitante,
+I4210090162,Universidad para la Cooperación Internacional,2,0.0007157427620513185,2,21.0,indeterminada ou evidência conflitante,
+I4210139370,Instituto Tolimense de Formación Técnica Profesional,2,0.0007157427620513185,2,21.0,indeterminada ou evidência conflitante,
+I78880903,Universidad de Huelva,2,0.0007157427620513185,2,21.0,indeterminada ou evidência conflitante,
+I13144388,Ekiti State University,2,0.0007157427620513185,1,36.0,internacional,NG
+I45711476,Obafemi Awolowo University,2,0.0007157427620513185,1,36.0,internacional,NG
+I4210164859,Instituto Nacional de Traumatologia e Ortopedia,2,0.0005577216658536059,2,5.0,nacional (BR),BR
+I56858762,Universidad Nacional del Sur,2,0.0003647331029061309,2,3.0,internacional,AR
+I113428412,École Normale Supérieure de Lyon,2,0.00034931798974037085,2,2.0,internacional,FR
+I232641801,Universidad Torcuato Di Tella,2,0.00034721722653763493,2,14.0,internacional,AR
+I862322245,Universidad EAFIT,2,0.00034721722653763493,2,14.0,internacional,CO
+I80947539,Fuzhou University,2,0.0003434770606659121,2,3.0,indeterminada ou evidência conflitante,
+I4400600919,Batterjee Medical College,2,0.0003384367189849198,2,2.0,indeterminada ou evidência conflitante,
+I63772739,Florida Atlantic University,2,0.0003384367189849198,2,2.0,internacional,US
+I17994240,National University of Misiones,2,0.0002987451606025633,2,24.0,indeterminada ou evidência conflitante,
+I32393484,Petrobras (Brazil),2,0.00027366845472656437,2,16.0,nacional (BR),BR
+I138039077,Universidad Manuela Beltrán,2,0.00024872179404348367,2,6.0,internacional,CO
+I4210088718,Universidad Católica Silva Henríquez,2,0.00024872179404348367,2,6.0,internacional,CL
+I130474213,Pontificia Universidad Católica de Valparaíso,2,0.0002442402590224304,2,24.0,internacional,CL
+I4210141708,Universidad de Ciencias Pedagógicas Enrique José Varona,2,0.00023478154606711081,2,1.0,internacional,CU
+I4390039379,Instituto Superior de Ciências da Educação da Huíla,2,0.00023478154606711081,2,1.0,indeterminada ou evidência conflitante,
+I4210162876,Universidade Regional do Cariri,2,0.00022980776592769497,2,1.0,nacional (BR),BR
+I4210163559,Faculdades EST,2,0.00022980776592769497,2,1.0,nacional (BR),BR
+I4210095704,F.D. Ovcharenko Institute of Biocolloidal Chemistry,2,0.00022935650303030185,2,1.0,indeterminada ou evidência conflitante,
+I4210164593,Instituto Brasileiro de Controle do Câncer,2,0.00022935650303030185,2,1.0,indeterminada ou evidência conflitante,
+I4210149713,Flint Institute Of Arts,2,0.000226700853720944,2,3.0,internacional,US
+I4210091481,Atlântica Instituto Universitário,2,0.000226700853720944,2,3.0,internacional,PT
+I111455621,"Queens College, CUNY",2,0.00022547238172419628,2,1.0,internacional,US
+I19833938,Western New England University,2,0.00022547238172419628,2,1.0,internacional,US
+I118185606,Aga Khan University,2,0.0002234855500533088,2,1.0,indeterminada ou evidência conflitante,
+I59553526,Stony Brook University,2,0.0002234855500533088,2,1.0,indeterminada ou evidência conflitante,
+I195939026,Glasgow Caledonian University,2,0.00022268868886842592,2,11.0,internacional,GB
+I58028834,Universidade da Madeira,2,0.00022268868886842592,2,11.0,internacional,PT
+I330528248,State University of Vale do Acaraú,2,0.000221758124972181,2,1.0,nacional (BR),BR
+I4405261872,Secretaria de Estado da Educação de Goiás,2,0.000221758124972181,2,1.0,nacional (BR),BR
+I121934306,Tufts University,2,0.00022084231090110825,2,1.0,internacional,US
+I4210107735,Together,2,0.00022084231090110825,2,1.0,internacional,US
+I4210139026,Escola de Comando e Estado-Maior do Exército,2,0.00019952723450169244,2,1.0,nacional (BR),BR
+I4210148915,Centro Universitario FIAM FAAM,2,0.0001949462914999884,2,1.0,nacional (BR),BR
+I4210151761,"Instituto Federal de Educação, Ciência e Tecnologia de Roraima",2,0.00019413016571815286,2,1.0,nacional (BR),BR
+I4210086699,Associação Brasileira de Estudos de Defesa,2,0.00018751406205251683,2,1.0,indeterminada ou evidência conflitante,
+I4210108944,Centro Brasileiro de Análise e Planejamento,2,0.00018186652752476078,2,1.0,nacional (BR),BR
+I1279799976,Univates,2,0.00017857418656618647,2,3.0,nacional (BR),BR
+I164790352,Universidade do Estado de Santa Catarina,2,0.0001772919285747627,2,1.0,nacional (BR),BR
+I4403386696,ISEG - Instituto Superior de Economia e Gestão,2,0.00017581452407417806,2,16.0,internacional,PT
+I155781252,University of South Carolina,2,0.00017546853378161702,2,1.0,internacional,US
+I170239107,University of South Australia,2,0.0001741513775256477,2,19.0,indeterminada ou evidência conflitante,
+I3017598443,Universidade de Franca,2,0.0001710413631422047,2,3.0,nacional (BR),BR
+I130194489,University of Alicante,2,0.00016962411910154815,2,1.0,indeterminada ou evidência conflitante,
+I880818075,Federal Police of Brazil,2,0.00016957633170901898,2,1.0,nacional (BR),BR
+I4210112416,"Instituto Federal de Educação, Ciência e Tecnologia do Pará",2,0.00016849766262643585,2,3.0,nacional (BR),BR
+I23758234,Universitas Negeri Surabaya,2,0.00016718831720939918,2,3.0,internacional,ID
+I4210153045,Centro Universitário Assunção,2,0.00016448628502461126,2,3.0,nacional (BR),BR
+I131729948,University of Salerno,2,0.00016448362775033836,2,16.0,internacional,IT
+I4405266078,Associação Brasileira de Estudos da Cannabis sativa,2,0.0001641244396106383,2,1.0,nacional (BR),BR
+I4387155229,Centro de Estudos do Ambiente e do Mar,2,0.0001634034588232937,2,3.0,indeterminada ou evidência conflitante,
+I4210123613,Universidade Santa Cecília,2,0.00016141737667913354,2,16.0,nacional (BR),BR
+I4210121018,Centro Universitário Belas Artes de São Paulo,2,0.00016027566387802239,2,1.0,nacional (BR),BR
+I4403928227,"Instituto de Ciências Ambientais, Químicas e Farmacêuticas",2,0.00016011905765114516,2,34.0,nacional (BR),BR
+I103084370,Total (France),2,0.00015997094815622297,2,16.0,indeterminada ou evidência conflitante,
+I4405255234,Centro de Investigação e Inovação em Educação,2,0.00015868921860773163,2,1.0,internacional,PT
+I2800363144,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",2,0.00015794498472137492,2,3.0,nacional (BR),BR
+I192513696,National University of San Marcos,2,0.00015787550234152057,2,3.0,indeterminada ou evidência conflitante,
+I4405255532,Tribunal de Justiça do Estado de Goiás,2,0.00015784736393657757,2,3.0,nacional (BR),BR
+I4210102118,Centro Universitário de Ensino Superior do Amazonas,2,0.00015769300770983332,2,1.0,nacional (BR),BR
+I3019035496,AC Camargo Hospital,2,0.00015744940809427107,2,1.0,nacional (BR),BR
+I66456633,Université de Nîmes,2,0.00015734824862098098,1,1.0,indeterminada ou evidência conflitante,
+I1118541,University of East Anglia,2,0.0001571027316357549,2,3.0,indeterminada ou evidência conflitante,
+I4405252803,Centro de Psicologia,2,0.00015574593157364062,2,1.0,internacional,PT
+I150540706,University of Veterinary Medicine Vienna,2,0.0001553536831289736,2,1.0,internacional,AT
+I31746571,UNSW Sydney,2,0.00015521798227486757,2,1.0,internacional,AU
+I4387152239,Centro Universitário Luterano de Palmas,2,0.0001551762249572696,2,1.0,nacional (BR),BR
+I3131044416,Jorge Amado University Center,2,0.00015442746546142004,2,3.0,nacional (BR),BR
+I4210099888,Centro Universitário Newton Paiva,2,0.00015341566851174556,2,1.0,nacional (BR),BR
+I4405253480,Universidade Paulista Campinas,2,0.0001533509869086986,2,1.0,nacional (BR),BR
+I4210159199,American Psychiatric Association,2,0.00015224225287930278,2,1.0,indeterminada ou evidência conflitante,
+I4210148096,Fleury S.A. (Brazil),2,0.00015212259430328343,2,1.0,nacional (BR),BR
+I3018965473,Instituto Federal Fluminense,2,0.00015185302372762365,1,1.0,nacional (BR),BR
+I4210126103,Antes,2,0.0001517165220095161,2,1.0,internacional,NL
+I270441400,Instituto Federal do Rio de Janeiro,2,0.00015157178399001356,2,1.0,nacional (BR),BR
+I4405261542,Oñati International Institute for the Sociology of Law Foundation,2,0.0001515665228948768,2,1.0,indeterminada ou evidência conflitante,
+I40413290,University of Gdańsk,2,0.00015151034575873638,2,1.0,internacional,PL
+I103635307,"University of California, Riverside",2,0.0001509545920374166,2,1.0,internacional,US
+I277688954,Université Paris-Saclay,2,0.00015005881296664252,2,1.0,internacional,FR
+I4210099822,Centro Universitário Padre Anchieta,2,0.00014966925406260207,2,1.0,nacional (BR),BR
+I122523194,Universidade do Vale do Paraíba,2,0.00014964468620413122,2,1.0,nacional (BR),BR
+I4210086846,Centro Universitário Católico Salesiano Auxilium,2,0.0001493999423870213,2,1.0,nacional (BR),BR
+I4405270886,Foundation for Scientific and Technological Development in Health,2,0.00014901593187401552,2,1.0,nacional (BR),BR
+I154570441,"University of California, Santa Barbara",2,0.00014800398795049115,2,11.0,internacional,US
+I4210156520,Promundo,2,0.00014781697230736472,2,1.0,nacional (BR),BR
+I39343248,Humboldt-Universität zu Berlin,2,0.0001477226366042726,2,1.0,internacional,DE
+I4210121360,Secretaria de Estado de Educação do Distrito Federal,2,0.00014760039111071625,2,1.0,nacional (BR),BR
+I4210147329,Instituto de Desenvolvimento Sustentável Mamirauá,2,0.00014740451680291572,2,3.0,nacional (BR),BR
+I4396570546,Instituto Federal de Educação Ciência e Tecnologia do Mato Grosso do Sul,2,0.00014730826729675124,2,1.0,nacional (BR),BR
+I200362191,Universidad Autónoma Metropolitana,2,0.00014699852398849478,1,1.0,internacional,MX
+I4210141274,Centro Universitário Herminio Ometto de Araras,2,0.0001467715935253547,2,1.0,nacional (BR),BR
+I4387156084,Universidade Federal de Catalão,2,0.00014676068819515886,2,1.0,nacional (BR),BR
+I180857899,Pfizer (United States),2,0.00014674576205431675,2,1.0,internacional,US
+I4387154366,Université Paris Diderot,2,0.00014674531577406048,2,1.0,internacional,FR
+I1290748110,Save the Children,2,0.00014674531577406048,2,1.0,internacional,US
+I4210094646,Institute of Economic Research Foundation,2,0.00014674531577406048,2,1.0,nacional (BR),BR
+I4210106335,Centro Universitário de Patos de Minas,2,0.00014674531577406048,2,1.0,nacional (BR),BR
+I4210155522,Catholic University of Angola,2,0.00014671948430302253,2,1.0,internacional,AO
+I4405277483,Prefeitura Municipal de Uberaba,2,0.0001458492763578711,2,1.0,nacional (BR),BR
+I29606459,University of Mississippi Medical Center,2,0.0001456626404349266,2,1.0,internacional,US
+I4210166303,Centro Universitário do Rio Grande do Norte,2,0.00014561948969371778,2,3.0,nacional (BR),BR
+I21067949,Adolfo Ibáñez University,2,0.00014557201282960544,2,1.0,internacional,CL
+I4210089542,Centro Universitário Claretiano,2,0.00014550215436875857,2,1.0,nacional (BR),BR
+I19016203,Universidade Católica do Salvador,2,0.0001454842886694027,2,1.0,nacional (BR),BR
+I4210112395,Centro Universitário Capital,2,0.0001453578317653405,2,1.0,nacional (BR),BR
+I4210151242,Fundação Escola de Comércio Álvares Penteado,2,0.00014526226952134898,2,1.0,nacional (BR),BR
+I4405255549,Centro de Investigação em Educação e Psicologia,2,0.00014465889714007236,2,19.0,indeterminada ou evidência conflitante,
+I4210089839,Centro Universitário Metodista IPA,2,0.00014436288966852335,2,1.0,nacional (BR),BR
+I55952717,Universitat Rovira i Virgili,2,0.00014400414371823505,2,3.0,internacional,ES
+I4210137933,Universidade Regional do Noroeste do Estado do Rio Grande do Sul,2,0.00014290398809466669,1,1.0,nacional (BR),BR
+I4210106163,Corporación Universitaria Minuto de Dios,1,0.0007157427620513185,1,13.0,internacional,CO
+I142444530,University of Trieste,1,0.0007157427620513185,1,10.0,internacional,IT
+I163137577,Altai State University,1,0.0007157427620513185,1,10.0,internacional,RU
+I31703152,University of Tolima,1,0.0007157427620513185,1,13.0,internacional,CO
+I189977406,"Universidad de Los Andes, Chile",1,0.0007157427620513185,1,15.0,internacional,CL
+I4210086110,Clínica Las Condes,1,0.0007157427620513185,1,15.0,internacional,CL
+I4405273078,Advocacia-Geral da União,1,0.0007157427620513185,1,18.0,nacional (BR),BR
+I121883995,Johannes Kepler University of Linz,1,0.0007157427620513185,1,20.0,internacional,AT
+I83863532,Universidade Técnica do Porto,1,0.0007157427620513185,1,20.0,internacional,PT
+I205783295,Cornell University,1,0.0007157427620513185,1,23.0,indeterminada ou evidência conflitante,
+I4210090750,Universidade Federal do Cariri,1,0.0007157427620513185,1,23.0,nacional (BR),BR
+I4403386499,Tribunal de Contas,1,0.0007157427620513185,1,18.0,nacional (BR),BR
+I1343180700,Intel (United States),1,0.0007157427620513185,1,25.0,indeterminada ou evidência conflitante,
+I4405260843,Inteligência em Inovação Centro de Inovação,1,0.0007157427620513185,1,25.0,indeterminada ou evidência conflitante,
+I1316535847,Beth Israel Deaconess Medical Center,1,0.0007157427620513185,1,26.0,internacional,US
+I4210092020,Arkansas Cardiology,1,0.0007157427620513185,1,26.0,internacional,US
+I12615008,Beijing Normal-Hong Kong Baptist University,1,0.0007157427620513185,1,27.0,internacional,CN
+I4210125764,Instituto de Controle do Espaço Aéreo,1,0.0007157427620513185,1,27.0,nacional (BR),BR
+I4405273458,Universidad Nacional de Villa Mercedes,1,0.0007157427620513185,1,28.0,internacional,AR
+I73822459,National University of San Luis,1,0.0007157427620513185,1,28.0,internacional,AR
+I4210123373,Universidade Salgado de Oliveira,1,0.0007157427620513185,1,29.0,nacional (BR),BR
+I4405270074,Secretaria de Estado de Educação do Rio de Janeiro,1,0.0007157427620513185,1,29.0,nacional (BR),BR
+I140172145,University of Connecticut,1,0.0007157427620513185,1,31.0,internacional,US
+I17301866,University of Alabama,1,0.0007157427620513185,1,31.0,internacional,US
+I137853757,Howard University,1,0.0007157427620513185,1,32.0,internacional,US
+I4210119109,Indiana University Bloomington,1,0.0007157427620513185,1,32.0,internacional,US
+I4210149225,Edo State University Uzairue,1,0.0007157427620513185,1,33.0,indeterminada ou evidência conflitante,
+I59196294,University of Ngaoundéré,1,0.0007157427620513185,1,33.0,indeterminada ou evidência conflitante,
+I4210128017,Institut de l'Ouest : Droit et Europe,1,0.0007157427620513185,1,38.0,internacional,FR
+I56067802,Université de Rennes,1,0.0007157427620513185,1,38.0,internacional,FR
+I118091203,Universidad San Pablo CEU,1,0.0007157427620513185,1,39.0,indeterminada ou evidência conflitante,
+I198945027,Central European University,1,0.0007157427620513185,1,39.0,indeterminada ou evidência conflitante,
+I4210112743,Universidad de la Empresa,1,0.0005719448912384348,1,9.0,internacional,UY
+I4210113384,Universidad Católica de Santa Fe,1,0.0005719448912384348,1,9.0,indeterminada ou evidência conflitante,
+I4396570587,Instituto de Investigaciones Económicas y Sociales del Sur,1,0.0002632292321194376,1,3.0,internacional,AR
+I4210163685,Institut Français de l'Éducation,1,0.0002564353543489378,1,2.0,internacional,FR
+I4210112606,Dutch Art Institute,1,0.00025396831806043295,1,3.0,indeterminada ou evidência conflitante,
+I4210103459,Instituto Histórico e Geográfico Brasileiro,1,0.00023903421571493057,1,16.0,nacional (BR),BR
+I59361560,Instituto Politécnico Nacional,1,0.0002153847417494146,1,24.0,internacional,MX
+I173911158,Iowa State University,1,0.00020645442034552096,1,16.0,internacional,US
+I4405285334,Fortune (United States),1,0.0002061246581010184,1,1.0,indeterminada ou evidência conflitante,
+I4396570616,Centro Regional de Investigaciones Multidisciplinarias,1,0.00019899490432393434,1,14.0,internacional,MX
+I4210147744,Prefeitura Municipal de Curitiba,1,0.00019210127596805382,1,1.0,nacional (BR),BR
+I911713783,Universidad Diego Portales,1,0.00019210127596805382,1,1.0,internacional,CL
+I161103922,Philipps University of Marburg,1,0.0001909863037130489,1,1.0,internacional,DE
+I4210091111,Assembleia Legislativa de São Paulo,1,0.0001909863037130489,1,1.0,nacional (BR),BR
+I4210158800,Fundação CECIERJ,1,0.00018878792237455019,1,1.0,nacional (BR),BR
+I102248843,Vienna University of Economics and Business,1,0.0001854417801980062,1,1.0,indeterminada ou evidência conflitante,
+I3121512035,Universidad Autónoma de Chile,1,0.00018218756096360808,1,1.0,internacional,CL
+I65806277,Université de Limoges,1,0.0001778885375263503,1,1.0,internacional,FR
+I324488015,Casper Líbero Foundation,1,0.00017512773665959034,1,1.0,nacional (BR),BR
+I22465464,University of Münster,1,0.00017487556056588517,1,1.0,internacional,DE
+I4210137221,Scientific Electronic Library Online,1,0.00015783021728947398,1,1.0,nacional (BR),BR
+I4405271203,Sociedade Brasileira de Dermatologia,1,0.00015315290646864124,1,1.0,nacional (BR),BR
+I124261462,Oxford Brookes University,1,0.00015127163077561696,1,12.0,internacional,GB
+I4210157527,Centro Universitário da Grande Dourados,1,0.00015108683595457519,1,1.0,nacional (BR),BR
+I1292404956,European Union of Medical Specialists,1,0.00015108683595457519,1,1.0,indeterminada ou evidência conflitante,
+I127019355,National University of Tucumán,1,0.00015108683595457519,1,1.0,internacional,AR
+I4403928399,Escola de Economia de São Paulo,1,0.0001471939122050325,1,1.0,nacional (BR),BR
+I4210097128,Centro de Estudos da Voz,1,0.00014476445061609215,1,1.0,nacional (BR),BR
+I4210134862,Fundação Araucária,1,0.00014127299343339952,1,1.0,nacional (BR),BR
+I245308123,State University of Padang,1,0.0001388606172017494,1,1.0,indeterminada ou evidência conflitante,
+I59897056,"California State University, Long Beach",1,0.00013772353256623162,1,3.0,internacional,US
+I4389425379,Consejo Latinoamericano de Ciencias Sociales,1,0.00013621693158071444,1,1.0,nacional (BR),BR
+I4210140818,Centro Universitário Central Paulista,1,0.00013560752715442338,1,1.0,nacional (BR),BR
+I4405256205,Instituto de Defesa Agropecuária e Florestal do Espírito Santo,1,0.00013535404318000248,1,3.0,nacional (BR),BR
+I98461037,Tecnológico de Monterrey,1,0.00013535251252357516,1,1.0,internacional,MX
+I4210122693,Academia Nacional de Cuidados Paliativos,1,0.00013458871618050639,1,1.0,nacional (BR),BR
+I4210152244,Centro Universitário Módulo,1,0.00013398866059461875,1,1.0,nacional (BR),BR
+I4210129361,Agência Nacional de Energia Elétrica,1,0.00013398866059461875,1,1.0,nacional (BR),BR
+I4210138492,Sociedade Brasileira de Educação Matemática,1,0.00013314071315833546,1,1.0,nacional (BR),BR
+I155627368,Pedagogical University,1,0.00013283200907691776,1,3.0,internacional,MZ
+I187079419,Instituto Nacional de Pesquisas da Amazônia,1,0.00013283200907691776,1,3.0,nacional (BR),BR
+I2802833755,Walton Centre,1,0.00013268102736593647,1,1.0,internacional,GB
+I114112103,Leibniz University Hannover,1,0.0001325398318690485,1,1.0,internacional,DE
+I2801656423,Lira Hospital,1,0.0001325398318690485,1,1.0,indeterminada ou evidência conflitante,
+I3131441329,National University of Tres de Febrero,1,0.00013233904243455298,1,1.0,internacional,AR
+I4210090574,Hospital do Servidor Público Municipal,1,0.00013189796716911803,1,1.0,nacional (BR),BR
+I4210115634,Fundação de Amparo à Pesquisa do Estado do Amazonas,1,0.00013119726329821943,1,1.0,nacional (BR),BR
+I70368782,Universidad Nacional del Comahue,1,0.00013080894333343323,1,1.0,internacional,AR
+I3129898985,Universidad Gabriela Mistral,1,0.0001304878485930597,1,1.0,internacional,CL
+I140062455,"Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",1,0.0001301113590847309,1,3.0,nacional (BR),BR
+I4210161656,Laboratoire de Didactique André Revuz,1,0.00012980951393896177,1,1.0,internacional,FR
+I313325847,Salesian Pontifical University,1,0.00012972982318801358,1,1.0,internacional,IT
+I319786031,Catholic University of Mozambique,1,0.0001295285482515443,1,1.0,indeterminada ou evidência conflitante,
+I132215032,United Nations Economic Commission for Latin America and the Caribbean,1,0.00012919737703361744,1,1.0,internacional,CL
+I74775410,Rice University,1,0.0001290457810659563,1,6.0,internacional,US
+I39555362,University of Warwick,1,0.00012883015733458915,1,22.0,indeterminada ou evidência conflitante,
+I71209653,Bocconi University,1,0.00012876248319677465,1,22.0,internacional,IT
+I3018325552,"Instituto Federal de Educação, Ciência e Tecnologia do Ceará",1,0.0001284855170155431,1,1.0,nacional (BR),BR
+I4210132030,Topigs Norsvin (Netherlands),1,0.0001284400886095157,1,1.0,internacional,NL
+I4210130739,Universidade Estadual de Roraima,1,0.00012813120954108855,1,3.0,nacional (BR),BR
+I13134134,Universidad de Cantabria,1,0.00012813101222701462,1,1.0,internacional,ES
+I4405252623,Centro de Estudos de Comunicação e Sociedade,1,0.00012799841746696664,1,1.0,nacional (BR),BR
+I4405267234,Emil Brunner World University,1,0.00012799841746696664,1,1.0,internacional,US
+I4210134438,Faculdade Sumaré,1,0.00012747818439930205,1,1.0,nacional (BR),BR
+I4387153450,Centro Universitário Unigran Capital,1,0.00012747818439930205,1,1.0,indeterminada ou evidência conflitante,
+I165932596,National University of Singapore,1,0.0001271799691480967,1,1.0,indeterminada ou evidência conflitante,
+I4210112962,York University,1,0.0001271799691480967,1,1.0,indeterminada ou evidência conflitante,
+I4210118874,Centro Universitário Fundação Santo André,1,0.0001271799691480967,1,1.0,nacional (BR),BR
+I4387156126,CETESB - Companhia Ambiental do Estado de São Paulo,1,0.0001271799691480967,1,1.0,nacional (BR),BR
+I919571938,The University of Texas Health Science Center at Houston,1,0.0001271799691480967,1,1.0,indeterminada ou evidência conflitante,
+I4210116017,Institute of Animal Science and Pastures,1,0.0001271799691480967,1,1.0,nacional (BR),BR
+I167994656,German Institute for Global and Area Studies,1,0.00012715413767705875,1,1.0,internacional,DE
+I88596544,Universidade Lusófona,1,0.00012715413767705875,1,1.0,internacional,PT
+I4405272571,Faculdade de Tecnologia de São Caetano do Sul,1,0.00012715413767705875,1,1.0,nacional (BR),BR
+I4210112966,Instituto de Física Teórica,1,0.00012715413767705875,1,1.0,indeterminada ou evidência conflitante,
+I4210127746,Hospital Universitário da Universidade Federal do Maranhão,1,0.0001269267609336624,1,1.0,nacional (BR),BR
+I4394709088,Prefeitura da Cidade do Recife,1,0.0001269267609336624,1,1.0,indeterminada ou evidência conflitante,
+I3130004620,Universidade Federal da Fronteira Sul,1,0.0001269267609336624,1,1.0,nacional (BR),BR
+I57825437,University of Neuchâtel,1,0.0001269267609336624,1,1.0,internacional,CH
+I76766440,University of San Francisco,1,0.0001269267609336624,1,1.0,internacional,US
+I4405263350,Centro Universitário de Mineiros,1,0.00012690736623840204,1,1.0,nacional (BR),BR
+I4210155777,Instituto Federal Sul-rio-grandense,1,0.00012690036970673438,1,1.0,nacional (BR),BR
+I4210156688,Centro Universitário de Araraquara,1,0.0001263033244271677,1,1.0,nacional (BR),BR
+I76198965,Friedrich Schiller University Jena,1,0.00012612368503589084,1,1.0,internacional,DE
+I4405273736,Fundação Centro Médico de Campinas,1,0.00012612368503589084,1,1.0,nacional (BR),BR
+I4387156159,DASA (Brazil),1,0.00012612368503589084,1,1.0,indeterminada ou evidência conflitante,
+I3121987637,Universidad Nacional del Litoral,1,0.00012581320816603634,1,35.0,internacional,AR
+I130054616,Universidad Católica de Córdoba,1,0.00012581320816603634,1,35.0,internacional,AR
+I4405274667,Faculdade de Informática e Administração Paulista,1,0.00012580069972523397,1,19.0,nacional (BR),BR
+I187761245,National Institute of Technology Jamshedpur,1,0.00012579248513937676,1,1.0,internacional,IN
+I4210130491,Faculdades Integradas de Taquara,1,0.00012513270120118264,1,1.0,nacional (BR),BR
+I79839527,Roger Williams University,1,0.00012448018346907468,1,34.0,internacional,US
+I4405267202,FREMAP Mutua Colaboradora con la Seguridad Social Número 61,1,0.00012380518918686853,1,8.0,internacional,ES
+I166088655,Montclair State University,1,0.00012211776873234423,1,19.0,internacional,US
+I4210123096,Universidade São Marcos,0,0.00010736141430769863,0,,nacional (BR),BR
+I4405273733,"Fundação Instituto de Pesquisas Contábeis, Atuariais e Financeiras",0,0.00010736141430769863,0,,nacional (BR),BR
+I4210090181,Instituto de Tecnologia de Alimentos,0,0.00010736141430769863,0,,nacional (BR),BR
+I110002522,University of Essex,0,0.00010736141430769863,0,,internacional,GB
+I4210100864,Prefeitura do Município de São Paulo,0,0.00010736141430769863,0,,nacional (BR),BR
+I192703252,Universidad de Lima,0,0.00010736141430769863,0,,internacional,PE
+I106845459,Universidad de Panamá,0,0.00010736141430769863,0,,internacional,PA
+I157071867,Fernando Pessoa University,0,0.00010736141430769863,0,,internacional,PT
+I67266860,Universidade de Itaúna,0,0.00010736141430769863,0,,nacional (BR),BR
+I17626003,University of Rhode Island,0,0.00010736141430769863,0,,internacional,US
+I4405284023,Trivento Educação,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210119775,Cochrane,0,0.00010736141430769863,0,,nacional (BR),BR
+I24603500,University of Massachusetts Amherst,0,0.00010736141430769863,0,,internacional,US
+I4210154625,APT Therapeutics (United States),0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4396570575,Escola Nacional de Administração Pública,0,0.00010736141430769863,0,,nacional (BR),BR
+I4387152666,Centre de recherche sur les médiations,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I102461120,Marquette University,0,0.00010736141430769863,0,,internacional,US
+I3131024195,Institute of Applied Economic Research,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210133471,Colsan - Associação Beneficente de Coleta de Sangue,0,0.00010736141430769863,0,,nacional (BR),BR
+I4403386622,Ministério Público,0,0.00010736141430769863,0,,nacional (BR),BR
+I4405268236,Fundação Nacional de Desenvolvimento do Ensino Superior Particular,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210115194,Fundação para o Desenvolvimento da UNESP,0,0.00010736141430769863,0,,nacional (BR),BR
+I130238516,University of Minnesota,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4405265985,Universidade Lusófona de Humanidades e Tecnologias,0,0.00010736141430769863,0,,internacional,PT
+I4405263626,Polícia Militar do Paraná,0,0.00010736141430769863,0,,nacional (BR),BR
+I4405266311,Associação Paulista de Estudos Tributários,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210143548,Hospital da Mulher São Paulo,0,0.00010736141430769863,0,,nacional (BR),BR
+I2801049591,"Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul",0,0.00010736141430769863,0,,nacional (BR),BR
+I165390105,University of South Africa,0,0.00010736141430769863,0,,internacional,ZA
+I125687163,City College of New York,0,0.00010736141430769863,0,,internacional,US
+I200745827,Université TÉLUQ,0,0.00010736141430769863,0,,internacional,CA
+I66890659,Saint Mary's University,0,0.00010736141430769863,0,,internacional,CA
+I20431382,University of Erfurt,0,0.00010736141430769863,0,,internacional,DE
+I3130050927,State University of Norte Fluminense,0,0.00010736141430769863,0,,nacional (BR),BR
+I48825208,Université Paris 8,0,0.00010736141430769863,0,,internacional,FR
+I2802558902,Universidad Católica de Temuco,0,0.00010736141430769863,0,,internacional,CL
+I4210088998,Instituto do Câncer do Estado de São Paulo,0,0.00010736141430769863,0,,nacional (BR),BR
+I4405252507,Universidade da Força Aérea,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210146999,Universidade Lusófona do Porto,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210103102,Universidad del Sol,0,0.00010736141430769863,0,,internacional,MX
+I4210140760,Universidad Peruana Unión,0,0.00010736141430769863,0,,internacional,PE
+I31882830,Pázmány Péter Catholic University,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I874609350,Université Jean Moulin Lyon III,0,0.00010736141430769863,0,,internacional,FR
+I59986765,Universidad Externado de Colombia,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210088981,Centro Universitário da Fundação Educacional de Barretos,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210147769,Institute for Bioengineering of Catalonia,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210116940,Don Carlo Gnocchi Foundation,0,0.00010736141430769863,0,,internacional,IT
+I60158472,Concordia University,0,0.00010736141430769863,0,,internacional,CA
+I58704786,Kansai Gaidai University,0,0.00010736141430769863,0,,internacional,JP
+I2801277830,Hague Academy of International Law,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210118451,Instituto Federal Catarinense,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210116645,Centre Alexandre Koyré,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I16269868,Santa Clara University,0,0.00010736141430769863,0,,internacional,US
+I97565354,University of Lausanne,0,0.00010736141430769863,0,,internacional,CH
+I4405272371,Instituto de Estudios Fiscales,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I241749,University of Cambridge,0,0.00010736141430769863,0,,internacional,GB
+I4405254059,Universidade Virtual do Estado de São Paulo,0,0.00010736141430769863,0,,nacional (BR),BR
+I4405258318,Tribunal de Justiça de Pernambuco,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210103329,Terra,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210088315,Centro Universitário de Lins,0,0.00010736141430769863,0,,nacional (BR),BR
+I64281891,The College of New Jersey,0,0.00010736141430769863,0,,internacional,US
+I4405285212,Faculdade Teológica Sul Americana,0,0.00010736141430769863,0,,nacional (BR),BR
+I68947357,Université de Strasbourg,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210123067,Centro Regional Universitário de Espírito Santo do Pinhal,0,0.00010736141430769863,0,,nacional (BR),BR
+I189075073,National University of Mar del Plata,0,0.00010736141430769863,0,,internacional,AR
+I12093191,University of Stirling,0,0.00010736141430769863,0,,internacional,GB
+I2802951768,Universidade Federal do Oeste da Bahia,0,0.00010736141430769863,0,,nacional (BR),BR
+I157725225,University of Illinois Urbana-Champaign,0,0.00010736141430769863,0,,internacional,US
+I88694374,Marshall University,0,0.00010736141430769863,0,,internacional,US
+I87111246,Catholic University of Korea,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210101283,Centro Universitário FIEO,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210156447,Unifunec - Centro Universitário de Santa Fé do Sul,0,0.00010736141430769863,0,,nacional (BR),BR
+I96521982,Fuller Theological Seminary,0,0.00010736141430769863,0,,internacional,US
+I4210102132,Conselho Nacional de Pesquisa e Pós-graduação em Direito,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210141359,Max Planck Institute for Comparative Public Law and International Law,0,0.00010736141430769863,0,,internacional,DE
+I106157433,University of Kassel,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I96749437,Texas A&M University – Corpus Christi,0,0.00010736141430769863,0,,internacional,US
+I4210120290,Federação Brasileira de Psicodrama,0,0.00010736141430769863,0,,nacional (BR),BR
+I185071736,Chapman University,0,0.00010736141430769863,0,,internacional,US
+I4405272499,Secretaria de Estado de Saúde de Minas Gerais,0,0.00010736141430769863,0,,nacional (BR),BR
+I95457486,"University of California, Berkeley",0,0.00010736141430769863,0,,internacional,US
+I592451,Indiana University,0,0.00010736141430769863,0,,internacional,US
+I192455969,York University,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I120691247,FernUniversität in Hagen,0,0.00010736141430769863,0,,internacional,DE
+I4403928397,Veni Creator Christian University,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I72961355,Bank of Brazil,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210154227,Leonardo Da Vinci University,0,0.00010736141430769863,0,,internacional,PE
+I142879360,Universidad del Norte,0,0.00010736141430769863,0,,internacional,CO
+I4210161537,Fundação Hospitalar do Estado de Minas Gerais,0,0.00010736141430769863,0,,nacional (BR),BR
+I42934936,Dublin City University,0,0.00010736141430769863,0,,internacional,IE
+I102179633,The New School,0,0.00010736141430769863,0,,internacional,US
+I119635470,Universidad de Las Palmas de Gran Canaria,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210123965,Universidade Veiga de Almeida,0,0.00010736141430769863,0,,nacional (BR),BR
+I4210112296,Max Planck Institute for Comparative and International Private Law,0,0.00010736141430769863,0,,internacional,DE
+I165339363,Universidad de Oviedo,0,0.00010736141430769863,0,,internacional,ES
+I4400600438,Faculdade Anhanguera,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I47834966,Framingham State University,0,0.00010736141430769863,0,,internacional,US
+I16465266,Austral University of Chile,0,0.00010736141430769863,0,,internacional,CL
+I4210137136,Instituto Brasileiro de Museus,0,0.00010736141430769863,0,,nacional (BR),BR
+I113033119,California Public Utilities Commission,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,
+I4210094443,Ministério da Justiça,0,0.00010736141430769863,0,,indeterminada ou evidência conflitante,

@@ -1,0 +1,6 @@
+﻿rede,peso,regra
+coautoria,trabalhos distintos em comum,puc=1 antes de deduplicar; n_autores<=50; excluir editorial/erratum
+coocorrência de temas,weight=trabalhos; comunidades=Jaccard ponderado por score,todos os temas; peso zero fora do suporte ponderado
+autor × tema,trabalhos distintos do autor no tema,conforme seção 3.8; score não é peso desta contagem
+similaridade autor–autor,Jaccard ponderado por contagens autor×tema,completa: >=1 tema; recorte: >=2 temas com frequência<=250
+instituição/país,trabalhos distintos por par,ausências não imputadas; PUC removida somente da projeção de parceiros
