@@ -4,11 +4,7 @@ Análise de redes sobre **8.924 trabalhos científicos** associados à PUC-SP no
 
 **Principais resultados registrados:** rede de coautoria com 5.889 autores e 6.518 conexões; 657 comunidades (Louvain, modularidade ≈ 0,92); 133 conexões entre comunidades que sustentam a integração da rede (sem elas, o maior componente cai de 846 para 143 autores); 1.483 instituições parceiras em 85 países; 567 pares de pesquisadores com afinidade temática em IA e dados, mas sem coautoria. A GCN (F1 macro 0,35) não superou um baseline simples, e isso é discutido como limitação.
 
-**Tecnologias:** Python · Pandas · NetworkX · PyVis · Scikit-learn · PyTorch (GCN)
-
----
-
-## Detalhes do projeto
+## Visualizações principais
 
 <p align="center">
   <img src="images/embedding_comunidades.png" width="52%" alt="Embedding espectral colorido pelas comunidades Louvain">
@@ -16,6 +12,14 @@ Análise de redes sobre **8.924 trabalhos científicos** associados à PUC-SP no
 </p>
 
 *À esquerda, o embedding espectral da rede de coautoria, colorido pelas comunidades Louvain. À direita, a predição temporal de novas coautorias: o índice Adamic-Adar fica acima do baseline aleatório nos primeiros pares recomendados. A rede interativa completa está em `rede_interativa.html` (baixe e abra no navegador).*
+
+**Tecnologias:** Python · Pandas · NetworkX · PyVis · Scikit-learn · PyTorch (GCN)
+
+---
+
+## Detalhes do projeto
+
+
 
 
 **Leitor escolhido:** Pró-Reitoria de Pesquisa.  
